@@ -403,7 +403,7 @@ export const en: Copy = {
       {
         lead: "The virtual tabletop applies no game rules.",
         textHtml:
-          "Scenes, tokens, walls, fog, sight and light are on the board, but an area template only marks the place — it counts no cells and no one inside —, and initiative is a list in the game master’s order, with “already acted”, no rounds or turns. The lights of a Universal VTT map are not imported.",
+          "Scenes, tokens, walls, fog, sight and light are on the board, but an area template only marks the place — it counts no cells and no one inside —, and initiative is a list in the game master’s order, with “already acted”, no rounds or turns.",
       },
       {
         lead: "Without an account you only read.",
@@ -975,7 +975,7 @@ export const en: Copy = {
               "A ruler in the scene’s units, area templates (round, square, cone and line), auras round tokens, targets with <code>T</code>, pings, Bring everyone here, pausing the scene, and teleports between scenes and to another board.",
               "Sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 54 public-domain sounds come with Verso.",
               "Animated maps: a video as the map, and rain, snow or drifting mist over the scene.",
-              "Watabou and Universal VTT maps (Dungeondraft, DungeonFog, Dungeon Alchemist) become a scene with the grid, the walls and the doors; a Watabou map can also go into the board that is open.",
+              "Watabou and Universal VTT maps (Dungeondraft, DungeonFog, Dungeon Alchemist) become a scene with the grid, the walls, the doors and the lights; a Watabou map can also go into the board that is open.",
               "The player window, for a TV or a second screen, shows the board as that player is served it; the game master can mark a co-game master, and players annotate inside the scene.",
               "No server needed either: in a folder on the computer, token vision and fog work for solo play.",
             ],
@@ -1100,7 +1100,7 @@ export const en: Copy = {
               { lead: "Teleports.", textHtml: "Points the game master links, between scenes and to another board." },
               { lead: "Scene sound.", textHtml: "A sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 54 public-domain sounds come with Verso." },
               { lead: "Animated maps.", textHtml: "A video as the map, and rain, snow or drifting mist." },
-              { lead: "Importing maps.", textHtml: "From Watabou, also into the board that is open, and from Universal VTT, with the grid, the walls and the doors." },
+              { lead: "Importing maps.", textHtml: "From Watabou, also into the board that is open, and from Universal VTT, with the grid, the walls, the doors and the lights." },
               { lead: "A co-game master and the players’ annotations.", textHtml: "The game master marks a co-game master at the table; players draw and write inside the scene." },
               { lead: "Solo play.", textHtml: "In a folder on the computer, with no server, token vision and fog work too." },
             ],

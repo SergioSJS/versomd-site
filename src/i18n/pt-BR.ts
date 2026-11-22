@@ -404,7 +404,7 @@ export const ptBR: Copy = {
       {
         lead: "A mesa virtual não aplica regras de jogo.",
         textHtml:
-          "Cenas, tokens, paredes, névoa, visão e luz estão no board, mas um gabarito de área só marca o lugar — não conta casas nem quem ficou dentro —, e a iniciativa é uma lista na ordem do mestre, com “já agiu”, sem rodadas nem turnos. As luzes de um mapa Universal VTT não são importadas.",
+          "Cenas, tokens, paredes, névoa, visão e luz estão no board, mas um gabarito de área só marca o lugar — não conta casas nem quem ficou dentro —, e a iniciativa é uma lista na ordem do mestre, com “já agiu”, sem rodadas nem turnos.",
       },
       {
         lead: "Quem não tem conta só lê.",
@@ -976,7 +976,7 @@ export const ptBR: Copy = {
               "Régua nas unidades da cena, gabaritos de área (círculo, quadrado, cone e linha), auras em volta dos tokens, alvos com <code>T</code>, ping, Trazer todos aqui, pausar a cena e teleportes entre cenas e para outro board.",
               "Som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 54 sons em domínio público vêm com o Verso.",
               "Mapas animados: um vídeo como mapa, e chuva, neve ou névoa que passa sobre a cena.",
-              "Mapas do Watabou e do Universal VTT (Dungeondraft, DungeonFog, Dungeon Alchemist) viram uma cena com a grade, as paredes e as portas; um mapa do Watabou também entra no board aberto.",
+              "Mapas do Watabou e do Universal VTT (Dungeondraft, DungeonFog, Dungeon Alchemist) viram uma cena com a grade, as paredes, as portas e as luzes; um mapa do Watabou também entra no board aberto.",
               "A janela do jogador, para uma TV ou uma segunda tela, mostra o board como aquele jogador o recebe; o mestre pode marcar um co-mestre, e os jogadores anotam dentro da cena.",
               "Sem servidor também: numa pasta do computador, a visão dos tokens e a névoa funcionam para jogar sozinho.",
             ],
@@ -1101,7 +1101,7 @@ export const ptBR: Copy = {
               { lead: "Teleportes.", textHtml: "Pontos ligados pelo mestre, entre cenas e para outro board." },
               { lead: "Som da cena.", textHtml: "Um som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 54 sons em domínio público vêm com o Verso." },
               { lead: "Mapas animados.", textHtml: "Um vídeo como mapa, e chuva, neve ou névoa que passa." },
-              { lead: "Importar mapas.", textHtml: "Do Watabou, também para dentro do board aberto, e do Universal VTT, com a grade, as paredes e as portas." },
+              { lead: "Importar mapas.", textHtml: "Do Watabou, também para dentro do board aberto, e do Universal VTT, com a grade, as paredes, as portas e as luzes." },
               { lead: "Co-mestre e anotações dos jogadores.", textHtml: "O mestre marca um co-mestre na mesa; os jogadores desenham e escrevem dentro da cena." },
               { lead: "Jogar sozinho.", textHtml: "Numa pasta do computador, sem servidor, a visão dos tokens e a névoa funcionam também." },
             ],
