@@ -432,7 +432,7 @@ export const en: Copy = {
     introHtml: [
       "The table puts Verso beside the tools people who keep notes and people who run tabletop games tend to use, with what each one does and does not do.",
       "<strong>Where Verso is ahead:</strong> the notes are Markdown files you own, which Obsidian opens too; the server is yours; several people edit the same note, the same board and the same base live; and there is no paid plan. Obsidian keeps files but does not edit live without a third-party plugin; Notion and LegendKeeper edit live but keep the notes in their own service.",
-      "<strong>Where it is behind:</strong> Verso is still in testing (beta), with a <a href=\"/en/download/\">download here</a>. It has no layers on its maps, no timelines, no family trees and no ready-made rules packs; it has no plugins; on a phone, its apps are outside the stores (an APK on Android, AltStore on iPad and iPhone). For a world ready to use today, World Anvil, Kanka and LegendKeeper go further; to play at a virtual table, Foundry VTT. And Chronicler, which like Verso keeps Markdown on disk, already has infoboxes, page templates and maps with pins and layers (in Pro, in alpha) — but it is for one person, with no server and no phone.",
+      "<strong>Where it is behind:</strong> Verso is still in testing (beta), with a <a href=\"/en/download/\">download here</a>. It has no layers on its maps, no timelines, no family trees and no ready-made rules packs; it has no plugins; on a phone, its apps are outside the stores (an APK on Android, AltStore on iPad and iPhone). For a world ready to use today, World Anvil, Kanka and LegendKeeper go further; for a virtual tabletop with rules systems and modules, Foundry VTT: Verso has scenes, tokens, walls, fog, sight and light on the board, but applies no game rules. And Chronicler, which like Verso keeps Markdown on disk, already has infoboxes, page templates and maps with pins and layers (in Pro, in alpha) — but it is for one person, with no server and no phone.",
     ],
     pains: {
       title: "Three common problems, and what Verso does about them",
@@ -661,7 +661,7 @@ export const en: Copy = {
         group: "rpg",
         label: "Interactive maps",
         cells: [
-          { mark: "partial", text: "an image on a board, with pins that open notes and secret pins; a geographic map in bases; no layers" },
+          { mark: "partial", text: "an image, a video or a drawing on a board, with pins that open notes and secret pins; scenes with a grid, tokens, walls, fog and light; a geographic map in bases; no layers" },
           { mark: "partial", text: "geographic map in bases; fantasy maps by plugin" },
           { mark: "no", text: "no" },
           { mark: "partial", text: "geographic map in databases" },

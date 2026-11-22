@@ -433,7 +433,7 @@ export const ptBR: Copy = {
     introHtml: [
       "A tabela põe o Verso ao lado das ferramentas que quem guarda notas e quem mestra RPG costuma usar, com o que cada uma faz e o que não faz.",
       "<strong>Onde o Verso está à frente:</strong> as notas são arquivos Markdown seus, que o Obsidian também abre; o servidor é seu; várias pessoas editam a mesma nota, o mesmo board e a mesma base ao vivo; e não há plano pago. O Obsidian guarda arquivos, mas não edita ao vivo sem plugin de terceiros; o Notion e o LegendKeeper editam ao vivo, mas guardam as notas no serviço deles.",
-      "<strong>Onde está atrás:</strong> o Verso ainda está em teste (beta), com <a href=\"/baixar/\">download aqui</a>. Não tem camadas nos mapas, linhas do tempo, árvores genealógicas nem pacotes de regras prontos; não tem plugins; no celular, os apps ficam fora das lojas (o APK no Android, a AltStore no iPad e no iPhone). Para um mundo pronto para usar hoje, World Anvil, Kanka e LegendKeeper vão mais longe; para jogar numa mesa virtual, o Foundry VTT. E o Chronicler, que como o Verso guarda Markdown no disco, já tem infoboxes, modelos de página e mapas com pinos e camadas (no Pro, em alfa) — mas é de uma pessoa só, sem servidor nem celular.",
+      "<strong>Onde está atrás:</strong> o Verso ainda está em teste (beta), com <a href=\"/baixar/\">download aqui</a>. Não tem camadas nos mapas, linhas do tempo, árvores genealógicas nem pacotes de regras prontos; não tem plugins; no celular, os apps ficam fora das lojas (o APK no Android, a AltStore no iPad e no iPhone). Para um mundo pronto para usar hoje, World Anvil, Kanka e LegendKeeper vão mais longe; para uma mesa virtual com sistemas de regras e módulos, o Foundry VTT: o Verso tem cenas, tokens, paredes, névoa, visão e luz no board, mas não aplica regras de jogo. E o Chronicler, que como o Verso guarda Markdown no disco, já tem infoboxes, modelos de página e mapas com pinos e camadas (no Pro, em alfa) — mas é de uma pessoa só, sem servidor nem celular.",
     ],
     pains: {
       title: "Três problemas comuns, e o que o Verso faz com eles",
@@ -662,7 +662,7 @@ export const ptBR: Copy = {
         group: "rpg",
         label: "Mapas interativos",
         cells: [
-          { mark: "partial", text: "uma imagem num board, com pinos que abrem notas e pinos secretos; mapa geográfico nas bases; sem camadas" },
+          { mark: "partial", text: "uma imagem, um vídeo ou um desenho num board, com pinos que abrem notas e pinos secretos; cenas com grade, tokens, paredes, névoa e luz; mapa geográfico nas bases; sem camadas" },
           { mark: "partial", text: "mapa geográfico nas bases; de mundo, por plugin" },
           { mark: "no", text: "não" },
           { mark: "partial", text: "mapa geográfico nas bases de dados" },
