@@ -856,7 +856,7 @@ export const en: Copy = {
       },
       {
         q: "Can I download it now?",
-        aHtml: ["Yes. The test version is on the <a href=\"/en/download/\">downloads page</a>, with installers for macOS (Apple chip), Windows, Linux x64, Android and iPad and iPhone (through AltStore Classic), and UniVerso’s packages. The code is open source, under the MPL-2.0, at <a href=\"https://github.com/SergioSJS/verso\">github.com/SergioSJS/verso</a>. It is a test version, not V1, and there is no date for V1. To get an e-mail when a new version comes out, leave yours on the list."],
+        aHtml: ["Yes. The test version is on the <a href=\"/en/download/\">downloads page</a>, with installers for macOS (Apple chip or Intel), Windows, Linux (x64 and ARM64), Android and iPad and iPhone (through AltStore Classic), and UniVerso’s packages. The code is open source, under the MPL-2.0, at <a href=\"https://github.com/SergioSJS/verso\">github.com/SergioSJS/verso</a>. It is a test version, not V1, and there is no date for V1. To get an e-mail when a new version comes out, leave yours on the list."],
       },
     ],
   },
@@ -874,7 +874,7 @@ export const en: Copy = {
       today: {
         title: "What it does today",
         introHtml:
-          "All of this is in the test releases: on a Mac with an Apple chip, on Windows 11, on Linux (x64), on Android, on iPad and iPhone (through AltStore Classic; through AltStore PAL later, and in Brazil only for now), and in a browser through a UniVerso. What is ready but has not yet shipped in a test release is in the <a href=\"#roadmap\">roadmap</a>.",
+          "All of this is in the test releases: on a Mac (Apple chip or Intel), on Windows 11, on Linux (x64 and ARM64), on Android, on iPad and iPhone (through AltStore Classic; through AltStore PAL later, and in Brazil only for now), and in a browser through a UniVerso. What is ready but has not yet shipped in a test release is in the <a href=\"#roadmap\">roadmap</a>.",
         groups: [
           {
             title: "Writing",
@@ -1045,7 +1045,15 @@ export const en: Copy = {
               { lead: "A folder is a campaign.", textHtml: "The folder’s owner turns it into a table, invites players with a single-use link and releases each note to the whole table or to some players; each note says who sees it. A folder can have more than one table, each with its own chat." },
               { lead: "One access model.", textHtml: "Any note, board, file or folder has the Access window: who does not see it, who sees it and who edits it. A player who edits a board edits it live, with only what they may see, and can put pictures into it; four rights, all off at first, say the rest: images, files, creating notes and creating boards." },
               { lead: "Read links, no account.", textHtml: "From the UniVerso, a folder or a note at an address anyone opens in a browser to read, with an expiry and a passphrase if you want, and that you revoke. A reader does not receive the game master’s secrets." },
+              { lead: "Boards in shared folders.", textHtml: "Someone who receives a shared folder opens its boards with every card in place, and edits them together, live." },
               { lead: "Sync with a cloud you already have.", textHtml: "In the desktop and Android apps, a folder can stay in step with a WebDAV server (Nextcloud and the like) or an S3 bucket (Amazon, MinIO, Cloudflare R2), with no server of your own. The app checks the service before it uses it." },
+            ],
+          },
+          {
+            title: "More computers",
+            state: "ready",
+            items: [
+              { lead: "Intel Macs and Linux ARM64.", textHtml: "Apps for those computers too: a Raspberry Pi 4 or 5 on Linux, for one." },
             ],
           },
           {
@@ -1054,11 +1062,9 @@ export const en: Copy = {
               { lead: "More of the Table.", textHtml: "The game master’s dashboard, showing a note to the table, sessions, “new” notices, seeing as a player sees, a players’ area on boards and map pins." },
               { lead: "Dropbox, OneDrive and Google Drive.", textHtml: "Sync with those services, besides the WebDAV and S3 that already exist." },
               { lead: "Files Dropbox and Google Drive keep only in the cloud.", textHtml: "On a Mac, a file those services keep only in the cloud is never read as deleted, as with iCloud already." },
-              { lead: "Boards in shared folders.", textHtml: "Someone who receives a shared folder opens its boards with every card in place, and edits them together, live." },
               { lead: "Confirming it is you on a linked device.", textHtml: "The system’s own check and a key for each device." },
               { lead: "A signed Windows app.", textHtml: "No SmartScreen warning when installing. The Mac app is not notarized by Apple: it opens through System Settings’ “Open Anyway”, once." },
               { lead: "Merging by block what two people edited offline.", textHtml: "Two people who edited the same note offline have their edits merged, not copied." },
-              { lead: "Intel Macs and Linux ARM64.", textHtml: "Apps for those computers too." },
               { lead: "Made for screen readers.", textHtml: "The whole app usable with a screen reader." },
             ],
           },
@@ -1176,7 +1182,7 @@ export const en: Copy = {
         mac: {
           platform: "macOS, Apple chip (M1, M2, M3, M4…)",
           noteHtml:
-            "Open the <code>.zip</code> and drag the app into Applications. The first time: System Settings › Privacy &amp; Security › <strong>Open Anyway</strong> (the app is signed ad hoc). It does not run on a Mac with an Intel processor.",
+            "Open the <code>.zip</code> and drag the app into Applications. The first time: System Settings › Privacy &amp; Security › <strong>Open Anyway</strong> (the app is signed ad hoc). For a Mac with an Intel processor, the file ending in <code>-macos-x64.zip</code>, under “Other files of this release”.",
         },
         windows: {
           platform: "Windows 10 or 11 (x64)",

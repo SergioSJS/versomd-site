@@ -857,7 +857,7 @@ export const ptBR: Copy = {
       },
       {
         q: "Posso baixar já?",
-        aHtml: ["Pode. A versão de teste está na <a href=\"/baixar/\">página de downloads</a>, com instaladores para macOS (chip Apple), Windows, Linux x64, Android e iPad e iPhone (pelo AltStore Classic), e os pacotes do UniVerso. O código é aberto, sob a MPL-2.0, em <a href=\"https://github.com/SergioSJS/verso\">github.com/SergioSJS/verso</a>. É uma versão de teste, não a V1, e não há data para a V1. Para receber um e-mail quando sair uma versão nova, deixe o seu na lista."],
+        aHtml: ["Pode. A versão de teste está na <a href=\"/baixar/\">página de downloads</a>, com instaladores para macOS (chip Apple ou Intel), Windows, Linux (x64 e ARM64), Android e iPad e iPhone (pelo AltStore Classic), e os pacotes do UniVerso. O código é aberto, sob a MPL-2.0, em <a href=\"https://github.com/SergioSJS/verso\">github.com/SergioSJS/verso</a>. É uma versão de teste, não a V1, e não há data para a V1. Para receber um e-mail quando sair uma versão nova, deixe o seu na lista."],
       },
     ],
   },
@@ -875,7 +875,7 @@ export const ptBR: Copy = {
       today: {
         title: "O que já faz",
         introHtml:
-          "Tudo isto está nas versões de teste: no Mac com chip Apple, no Windows 11, no Linux (x64), no Android, no iPad e no iPhone (pela AltStore Classic; pela AltStore PAL, depois e por enquanto só no Brasil), e no navegador por um UniVerso. O que está pronto mas ainda não saiu numa versão de teste fica no <a href=\"#roteiro\">roteiro</a>.",
+          "Tudo isto está nas versões de teste: no Mac (chip Apple ou Intel), no Windows 11, no Linux (x64 e ARM64), no Android, no iPad e no iPhone (pela AltStore Classic; pela AltStore PAL, depois e por enquanto só no Brasil), e no navegador por um UniVerso. O que está pronto mas ainda não saiu numa versão de teste fica no <a href=\"#roteiro\">roteiro</a>.",
         groups: [
           {
             title: "Escrever",
@@ -1046,7 +1046,15 @@ export const ptBR: Copy = {
               { lead: "Uma pasta é uma campanha.", textHtml: "O dono da pasta a transforma numa mesa, convida os jogadores por um link de uso único e libera cada nota para a mesa toda ou para alguns jogadores; cada nota diz quem a vê. Uma pasta pode ter mais de uma mesa, cada uma com a sua conversa." },
               { lead: "Um só modelo de acesso.", textHtml: "Qualquer nota, board, arquivo ou pasta tem a janela Acesso, com quem não vê, quem vê e quem edita. O jogador que edita um board o edita ao vivo, só com o que pode ver, e pode pôr imagens nele; quatro direitos, todos desligados de início, dizem o resto: imagens, arquivos, criar notas e criar boards." },
               { lead: "Link de leitura, sem conta.", textHtml: "Do UniVerso, uma pasta ou uma nota num endereço que qualquer pessoa abre no navegador para ler, com prazo e senha se você quiser, e que você revoga. Quem lê não recebe os segredos do mestre." },
+              { lead: "Boards em pastas partilhadas.", textHtml: "Quem recebe uma pasta partilhada abre os boards dela com cada cartão no seu lugar, e os edita junto, ao vivo." },
               { lead: "Sincronizar com uma nuvem que você já tem.", textHtml: "No app do computador e no do Android, uma pasta pode ficar em dia com um WebDAV (Nextcloud e parecidos) ou com um bucket S3 (Amazon, MinIO, Cloudflare R2), sem servidor seu. O app confere o serviço antes de usar." },
+            ],
+          },
+          {
+            title: "Mais computadores",
+            state: "ready",
+            items: [
+              { lead: "Mac com Intel e Linux ARM64.", textHtml: "Apps para esses computadores também: um Raspberry Pi 4 ou 5 com Linux, por exemplo." },
             ],
           },
           {
@@ -1055,11 +1063,9 @@ export const ptBR: Copy = {
               { lead: "Mais da Mesa.", textHtml: "O painel do mestre, mostrar uma nota à mesa, sessões, avisos de “novo”, ver como um jogador vê, uma área dos jogadores nos boards e pinos de mapa." },
               { lead: "Dropbox, OneDrive e Google Drive.", textHtml: "A sincronização com esses serviços, além do WebDAV e do S3 que já existem." },
               { lead: "Arquivos que o Dropbox e o Google Drive deixam só na nuvem.", textHtml: "No Mac, um arquivo que esses serviços guardam só na nuvem nunca é lido como apagado, como já acontece com o iCloud." },
-              { lead: "Boards em pastas partilhadas.", textHtml: "Quem recebe uma pasta partilhada abre os boards dela com cada cartão no seu lugar, e os edita junto, ao vivo." },
               { lead: "Confirmar que é você num aparelho ligado.", textHtml: "A verificação do sistema e uma chave por aparelho." },
               { lead: "App do Windows assinado.", textHtml: "Sem o aviso do SmartScreen na instalação. O app do Mac não é notarizado pela Apple: ele abre pelo “Abrir mesmo assim” dos Ajustes do Sistema, uma vez." },
               { lead: "Juntar por bloco o que duas pessoas editaram offline.", textHtml: "Duas pessoas que editaram a mesma nota sem conexão têm as edições juntadas, não copiadas." },
-              { lead: "Mac com Intel e Linux ARM64.", textHtml: "Apps para esses computadores também." },
               { lead: "Feito para leitor de tela.", textHtml: "O app inteiro usável com um leitor de tela." },
             ],
           },
@@ -1177,7 +1183,7 @@ export const ptBR: Copy = {
         mac: {
           platform: "macOS, chip Apple (M1, M2, M3, M4…)",
           noteHtml:
-            "Abra o <code>.zip</code> e arraste o app para Aplicativos. Na primeira vez: Ajustes do Sistema › Privacidade e Segurança › <strong>Abrir Mesmo Assim</strong> (o app é assinado ad hoc). Não roda em Mac com processador Intel.",
+            "Abra o <code>.zip</code> e arraste o app para Aplicativos. Na primeira vez: Ajustes do Sistema › Privacidade e Segurança › <strong>Abrir Mesmo Assim</strong> (o app é assinado ad hoc). Para um Mac com processador Intel, o arquivo que termina em <code>-macos-x64.zip</code>, em “Outros arquivos desta versão”.",
         },
         windows: {
           platform: "Windows 10 ou 11 (x64)",
