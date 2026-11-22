@@ -1198,6 +1198,12 @@ export const ptBR: Copy = {
         detected: "Seu sistema parece ser {os}.",
         button: "Baixar para {os}",
         linuxAlso: "Ou, como pacote do sistema:",
+        target: { macArm: "macOS, chip Apple", macIntel: "macOS, Mac com Intel", linuxX64: "Linux x64", linuxArm: "Linux ARM64" },
+        otherArch: "Para o outro processador:",
+        archHintHtml: {
+          macos: "Não dá para saber, daqui, qual é o seu Mac. No menu Apple › <strong>Sobre Este Mac</strong>: se disser “Chip”, é chip Apple; se disser “Processador”, é Intel.",
+          linux: "Não dá para saber, daqui, qual é o seu processador. Num terminal, <code>uname -m</code> diz <code>x86_64</code> (x64) ou <code>aarch64</code> (ARM64).",
+        },
         missing: "A versão {version} não tem arquivo para {os}.",
         alsoOther: "{channel} {version}:",
         unknown: "Não reconhecemos o seu sistema, ou o Verso ainda não tem app para ele. Escolha o arquivo na lista abaixo.",
@@ -1238,7 +1244,12 @@ export const ptBR: Copy = {
         mac: {
           platform: "macOS, chip Apple (M1, M2, M3, M4…)",
           noteHtml:
-            "Abra o <code>.zip</code> e arraste o app para Aplicativos. Na primeira vez: Ajustes do Sistema › Privacidade e Segurança › <strong>Abrir Mesmo Assim</strong> (o app é assinado ad hoc). Para um Mac com processador Intel, o arquivo que termina em <code>-macos-x64.zip</code>, em “Outros arquivos desta versão”.",
+            "Abra o <code>.zip</code> e arraste o app para Aplicativos. Na primeira vez: Ajustes do Sistema › Privacidade e Segurança › <strong>Abrir Mesmo Assim</strong> (o app é assinado ad hoc).",
+        },
+        macIntel: {
+          platform: "macOS, Mac com processador Intel",
+          noteHtml:
+            "Abra o <code>.zip</code> e arraste o app para Aplicativos. Na primeira vez: Ajustes do Sistema › Privacidade e Segurança › <strong>Abrir Mesmo Assim</strong> (o app é assinado ad hoc).",
         },
         windows: {
           platform: "Windows 10 ou 11 (x64)",
@@ -1249,12 +1260,24 @@ export const ptBR: Copy = {
           platform: "Linux x64, qualquer distribuição (AppImage)",
           noteHtml: "Permita executá-lo como programa (ou <code>chmod +x {file}</code>) e dê dois cliques nele.",
         },
+        appImageArm: {
+          platform: "Linux ARM64, qualquer distribuição (AppImage)",
+          noteHtml: "Permita executá-lo como programa (ou <code>chmod +x {file}</code>) e dê dois cliques nele.",
+        },
         deb: {
           platform: "Linux x64: Ubuntu 22.04+, Debian 12+, Linux Mint, Pop!_OS",
           noteHtml: "Num terminal, na pasta em que o baixou: <code>sudo apt install ./{file}</code>",
         },
+        debArm: {
+          platform: "Linux ARM64: Ubuntu 22.04+, Debian 12+, Linux Mint, Pop!_OS",
+          noteHtml: "Num terminal, na pasta em que o baixou: <code>sudo apt install ./{file}</code>",
+        },
         rpm: {
           platform: "Linux x64: Fedora 36+",
+          noteHtml: "Num terminal, na pasta em que o baixou: <code>sudo dnf install ./{file}</code>",
+        },
+        rpmArm: {
+          platform: "Linux ARM64: Fedora 36+",
           noteHtml: "Num terminal, na pasta em que o baixou: <code>sudo dnf install ./{file}</code>",
         },
         android: {
@@ -1268,8 +1291,10 @@ export const ptBR: Copy = {
             "Pela AltStore Classic, que assina o app com o seu próprio Apple ID: veja <a href=\"/wiki/verso-no-celular-e-no-tablet/#o-app-para-ipad-e-iphone\">O app para iPad e iPhone</a>.",
         },
         cliMac: { platform: "Mac, chip Apple", noteHtml: "O comando <code>verso</code>, compactado." },
+        cliMacIntel: { platform: "Mac, processador Intel", noteHtml: "O comando <code>verso</code>, compactado." },
         cliWindows: { platform: "Windows (x64)", noteHtml: "O comando <code>verso</code>, compactado." },
         cliLinux: { platform: "Linux (x64)", noteHtml: "O comando <code>verso</code>, compactado." },
+        cliLinuxArm: { platform: "Linux (ARM64)", noteHtml: "O comando <code>verso</code>, compactado." },
         serverDebX64: { platform: "Ubuntu, Debian · x64", noteHtml: "Pacote <code>.deb</code>, para instalar à mão." },
         serverDebArm: { platform: "Ubuntu, Debian · ARM64", noteHtml: "Pacote <code>.deb</code>, para instalar à mão." },
         serverRpmX64: { platform: "Fedora, RHEL, Oracle Linux · x64", noteHtml: "Pacote <code>.rpm</code>, para instalar à mão." },

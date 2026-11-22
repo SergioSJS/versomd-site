@@ -57,10 +57,38 @@ const shown = channels.map((c) => ({ ...c, files: classify(c.release), copy: pag
 const primary = shown[0];
 const secondary = shown[1];
 
-// The visitor's system → the file recommended for it (Linux: the AppImage,
-// with the packages after it).
-const OS_KIND: Record<DownloadOs, AppKind> = { macos: "mac", windows: "windows", linux: "appImage", android: "android", ios: "ios" };
-const OSES = Object.keys(OS_KIND) as DownloadOs[];
+// The visitor's system → the files recommended for it. A Mac and a Linux
+// machine come in two processor kinds, which the page's script tells (User-
+// Agent Client Hints; the User-Agent string cannot): a panel for each, plus
+// one for "could not tell" that offers both with a line on how to tell. The
+// other systems have one file each.
+type Panel = {
+  os: DownloadOs;
+  arch: "any" | "arm" | "x64" | "unknown";
+  /** The files offered as buttons, the first one first. */
+  main: AppKind[];
+  /** Linux: the packages after the AppImage. */
+  packages: AppKind[];
+  /** The other processor's files, listed under the recommended ones. */
+  other: AppKind[];
+  /** What the box calls the system ({os} of "Your system looks like {os}"). */
+  name: string;
+  /** The name on each main file's button. */
+  buttons: string[];
+};
+const t = page.recommend.target;
+const hints: Partial<Record<DownloadOs, string>> = { macos: page.recommend.archHintHtml.macos, linux: page.recommend.archHintHtml.linux };
+const panels: Panel[] = [
+  { os: "macos", arch: "arm", main: ["mac"], packages: [], other: ["macIntel"], name: t.macArm, buttons: [t.macArm] },
+  { os: "macos", arch: "x64", main: ["macIntel"], packages: [], other: ["mac"], name: t.macIntel, buttons: [t.macIntel] },
+  { os: "macos", arch: "unknown", main: ["mac", "macIntel"], packages: [], other: [], name: page.os.macos, buttons: [t.macArm, t.macIntel] },
+  { os: "windows", arch: "any", main: ["windows"], packages: [], other: [], name: page.os.windows, buttons: [page.os.windows] },
+  { os: "linux", arch: "x64", main: ["appImage"], packages: ["deb", "rpm"], other: ["appImageArm", "debArm", "rpmArm"], name: t.linuxX64, buttons: [t.linuxX64] },
+  { os: "linux", arch: "arm", main: ["appImageArm"], packages: ["debArm", "rpmArm"], other: ["appImage", "deb", "rpm"], name: t.linuxArm, buttons: [t.linuxArm] },
+  { os: "linux", arch: "unknown", main: ["appImage", "appImageArm"], packages: ["deb", "debArm", "rpm", "rpmArm"], other: [], name: page.os.linux, buttons: [t.linuxX64, t.linuxArm] },
+  { os: "android", arch: "any", main: ["android"], packages: [], other: [], name: page.os.android, buttons: [page.os.android] },
+  { os: "ios", arch: "any", main: ["ios"], packages: [], other: [], name: page.os.ios, buttons: [page.os.ios] },
+];
 
 const groups: { id: string; title: string; kinds: readonly FileKind[] }[] = [
   { id: "app", title: page.groups.app, kinds: APP_KINDS },
@@ -84,52 +112,74 @@ const sourceLine = fill(releases.source === "github" ? page.source.github : page
         <div class="wrap">
           <div class="dl-recommend">
             <h2 id={page.recommend.id}><SectionMark to={page.recommend.id} />{page.recommend.title}</h2>
-            {OSES.map((os) => {
-              const kind = OS_KIND[os];
-              const file = primary.files.files[kind];
-              const other = secondary?.files.files[kind];
-              const osName = page.os[os];
+            {panels.map((panel) => {
+              const files = primary.files.files;
+              const have = panel.main.filter((k) => files[k]);
+              const hint = panel.arch === "unknown" ? hints[panel.os] ?? "" : "";
+              const seen: string[] = [];
               return (
-                <div class="dl-rec" data-os={os} hidden>
-                  <p class="dl-rec-detected" set:html={fill(page.recommend.detected, { os: osName })} />
-                  {file ? (
-                    <>
-                      <p class="dl-rec-action">
-                        <a class="button" href={file.url}>{fill(page.recommend.button, { os: osName })}</a>
-                        <span class="dl-rec-file">
-                          <span class="dl-name">{file.name}</span>
-                          <span class="dl-rec-meta">
-                            {primary.copy.name} {primary.release.version}, {formatSize(file.size, locale)}
-                          </span>
-                        </span>
-                      </p>
-                      <p class="dl-note" set:html={fill(page.kinds[kind].noteHtml, { file: file.name })} />
-                      {os === "linux" && (
-                        <>
-                          <p class="dl-rec-also">{page.recommend.linuxAlso}</p>
-                          <ul class="dl-rec-list">
-                            {items(primary.files.files, ["deb", "rpm"]).map(({ kind: k, asset }) => (
-                              <li>
-                                <a href={asset.url}>{asset.name}</a> <span class="dl-rec-meta">{page.kinds[k].platform}, {formatSize(asset.size, locale)}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </>
-                      )}
-                    </>
-                  ) : (
-                    <p class="dl-rec-missing">{fill(page.recommend.missing, { version: primary.release.version, os: osName })}</p>
+                <div class="dl-rec" data-os={panel.os} data-arch={panel.arch} data-kinds={panel.arch === "unknown" ? "" : panel.main.join(" ")} hidden>
+                  <p class="dl-rec-detected" set:html={fill(page.recommend.detected, { os: panel.name })} />
+                  {hint && <p class="dl-rec-hint" set:html={hint} />}
+                  {have.length === 0 && (
+                    <p class="dl-rec-missing">{fill(page.recommend.missing, { version: primary.release.version, os: panel.name })}</p>
                   )}
-                  {secondary && other && (
-                    <p class="dl-rec-other">
-                      {fill(page.recommend.alsoOther, { channel: secondary.copy.name, version: secondary.release.version })}{" "}
-                      <a href={other.url}>{other.name}</a> <span class="dl-rec-meta">({formatSize(other.size, locale)})</span>
-                    </p>
+                  {panel.main.map((kind, i) => {
+                    const file = files[kind];
+                    if (!file) return null;
+                    const note = fill(page.kinds[kind].noteHtml, { file: file.name });
+                    const first = !seen.includes(note);
+                    seen.push(note);
+                    const other = secondary?.files.files[kind];
+                    return (
+                      <Fragment>
+                        <p class="dl-rec-action">
+                          <a class="button" href={file.url}>{fill(page.recommend.button, { os: panel.buttons[i] })}</a>
+                          <span class="dl-rec-file">
+                            <span class="dl-name">{file.name}</span>
+                            <span class="dl-rec-meta">
+                              {primary.copy.name} {primary.release.version}, {formatSize(file.size, locale)}
+                            </span>
+                          </span>
+                        </p>
+                        {first && <p class="dl-note" set:html={note} />}
+                        {secondary && other && (
+                          <p class="dl-rec-other">
+                            {fill(page.recommend.alsoOther, { channel: secondary.copy.name, version: secondary.release.version })}{" "}
+                            <a href={other.url}>{other.name}</a> <span class="dl-rec-meta">({formatSize(other.size, locale)})</span>
+                          </p>
+                        )}
+                      </Fragment>
+                    );
+                  })}
+                  {items(files, panel.packages).length > 0 && (
+                    <>
+                      <p class="dl-rec-also">{page.recommend.linuxAlso}</p>
+                      <ul class="dl-rec-list">
+                        {items(files, panel.packages).map(({ kind: k, asset }) => (
+                          <li>
+                            <a href={asset.url}>{asset.name}</a> <span class="dl-rec-meta">{page.kinds[k].platform}, {formatSize(asset.size, locale)}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  {items(files, panel.other).length > 0 && (
+                    <>
+                      <p class="dl-rec-also">{page.recommend.otherArch}</p>
+                      <ul class="dl-rec-list">
+                        {items(files, panel.other).map(({ kind: k, asset }) => (
+                          <li>
+                            <a href={asset.url}>{asset.name}</a> <span class="dl-rec-meta">{page.kinds[k].platform}, {formatSize(asset.size, locale)}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
                   )}
                 </div>
               );
             })}
-            <div class="dl-rec" data-os="unknown" hidden>
+            <div class="dl-rec" data-os="unknown" data-arch="any" hidden>
               <p>{page.recommend.unknown}</p>
             </div>
           </div>
@@ -286,25 +336,52 @@ const sourceLine = fill(releases.source === "github" ? page.source.github : page
     if (/^Linux$/i.test(platform) || /Linux|X11/.test(ua)) return "linux";
     return null;
   };
-  const KIND: Record<Os, string> = { macos: "mac", windows: "windows", linux: "appImage", android: "android", ios: "ios" };
+  // The processor, where the browser says it: User-Agent Client Hints
+  // (Chromium browsers). Safari and Firefox do not, and the User-Agent
+  // string says "Intel" on an Apple-chip Mac, so there the answer is
+  // "unknown" and the page offers both files. Never a guess.
+  type Arch = "arm" | "x64" | "unknown";
+  const detectArch = async (): Promise<Arch> => {
+    const nav = navigator as Navigator & {
+      userAgentData?: { getHighEntropyValues?: (hints: string[]) => Promise<{ architecture?: string; bitness?: string }> };
+    };
+    const ask = nav.userAgentData?.getHighEntropyValues;
+    if (!ask) return "unknown";
+    try {
+      const wait = new Promise<null>((resolve) => setTimeout(() => resolve(null), 1500));
+      const hints = await Promise.race([ask.call(nav.userAgentData, ["architecture", "bitness"]), wait]);
+      if (!hints) return "unknown";
+      const bits = hints.bitness ?? "";
+      if (bits === "32") return "unknown";
+      if (hints.architecture === "arm") return "arm";
+      if (hints.architecture === "x86") return "x64";
+    } catch {
+      // Refused or unsupported: the same as not knowing.
+    }
+    return "unknown";
+  };
 
   const box = document.querySelector<HTMLElement>("[data-recommend]");
   if (box) {
-    const os = detect();
-    const panel = box.querySelector<HTMLElement>(`[data-os="${os ?? "unknown"}"]`);
-    if (panel) {
-      panel.hidden = false;
-      box.hidden = false;
-    }
-    if (os) {
-      // The same file in the first channel's list gets the badge (read
-      // aloud with the item) and the highlight.
-      const item = document.querySelector<HTMLElement>(`.dl-channel [data-kind="${KIND[os]}"]`);
-      const badge = item?.querySelector<HTMLElement>("[data-badge]");
-      if (item && badge) {
-        item.classList.add("is-recommended");
-        badge.hidden = false;
+    void (async () => {
+      const os = detect();
+      const arch = os === "macos" || os === "linux" ? await detectArch() : "any";
+      const panel = box.querySelector<HTMLElement>(os ? `[data-os="${os}"][data-arch="${arch}"]` : `[data-os="unknown"]`);
+      if (panel) {
+        panel.hidden = false;
+        box.hidden = false;
       }
-    }
+      // The files the panel recommends get the badge (read aloud with the
+      // item) and the highlight in the first channel's list. A panel that
+      // could not tell the processor recommends neither.
+      for (const kind of (panel?.dataset.kinds ?? "").split(" ").filter(Boolean)) {
+        const item = document.querySelector<HTMLElement>(`.dl-channel [data-kind="${kind}"]`);
+        const badge = item?.querySelector<HTMLElement>("[data-badge]");
+        if (item && badge) {
+          item.classList.add("is-recommended");
+          badge.hidden = false;
+        }
+      }
+    })();
   }
 </script>

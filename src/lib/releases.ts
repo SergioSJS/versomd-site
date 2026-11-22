@@ -45,61 +45,8 @@ export function loadReleases(): Promise<LoadedReleases> {
   return loading;
 }
 
-/** What a release's file is for, by its name as the product's release
- *  workflow writes it (scripts/release-page.mjs `releaseFiles` there):
- *  `Verso-<v>-…` or, for a test release, `Verso-Beta-<v>-…`. */
-export const APP_KINDS = ["mac", "windows", "appImage", "deb", "rpm", "android", "ios"] as const;
-export const CLI_KINDS = ["cliMac", "cliWindows", "cliLinux"] as const;
-export const SERVER_KINDS = ["serverDebX64", "serverDebArm", "serverRpmX64", "serverRpmArm", "serverTarX64", "serverTarArm"] as const;
-export type AppKind = (typeof APP_KINDS)[number];
-export type CliKind = (typeof CLI_KINDS)[number];
-export type ServerKind = (typeof SERVER_KINDS)[number];
-export type FileKind = AppKind | CliKind | ServerKind;
-
-const PATTERNS: [FileKind, RegExp][] = [
-  ["mac", /^Verso(-Beta)?-.+-macos-arm64\.zip$/],
-  ["windows", /^Verso(-Beta)?-.+-windows-x64-setup\.exe$/],
-  ["appImage", /^Verso(-Beta)?-.+-linux-x86_64\.AppImage$/],
-  ["deb", /^Verso(-Beta)?-.+-linux-amd64\.deb$/],
-  ["rpm", /^Verso(-Beta)?-.+-linux-x86_64\.rpm$/],
-  ["android", /^Verso(-Beta)?-.+-android-arm64\.apk$/],
-  ["ios", /^Verso(-Beta)?-.+-ios\.ipa$/],
-  ["cliMac", /^verso-cli-.+-macos-arm64\.tar\.gz$/],
-  ["cliWindows", /^verso-cli-.+-windows-x64\.zip$/],
-  ["cliLinux", /^verso-cli-.+-linux-x86_64\.tar\.gz$/],
-  ["serverDebX64", /^universo-.+-amd64\.deb$/],
-  ["serverDebArm", /^universo-.+-arm64\.deb$/],
-  ["serverRpmX64", /^universo-.+-x86_64\.rpm$/],
-  ["serverRpmArm", /^universo-.+-aarch64\.rpm$/],
-  ["serverTarX64", /^universo-.+-x86_64\.tar\.gz$/],
-  ["serverTarArm", /^universo-.+-aarch64\.tar\.gz$/],
-];
-
-export interface Classified {
-  files: Partial<Record<FileKind, Asset>>;
-  /** The signed checksums list (`verso-<v>-SHA256SUMS`) and its signature. */
-  sums?: Asset;
-  sumsSig?: Asset;
-  /** Each file's own `.sig` (releases up to the bridge carry them). */
-  sigs: Asset[];
-  /** Anything the patterns above do not name: listed, never dropped. */
-  other: Asset[];
-}
-
-export function classify(release: Release): Classified {
-  const out: Classified = { files: {}, sigs: [], other: [] };
-  for (const a of release.assets) {
-    if (/-SHA256SUMS$/.test(a.name)) out.sums = a;
-    else if (/-SHA256SUMS\.sig$/.test(a.name)) out.sumsSig = a;
-    else if (/\.sig$/.test(a.name)) out.sigs.push(a);
-    else {
-      const kind = PATTERNS.find(([, re]) => re.test(a.name))?.[0];
-      if (kind && !out.files[kind]) out.files[kind] = a;
-      else out.other.push(a);
-    }
-  }
-  return out;
-}
+export { APP_KINDS, CLI_KINDS, SERVER_KINDS, classify } from "./releases-kinds.mjs";
+export type { AppKind, CliKind, ServerKind, FileKind, Classified } from "./releases-kinds.mjs";
 
 /** A file's size as GitHub shows it (1 MB = 1024 × 1024 bytes). */
 export function formatSize(bytes: number, locale: string): string {
