@@ -64,7 +64,7 @@ export const ptBR: Copy = {
       {
         kicker: "UniVerso",
         title: "O servidor é seu",
-        text: "Para uma casa, um time pequeno ou uma mesa de RPG — com a Mesa de rolagens, conversa e música, dados, oráculos e fichas — que quer partilhar pastas num servidor que alguém de confiança roda.",
+        text: "Para uma casa, um time pequeno ou uma mesa de RPG — com a Mesa de rolagens, conversa e música, dados, oráculos, fichas e uma mesa virtual no board, com tokens, névoa e luz — que quer partilhar pastas num servidor que alguém de confiança roda.",
       },
       {
         kicker: "MCP",
@@ -153,7 +153,7 @@ export const ptBR: Copy = {
       {
         page: "features",
         title: "Recursos",
-        text: "O que o Verso faz — escrever, ligar notas, boards, bases e as ferramentas de RPG — com telas do app, e o roteiro até a V1.",
+        text: "O que o Verso faz — escrever, ligar notas, boards, bases, as ferramentas de RPG e a mesa virtual — com telas do app, e o roteiro até a V1.",
         link: "Ver os recursos e o roteiro",
       },
       {
@@ -183,7 +183,7 @@ export const ptBR: Copy = {
         {
           term: "Sincronizar",
           textHtml:
-            "Uma pasta deste computador fica em dia com uma pasta do UniVerso. A mudança cruza ao salvar. Um arquivo mudado dos dois lados vira uma cópia ao lado, nunca uma perda; a primeira sincronização não apaga nada.",
+            "Uma pasta deste computador fica em dia com uma pasta do UniVerso. A mudança cruza ao salvar. Uma nota mudada nos dois lados sem conexão é juntada por bloco: o parágrafo que os dois mudaram fica na nota, numa caixa com as duas versões, e um board se junta por cartão e por traço. Uma imagem ou outro arquivo mudado dos dois lados vira uma cópia ao lado, nunca uma perda; a primeira sincronização não apaga nada.",
         },
         {
           term: "Partilhar e dar acesso",
@@ -198,7 +198,12 @@ export const ptBR: Copy = {
         {
           term: "A Mesa",
           textHtml:
-            "Uma pasta vira uma campanha, com um registro de conversa e rolagens que todo mundo da mesa vê. Quem rola é o servidor, com o nome de quem rolou; há rolagem secreta (só o mestre vê o resultado), imagens no chat e música que a mesa toda ouve.",
+            "Uma pasta vira uma campanha, que abre no painel da mesa: a última sessão, o que foi liberado, as fichas. Um registro de conversa e rolagens que todo mundo da mesa vê; quem rola é o servidor, com o nome de quem rolou. Há rolagem secreta (só o mestre vê o resultado), imagens no chat, música que a mesa toda ouve e um co-mestre, se o mestre quiser.",
+        },
+        {
+          term: "A mesa virtual",
+          textHtml:
+            "Num board com cenas, o servidor decide o que cada jogador recebe: o que os tokens dele veem, o que ele já explorou e o que a névoa não cobre. Paredes, luzes e o mapa sob a névoa nunca chegam ao aparelho dele, nem um pixel; cada movimento de token é julgado pelas paredes e portas, e o mestre pode pausar a cena.",
         },
         {
           term: "Convidar jogadores",
@@ -223,7 +228,7 @@ export const ptBR: Copy = {
         {
           term: "Lixeira",
           textHtml:
-            "O que é apagado fica 30 dias por padrão, com quem apagou e quando, e volta para o lugar com “Restaurar”.",
+            "O que é apagado fica 30 dias por padrão, com quem apagou e quando, e volta para o lugar com “Restaurar”. Uma pasta inteira apagada do servidor, pelo dono ou por quem administra, vai para a lixeira de pastas e volta como estava: membros, mesas, partilhas e links de leitura.",
         },
         {
           term: "Avisos",
@@ -249,6 +254,11 @@ export const ptBR: Copy = {
           term: "Instalar e manter",
           textHtml:
             "O instalador <code>universo.sh</code> pergunta antes de cada passo: instala, dá ao servidor um endereço <code>https</code> com o Caddy, cria o primeiro admin, faz backup — criptografado, se você quiser — e atualiza.",
+        },
+        {
+          term: "Confirmar que é você",
+          textHtml:
+            "Numa ação sensível — um convite, uma partilha, um link de leitura —, um Mac ou um Windows ligado ao servidor confirma com Touch ID ou Windows Hello, em vez de pedir a senha da conta, que fica como alternativa. No Linux e nos celulares, a senha.",
         },
         {
           term: "Console",
@@ -355,7 +365,7 @@ export const ptBR: Copy = {
         height: 760,
         alt: "O painel Sincronizar com o título “128 coisas esperam por você”. Cada item é uma nota que mudou em dois lugares, com os botões Comparar, Abrir as duas, Ficar com esta e Descartar cópia; ao comparar, aparecem as linhas que só estão de um lado, marcadas com menos e mais.",
         captionHtml:
-          "O que mudou dos dois lados vira uma cópia, e o Verso mostra a diferença para você escolher.",
+          "Quando não dá para juntar, o que mudou dos dois lados vira uma cópia, e o Verso mostra a diferença para você escolher.",
       },
       {
         stem: "verso-guardar-os-dois",
@@ -390,6 +400,11 @@ export const ptBR: Copy = {
         lead: "Não tem plugins.",
         textHtml:
           "Nem os do Obsidian, nem plugins próprios. Plugins de terceiros ficam para depois da V1; os do Obsidian não rodam no Verso.",
+      },
+      {
+        lead: "A mesa virtual não aplica regras de jogo.",
+        textHtml:
+          "Cenas, tokens, paredes, névoa, visão e luz estão no board, mas um gabarito de área só marca o lugar — não conta casas nem quem ficou dentro —, e a iniciativa é uma lista na ordem do mestre, com “já agiu”, sem rodadas nem turnos. As luzes de um mapa Universal VTT não são importadas.",
       },
       {
         lead: "Quem não tem conta só lê.",
@@ -866,7 +881,7 @@ export const ptBR: Copy = {
       meta: {
         title: "Recursos e roteiro — Verso",
         description:
-          "O que o Verso faz — escrever em Markdown, ligar notas, boards, bases, ferramentas de RPG, sincronizar com um servidor seu — e o que vem até a V1.",
+          "O que o Verso faz — escrever em Markdown, ligar notas, boards, bases, ferramentas de RPG, uma mesa virtual no board, sincronizar com um servidor seu — e o que vem até a V1.",
       },
       eyebrow: "Recursos",
       title: "O que o Verso faz, e o que vem depois.",
@@ -947,16 +962,34 @@ export const ptBR: Copy = {
               "Segredos do mestre: um bloco <code>&gt; [!secret]</code> na nota, ou num cartão de texto do board, que quem só pode ler a pasta partilhada nunca recebe.",
               "<code>dice: 1d20</code> rola com um clique, e uma tabela da nota sorteia uma linha; o resultado nunca é gravado na nota.",
               "Música e som na mesa: o mestre toca arquivos de som para todos ouvirem, e compartilha o som das páginas abertas no Verso.",
-              "Mapas do Watabou: o que você exporta de lá — uma masmorra, uma região, uma casa — vira uma pasta com a nota e um board com o desenho.",
+              "O painel da mesa: a última sessão, o que foi liberado e as fichas; o mestre abre e encerra a sessão, mostra uma nota à mesa toda e vê a mesa como um jogador a vê.",
+            ],
+          },
+          {
+            title: "A mesa virtual no board",
+            itemsHtml: [
+              "Cenas: um mapa — uma imagem, um vídeo ou um quadro desenhado no board — com grade quadrada ou hexagonal, que o Verso adivinha pelo arquivo, pelo nome ou pela própria imagem, e que você ajusta sobre o mapa.",
+              "Tokens feitos das notas, com a figura da nota ou uma feita no criador de tokens e a barra da ficha; o jogador move só os dele, com o mouse, as setas ou <code>W A S D</code>, e desfaz com <code>⌘Z</code>.",
+              "Paredes e portas, névoa pintada pelo mestre e a visão dos tokens: o jogador vê só o que os tokens dele veem, e o que já explorou fica esmaecido.",
+              "Iluminação: dia, penumbra ou escuro, escolhidos no menu da cena; tochas e luzes na cor que você escolher, que tremulam e param nas paredes, e visão no escuro por token.",
+              "Um trilho de modos na borda do board — Tokens, Desenho, Medir, Paredes, Névoa, Notas, Teleporte, Iluminação e Som —, com teclas; no celular, uma barra embaixo, na mesma ordem.",
+              "Régua nas unidades da cena, gabaritos de área (círculo, quadrado, cone e linha), auras em volta dos tokens, alvos com <code>T</code>, ping, Trazer todos aqui, pausar a cena e teleportes entre cenas e para outro board.",
+              "Som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 54 sons em domínio público vêm com o Verso.",
+              "Mapas animados: um vídeo como mapa, e chuva, neve ou névoa que passa sobre a cena.",
+              "Mapas do Watabou e do Universal VTT (Dungeondraft, DungeonFog, Dungeon Alchemist) viram uma cena com a grade, as paredes e as portas; um mapa do Watabou também entra no board aberto.",
+              "A janela do jogador, para uma TV ou uma segunda tela, mostra o board como aquele jogador o recebe; o mestre pode marcar um co-mestre, e os jogadores anotam dentro da cena.",
+              "Sem servidor também: numa pasta do computador, a visão dos tokens e a névoa funcionam para jogar sozinho.",
             ],
           },
           {
             title: "Com um UniVerso",
             itemsHtml: [
               "A pasta em dia entre seus computadores; a primeira sincronização não apaga nada.",
+              "Uma nota editada sem conexão em dois aparelhos é juntada por bloco, não copiada; um board, por cartão e por traço.",
               "Pastas partilhadas com outras contas, para ler ou para escrever.",
               "Notas, boards e bases editados junto, ao vivo, com o cursor e o nome de cada pessoa.",
-              "Uma lixeira de 30 dias, e um console para quem administra.",
+              "Uma lixeira de 30 dias, também para uma pasta inteira apagada do servidor, e um console para quem administra.",
+              "Num Mac ou num Windows ligado ao servidor, uma ação sensível se confirma com Touch ID ou Windows Hello.",
               "A mesma janela no navegador e no celular; no celular, as pastas que você escolher ficam guardadas e você escreve sem conexão.",
               "O app do computador também serve pastas: pela página da pasta, na rede de casa, com o celular se ligando por um QR code, ou pela internet, por um link da Cloudflare, sem domínio nem porta aberta; você aprova cada aparelho no computador.",
               "Um UniVerso também pode ter o seu link na internet, pela Cloudflare, sem domínio nem porta aberta.",
@@ -1019,7 +1052,7 @@ export const ptBR: Copy = {
         title: "Roteiro",
         introHtml:
           "O caminho até a V1, a versão do lançamento público: é um plano, não uma promessa — o que entra e em que ordem pode mudar, e não há datas.",
-        updated: { text: "Atualizado em 14 de novembro de 2026", dateTime: "2026-11-14" },
+        updated: { text: "Atualizado em 21 de novembro de 2026", dateTime: "2026-11-21" },
         states: { ready: "Pronto, na versão de teste", building: "Em construção", planned: "Até a V1", later: "Depois da V1" },
         count: { one: "{n} item", other: "{n} itens" },
         stops: { here: "Você está aqui", v1: "V1", v1Note: "o lançamento público" },
@@ -1046,8 +1079,31 @@ export const ptBR: Copy = {
               { lead: "Uma pasta é uma campanha.", textHtml: "O dono da pasta a transforma numa mesa, convida os jogadores por um link de uso único e libera cada nota para a mesa toda ou para alguns jogadores; cada nota diz quem a vê. Uma pasta pode ter mais de uma mesa, cada uma com a sua conversa." },
               { lead: "Um só modelo de acesso.", textHtml: "Qualquer nota, board, arquivo ou pasta tem a janela Acesso, com quem não vê, quem vê e quem edita. O jogador que edita um board o edita ao vivo, só com o que pode ver, e pode pôr imagens nele; quatro direitos, todos desligados de início, dizem o resto: imagens, arquivos, criar notas e criar boards." },
               { lead: "Link de leitura, sem conta.", textHtml: "Do UniVerso, uma pasta ou uma nota num endereço que qualquer pessoa abre no navegador para ler, com prazo e senha se você quiser, e que você revoga. Quem lê não recebe os segredos do mestre." },
+              { lead: "O painel da mesa.", textHtml: "A pasta da mesa abre num painel com a última sessão, o que foi liberado e as fichas. O mestre abre e encerra sessões, com o resumo das rolagens, mostra uma nota à mesa toda, vê a mesa como um jogador a vê e revela um pino do mapa só a alguns jogadores; quem ganha notas recebe um aviso." },
+              { lead: "Juntar por bloco o que foi editado offline.", textHtml: "Uma nota editada sem conexão em dois aparelhos é juntada por bloco, não copiada; o que os dois mudaram no mesmo parágrafo fica numa caixa de conflito dentro da nota, que o Obsidian mostra como um callout. Um board se junta por cartão e por traço." },
+              { lead: "Confirmar que é você num aparelho ligado.", textHtml: "Num Mac ou num Windows, Touch ID ou Windows Hello e uma chave do aparelho, no lugar da senha da conta; no Linux e nos celulares, a senha." },
+              { lead: "Apagar uma pasta do servidor.", textHtml: "O dono, ou quem administra, apaga uma pasta inteira; ela fica na lixeira de pastas e volta como estava, com membros, mesas e links." },
               { lead: "Boards em pastas partilhadas.", textHtml: "Quem recebe uma pasta partilhada abre os boards dela com cada cartão no seu lugar, e os edita junto, ao vivo." },
               { lead: "Sincronizar com uma nuvem que você já tem.", textHtml: "No app do computador e no do Android, uma pasta pode ficar em dia com um WebDAV (Nextcloud e parecidos) ou com um bucket S3 (Amazon, MinIO, Cloudflare R2), sem servidor seu. O app confere o serviço antes de usar." },
+            ],
+          },
+          {
+            title: "A mesa virtual no board",
+            state: "ready",
+            items: [
+              { lead: "Cenas e grade.", textHtml: "Um mapa no board — uma imagem, um vídeo ou um desenho — com grade quadrada ou hexagonal, alinhada sobre o mapa; o Verso adivinha a grade quando dá." },
+              { lead: "Tokens.", textHtml: "Feitos das notas, com a figura da nota ou uma do criador de tokens, o tamanho em casas e a barra da ficha; quem não vê a nota recebe só o nome e a figura públicos do token." },
+              { lead: "Paredes, portas e névoa.", textHtml: "O mestre desenha paredes e portas e pinta a névoa; nenhuma parede chega ao jogador, e o mapa sob a névoa não sai do servidor." },
+              { lead: "Visão dos tokens.", textHtml: "O jogador vê só o que os tokens dele veem, e o que já explorou fica esmaecido; a visão é calculada no servidor." },
+              { lead: "Iluminação.", textHtml: "Dia, penumbra ou escuro, luzes e tochas que param nas paredes, e visão no escuro; o jogador nunca recebe uma luz, só o brilho onde ele vê." },
+              { lead: "Um board só, com um trilho de modos.", textHtml: "Todos jogam no próprio board, em modos como numa mesa virtual: Tokens, Desenho, Medir, Paredes, Névoa, Notas, Teleporte, Iluminação e Som; no celular, uma barra embaixo." },
+              { lead: "Medir, marcar e chamar.", textHtml: "Régua, gabaritos de área, auras, alvos, ping, Trazer todos aqui, pausar a cena e a janela do jogador para uma TV." },
+              { lead: "Teleportes.", textHtml: "Pontos ligados pelo mestre, entre cenas e para outro board." },
+              { lead: "Som da cena.", textHtml: "Um som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 54 sons em domínio público vêm com o Verso." },
+              { lead: "Mapas animados.", textHtml: "Um vídeo como mapa, e chuva, neve ou névoa que passa." },
+              { lead: "Importar mapas.", textHtml: "Do Watabou, também para dentro do board aberto, e do Universal VTT, com a grade, as paredes e as portas." },
+              { lead: "Co-mestre e anotações dos jogadores.", textHtml: "O mestre marca um co-mestre na mesa; os jogadores desenham e escrevem dentro da cena." },
+              { lead: "Jogar sozinho.", textHtml: "Numa pasta do computador, sem servidor, a visão dos tokens e a névoa funcionam também." },
             ],
           },
           {
@@ -1060,12 +1116,9 @@ export const ptBR: Copy = {
           {
             state: "planned",
             items: [
-              { lead: "Mais da Mesa.", textHtml: "O painel do mestre, mostrar uma nota à mesa, sessões, avisos de “novo”, ver como um jogador vê, uma área dos jogadores nos boards e pinos de mapa." },
               { lead: "Dropbox, OneDrive e Google Drive.", textHtml: "A sincronização com esses serviços, além do WebDAV e do S3 que já existem." },
               { lead: "Arquivos que o Dropbox e o Google Drive deixam só na nuvem.", textHtml: "No Mac, um arquivo que esses serviços guardam só na nuvem nunca é lido como apagado, como já acontece com o iCloud." },
-              { lead: "Confirmar que é você num aparelho ligado.", textHtml: "A verificação do sistema e uma chave por aparelho." },
               { lead: "App do Windows assinado.", textHtml: "Sem o aviso do SmartScreen na instalação. O app do Mac não é notarizado pela Apple: ele abre pelo “Abrir mesmo assim” dos Ajustes do Sistema, uma vez." },
-              { lead: "Juntar por bloco o que duas pessoas editaram offline.", textHtml: "Duas pessoas que editaram a mesma nota sem conexão têm as edições juntadas, não copiadas." },
               { lead: "Feito para leitor de tela.", textHtml: "O app inteiro usável com um leitor de tela." },
             ],
           },
@@ -1077,6 +1130,8 @@ export const ptBR: Copy = {
               { lead: "Criptografia de ponta a ponta, opcional." },
               { lead: "O servidor MCP pela rede." },
               { lead: "Um agente que escreve nas notas, com a diferença à vista." },
+              { lead: "Geradores de mapas do próprio Verso.", textHtml: "Masmorras com paredes, portas e névoa, mapas hexagonais e mapas de pontos e caminhos (pointcrawl)." },
+              { lead: "Sons automáticos nas ações do board.", textHtml: "Uma porta que abre ou um teleporte tocam um dos sons do Verso, ouvido só por quem vê aquele lugar." },
             ],
           },
         ],
@@ -1091,7 +1146,7 @@ export const ptBR: Copy = {
       eyebrow: "UniVerso, o servidor do Verso",
       title: "O servidor é seu.",
       ledeHtml:
-        "O UniVerso é o Verso como servidor: um só programa, instalado por imagem Docker (amd64 e arm64), por pacote <code>.deb</code> ou <code>.rpm</code> com systemd, ou por um arquivo compactado. Nele ficam as contas e as pastas — pastas comuns de Markdown no disco do servidor. Ninguém se cadastra sozinho: quem administra convida, e também um mestre a quem ele deixou criar pastas, para as mesas dele. Cada pasta tem um dono, quem edita e quem só lê — e uma pasta pode virar a mesa de uma campanha de RPG.",
+        "O UniVerso é o Verso como servidor: um só programa, instalado por imagem Docker (amd64 e arm64), por pacote <code>.deb</code> ou <code>.rpm</code> com systemd, ou por um arquivo compactado. Nele ficam as contas e as pastas — pastas comuns de Markdown no disco do servidor. Ninguém se cadastra sozinho: quem administra convida, e também um mestre a quem ele deixou criar pastas, para as mesas dele. Cada pasta tem um dono, quem edita e quem só lê — e uma pasta pode virar a mesa de uma campanha de RPG, com uma mesa virtual nos boards, em que o servidor decide o que cada jogador vê.",
       stepsTitle: "Em três passos",
       featuresTitle: "O que ele faz",
       gallery: {
@@ -1112,7 +1167,7 @@ export const ptBR: Copy = {
       safety: {
         title: "Nada se perde",
         paragraphsHtml: [
-          "Medimos em 30 de outubro de 2026: edições feitas ao mesmo tempo por vários apps e navegadores, na mesma nota e no mesmo board, chegaram iguais em todo lugar e no disco, sem nada perdido nem repetido. Quando duas pessoas mudam o mesmo arquivo de lados diferentes, o resultado é uma cópia ao lado — nunca uma perda.",
+          "Medimos em 30 de outubro de 2026: edições feitas ao mesmo tempo por vários apps e navegadores, na mesma nota e no mesmo board, chegaram iguais em todo lugar e no disco, sem nada perdido nem repetido. Quando duas pessoas mudam a mesma nota sem conexão, ela é juntada por bloco, e o trecho que as duas mudaram fica na nota com as duas versões; um arquivo que não dá para juntar vira uma cópia ao lado — nunca uma perda.",
           "Enquanto as pessoas digitam, o servidor grava a nota no disco pelo menos a cada 5 segundos. Se a máquina cair, o que se perde são, no máximo, esses segundos.",
         ],
       },
@@ -1125,7 +1180,7 @@ export const ptBR: Copy = {
       },
       eyebrow: "Notas, mundos e RPG",
       roadmapHtml:
-        "O que falta aqui — camadas nos mapas, linhas do tempo, plugins — está, quando está planejado, no <a href=\"/recursos/#roteiro\">roteiro da V1</a>. A tabela conta o que o Verso já tem pronto, inclusive as ferramentas de RPG e a Mesa, que já estão na versão de teste.",
+        "O que falta aqui — camadas nos mapas, linhas do tempo, plugins — está, quando está planejado, no <a href=\"/recursos/#roteiro\">roteiro da V1</a>. A tabela conta o que o Verso já tem pronto, inclusive as ferramentas de RPG, a Mesa e a mesa virtual no board, que já estão na versão de teste.",
     },
     download: {
       meta: {
