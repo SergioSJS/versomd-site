@@ -54,7 +54,7 @@ const LABELS = {
 };
 
 const ASSET_EXT = /\.(png|jpe?g|gif|webp|svg)$/i;
-const report = { skipped: [], unresolved: [], missingAssets: [], assets: new Set() };
+const report = { skipped: [], unresolved: [], missingAssets: [], assets: new Map() };
 
 const slugify = (s) =>
   s.normalize("NFD").replace(/\p{M}+/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -138,9 +138,10 @@ function convert(page) {
 
   function asset(name) {
     const base = path.basename(name);
-    const src = path.join(verso, "demo-vault/assets", base);
-    if (!fs.existsSync(src)) { report.missingAssets.push(`${page.rel}: ${name}`); return null; }
-    report.assets.add(base);
+    // The English vault has its own pictures; the rest are kept once, in the pt-BR one.
+    const src = [LANGS[lang].dir, "demo-vault"].map((d) => path.join(verso, d, "assets", base)).find((f) => fs.existsSync(f));
+    if (!src) { report.missingAssets.push(`${page.rel}: ${name}`); return null; }
+    report.assets.set(base, src);
     return `/wiki-assets/${base}`;
   }
 
@@ -258,7 +259,7 @@ fs.writeFileSync(
   JSON.stringify({ version, commit: sha(verso), pages: counts }, null, 2) + "\n",
 );
 fs.mkdirSync(path.join(root, "public/wiki-assets"), { recursive: true });
-for (const a of report.assets) fs.copyFileSync(path.join(verso, "demo-vault/assets", a), path.join(root, "public/wiki-assets", a));
+for (const [a, src] of report.assets) fs.copyFileSync(src, path.join(root, "public/wiki-assets", a));
 
 console.log(`wiki-import: ${counts.pt} pt + ${counts.en} en pages, ${report.assets.size} assets, Verso ${version} @ ${sha(verso)}`);
 console.log(`skipped (not lessons): ${report.skipped.length} files`);
