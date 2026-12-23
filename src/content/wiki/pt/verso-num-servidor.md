@@ -38,6 +38,7 @@ O caminho mais curto: cole o arquivo compose, abra `http://<IP da máquina>:7340
 
 - O admin vem das variáveis `VERSO_ADMIN_EMAIL` e `VERSO_ADMIN_PASSWORD`, **só na primeira subida**. Sem elas, o log mostra um link de configuração que vale uma hora.
 - **Ninguém se cadastra sozinho**: o admin **convida**, com um link de uso único que vale sete dias, e vê quem o usou. Uma conta a quem o admin deu a permissão **cria pastas** também convida, só para as mesas das pastas dela e só para ler; no console, **Feito por** diz quem fez cada convite.
+- **Um nome por pessoa na mesa**: ninguém de uma pasta — o mestre, os membros e quem recebeu um compartilhamento dela — usa o nome de outro, nem com outras maiúsculas ou acentos. Quem aceita um convite com um nome que alguém da mesa já usa é perguntado ali mesmo por outro, e entra com ele; uma conta que já existe troca o nome da conta, que é o mesmo em todas as mesas, e a página diz por quê.
 - Cada pasta tem um **dono**, **editores** e **leitores**. O admin não entra numa pasta sem dar acesso a si mesmo — e isso fica no registro que o dono lê.
 - Senha esquecida: o admin gera um link de senha nova. Admin perdido: `universo admin reset <e-mail>` na própria máquina.
 - Celular perdido: na página da conta, no console, **Encerrar sessões e tokens** desconecta a conta de todo navegador e aparelho na hora e revoga os tokens dela, sem trocar a senha — e fica no registro.
@@ -115,7 +116,7 @@ Arquivos que o iCloud ou o OneDrive deixaram só na nuvem aparecem em **Ajustes 
 
 Enquanto a sincronização está conectada, uma nota aberta aqui **entra na mesma sala** de quem a abriu no navegador ou noutro aparelho: vocês editam juntos, ao vivo, com o cursor e o nome de cada um. O servidor grava a nota quando as edições assentam, e a sincronização traz o arquivo para este computador — nenhuma cópia de conflito do seu próprio texto.
 
-- Ao lado do título, e na barra de status, a nota diz o estado em palavras: *ao vivo, com Ana e Bia*, *ao vivo, só você*, *pondo em dia…* enquanto o que você mudou sem rede é enviado antes de entrar.
+- Ao lado do título, e na barra de status, a nota diz o estado em palavras: *ao vivo, com Ana e Bia*, *ao vivo, só você* (*também em outra janela*, quando é a sua própria), *pondo em dia…* enquanto o que você mudou sem rede é enviado antes de entrar.
 - **A rede caiu?** A nota fica *local — sem conexão*: o seu texto continua na tela e é salvo neste computador. Quando a rede volta, a nota volta para a sala e o que você digitou se junta, letra por letra, ao que os outros digitaram. Se a sala já é outra (passou muito tempo, o servidor reiniciou), a sincronização compara como sempre — e, se os dois lados mudaram, a sua versão fica numa cópia ao lado. Nada se perde.
 - **Pausar** a sincronização deixa a nota *local — sincronização pausada* até você retomar.
 - Quem só **lê** a pasta aparece na nota, com o nome, e não digita.

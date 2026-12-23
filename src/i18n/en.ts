@@ -911,7 +911,7 @@ export const en: Copy = {
               "Backlinks, outgoing links and the links that lead to no note yet.",
               "Where a note is named without a link, one click makes the link — one by one, or all at once, seeing first what changes.",
               "Renaming a note updates every link to it.",
-              "A graph of the notes to explore.",
+              "A graph of the notes and the boards that opens whole and still, with names that never cover one another and a colour per folder.",
             ],
           },
           {
@@ -935,14 +935,17 @@ export const en: Copy = {
             itemsHtml: [
               "A file tree with multiple selection, stickers, colours and covers.",
               "Folder pages, manual order and focuses, shared with make.md.",
-              "The daily note, with a calendar, and the notes of the week, the month, the quarter and the year; templates offered when a note is made.",
+              "A calendar by month, by week with the hours or as an agenda, with everything that has a date in your notes; an event is a note, can repeat, and changes day when you drag it.",
+              "Your Google, Outlook or iCloud calendars inside Verso’s own, only to read, in the app on a computer and on a phone; and sums with dates, such as “today + 45 days”.",
+              "The daily note and the notes of the week, the month, the quarter and the year; templates offered when a note is made.",
               "Version history: who changed a note and when, the difference between versions, and an older version brought back.",
             ],
           },
           {
             title: "Reading and keeping",
             itemsHtml: [
-              "A PDF reader with two-page spreads, pictures, audio and HTML files.",
+              "A PDF reader that opens where you stopped, with contents, search, bookmarks and passages marked in four colours, kept in a note beside it; the PDF itself is never changed.",
+              "Pictures, audio and HTML files; a diagram or a picture of a note opens large, in the whole window.",
               "Web pages kept as notes.",
               "A <code>.md</code> file opens by itself, with no folder, as in a notepad; a JSON, YAML, TOML, XML or CSV file opens as a diagram.",
             ],
@@ -968,9 +971,10 @@ export const en: Copy = {
             title: "The virtual tabletop on the board",
             itemsHtml: [
               "Scenes: a map — a picture, a video or a frame drawn on the board — with a square or hex grid, which Verso guesses from the file, its name or the picture itself, and which you adjust over the map.",
-              "Tokens made from notes, with the note’s picture or one made in the token maker, and the sheet’s bar; a player moves only their own, with the mouse, the arrows or <code>W A S D</code>, and undoes with <code>⌘Z</code>.",
-              "Walls and doors, fog painted by the game master, and token vision: a player sees only what their tokens see, and what they explored before stays dimmed.",
-              "Lighting: daylight, dim or dark, picked in the scene’s menu; torches and lights in the colour you choose, which flicker and stop at the walls, and darkvision per token.",
+              "Tokens made from notes, with the note’s picture or one made in the token maker, from a quarter of a square to eight squares; a player moves only their own, with the mouse, a finger, the arrows or <code>W A S D</code>, and undoes with <code>⌘Z</code>.",
+              "Hit points typed on the token (<code>-9</code>, <code>+3</code>, <code>-9/2</code>), states such as prone or poisoned drawn on it, several tokens at once, and an initiative list in the game master’s order.",
+              "Walls, half walls and doors, which players open with a click when they are not locked; fog painted by the game master, and token vision: a player sees only what their tokens see, and what they explored before stays dimmed.",
+              "Lighting: daylight, dim or dark, picked in the scene’s menu; torches and lights in the colour you choose, which flicker and stop at the walls, darkvision per token, and the torch a player lights and puts out on their own token.",
               "A mode rail on the board’s edge — Tokens, Drawing, Measure, Walls, Fog, Notes, Teleport, Lighting and Sound — with keys; on a phone, a bar at the bottom, in the same order.",
               "A ruler in the scene’s units, area templates (round, square, cone and line), auras round tokens, targets with <code>T</code>, pings, Bring everyone here, pausing the scene, and teleports between scenes and to another board.",
               "Sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 54 public-domain sounds come with Verso.",
@@ -1051,7 +1055,7 @@ export const en: Copy = {
         title: "Roadmap",
         introHtml:
           "The way to V1, the release for everyone: it is a plan, not a promise — what goes in and in what order may change, and there are no dates.",
-        updated: { text: "Updated 21 November 2026", dateTime: "2026-11-21" },
+        updated: { text: "Updated 23 December 2026", dateTime: "2026-12-23" },
         states: { ready: "Ready, in the test version", building: "Being built", planned: "Up to V1", later: "After V1" },
         count: { one: "{n} item", other: "{n} items" },
         stops: { here: "You are here", v1: "V1", v1Note: "the release for everyone" },
@@ -1091,8 +1095,8 @@ export const en: Copy = {
             state: "ready",
             items: [
               { lead: "Scenes and grids.", textHtml: "A map on the board — a picture, a video or a drawing — with a square or hex grid, aligned over the map; Verso guesses the grid where it can." },
-              { lead: "Tokens.", textHtml: "Made from notes, with the note’s picture or one from the token maker, their size in cells and the sheet’s bar; someone who does not see the note receives only the token’s public name and picture." },
-              { lead: "Walls, doors and fog.", textHtml: "The game master draws walls and doors and paints the fog; no wall reaches a player, and the map under the fog never leaves the server." },
+              { lead: "Tokens.", textHtml: "Made from notes, with the note’s picture or one from the token maker, their size in cells, states and the sheet’s bar; someone who does not see the note receives only the token’s public name and picture." },
+              { lead: "Walls, doors and fog.", textHtml: "The game master draws walls and doors and paints the fog; players open the doors that are not locked; no wall reaches a player, and the map under the fog never leaves the server." },
               { lead: "Token vision.", textHtml: "A player sees only what their tokens see, and what they explored stays dimmed; sight is worked out on the server." },
               { lead: "Lighting.", textHtml: "Daylight, dim or dark, lights and torches that stop at the walls, and darkvision; a player is never sent a light, only the glow where they see." },
               { lead: "One board, with a mode rail.", textHtml: "Everyone plays on the board itself, in modes as at a virtual tabletop: Tokens, Drawing, Measure, Walls, Fog, Notes, Teleport, Lighting and Sound; on a phone, a bar at the bottom." },
@@ -1103,6 +1107,16 @@ export const en: Copy = {
               { lead: "Importing maps.", textHtml: "From Watabou, also into the board that is open, and from Universal VTT, with the grid, the walls, the doors and the lights." },
               { lead: "A co-game master and the players’ annotations.", textHtml: "The game master marks a co-game master at the table; players draw and write inside the scene." },
               { lead: "Solo play.", textHtml: "In a folder on the computer, with no server, token vision and fog work too." },
+            ],
+          },
+          {
+            title: "Notes and the calendar",
+            state: "ready",
+            items: [
+              { lead: "The calendar.", textHtml: "Month, week or agenda, with every note that has a date; events made there, which are notes and can repeat, and sums with dates." },
+              { lead: "Your Google, Outlook or iCloud calendar.", textHtml: "Inside Verso’s calendar, only to read, by its secret address, which stays in the device’s keychain and never in the folder. In the app, not in the browser." },
+              { lead: "The PDF reader.", textHtml: "It opens where you stopped, with contents, search and marks in four colours, kept in a note beside the PDF." },
+              { lead: "A graph you can read.", textHtml: "It opens whole and still, the same each time, with a colour per folder and names that do not cover one another." },
             ],
           },
           {

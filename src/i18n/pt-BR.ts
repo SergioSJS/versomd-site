@@ -912,7 +912,7 @@ export const ptBR: Copy = {
               "Backlinks, links de saída e os links que ainda não levam a nenhuma nota.",
               "Onde uma nota é citada sem link, um clique faz o link — um por um, ou todos de uma vez, vendo antes o que muda.",
               "Renomear uma nota atualiza todos os links para ela.",
-              "Um grafo das notas, que você explora.",
+              "Um grafo das notas e dos boards que abre inteiro e parado, com nomes que não se cobrem e uma cor por pasta.",
             ],
           },
           {
@@ -936,14 +936,17 @@ export const ptBR: Copy = {
             itemsHtml: [
               "Uma árvore de arquivos com seleção múltipla, figurinhas, cores e capas.",
               "Páginas de pasta, ordem manual e focos, compartilhados com o make.md.",
-              "A nota do dia, com calendário, e as notas da semana, do mês, do trimestre e do ano; modelos oferecidos ao criar uma nota.",
+              "Um calendário por mês, por semana com as horas ou em agenda, com tudo o que tem data nas suas notas; um evento é uma nota, pode se repetir, e muda de dia quando você o arrasta.",
+              "Os seus calendários do Google, do Outlook ou do iCloud dentro do calendário do Verso, só para ler, no app do computador e do celular; e contas com datas, como “hoje + 45 dias”.",
+              "A nota do dia e as notas da semana, do mês, do trimestre e do ano; modelos oferecidos ao criar uma nota.",
               "Histórico de versões: quem mudou uma nota e quando, a diferença entre versões e uma versão antiga de volta.",
             ],
           },
           {
             title: "Ler e guardar",
             itemsHtml: [
-              "Um leitor de PDF com duas páginas lado a lado, imagens, áudio e arquivos HTML.",
+              "Um leitor de PDF que abre onde você parou, com sumário, busca, marcadores e trechos marcados em quatro cores, guardados numa nota ao lado; o PDF nunca é alterado.",
+              "Imagens, áudio e arquivos HTML; um diagrama ou uma imagem da nota abre ampliado na janela inteira.",
               "Páginas da web guardadas como notas.",
               "Um arquivo <code>.md</code> abre sozinho, sem pasta, como num bloco de notas; um JSON, YAML, TOML, XML ou CSV abre como diagrama.",
             ],
@@ -969,9 +972,10 @@ export const ptBR: Copy = {
             title: "A mesa virtual no board",
             itemsHtml: [
               "Cenas: um mapa — uma imagem, um vídeo ou um quadro desenhado no board — com grade quadrada ou hexagonal, que o Verso adivinha pelo arquivo, pelo nome ou pela própria imagem, e que você ajusta sobre o mapa.",
-              "Tokens feitos das notas, com a figura da nota ou uma feita no criador de tokens e a barra da ficha; o jogador move só os dele, com o mouse, as setas ou <code>W A S D</code>, e desfaz com <code>⌘Z</code>.",
-              "Paredes e portas, névoa pintada pelo mestre e a visão dos tokens: o jogador vê só o que os tokens dele veem, e o que já explorou fica esmaecido.",
-              "Iluminação: dia, penumbra ou escuro, escolhidos no menu da cena; tochas e luzes na cor que você escolher, que tremulam e param nas paredes, e visão no escuro por token.",
+              "Tokens feitos das notas, com a figura da nota ou uma feita no criador de tokens, de um quarto de casa a oito casas; o jogador move só os dele, com o mouse, o dedo, as setas ou <code>W A S D</code>, e desfaz com <code>⌘Z</code>.",
+              "Pontos de vida digitados no token (<code>-9</code>, <code>+3</code>, <code>-9/2</code>), estados como caído ou envenenado desenhados nele, vários tokens de uma vez, e uma lista de iniciativa na ordem do mestre.",
+              "Paredes, meias paredes e portas, que os jogadores abrem com um clique se não estiverem trancadas; névoa pintada pelo mestre e a visão dos tokens: o jogador vê só o que os tokens dele veem, e o que já explorou fica esmaecido.",
+              "Iluminação: dia, penumbra ou escuro, escolhidos no menu da cena; tochas e luzes na cor que você escolher, que tremulam e param nas paredes, visão no escuro por token, e a tocha que o jogador acende e apaga no próprio token.",
               "Um trilho de modos na borda do board — Tokens, Desenho, Medir, Paredes, Névoa, Notas, Teleporte, Iluminação e Som —, com teclas; no celular, uma barra embaixo, na mesma ordem.",
               "Régua nas unidades da cena, gabaritos de área (círculo, quadrado, cone e linha), auras em volta dos tokens, alvos com <code>T</code>, ping, Trazer todos aqui, pausar a cena e teleportes entre cenas e para outro board.",
               "Som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 54 sons em domínio público vêm com o Verso.",
@@ -1052,7 +1056,7 @@ export const ptBR: Copy = {
         title: "Roteiro",
         introHtml:
           "O caminho até a V1, a versão do lançamento público: é um plano, não uma promessa — o que entra e em que ordem pode mudar, e não há datas.",
-        updated: { text: "Atualizado em 21 de novembro de 2026", dateTime: "2026-11-21" },
+        updated: { text: "Atualizado em 23 de dezembro de 2026", dateTime: "2026-12-23" },
         states: { ready: "Pronto, na versão de teste", building: "Em construção", planned: "Até a V1", later: "Depois da V1" },
         count: { one: "{n} item", other: "{n} itens" },
         stops: { here: "Você está aqui", v1: "V1", v1Note: "o lançamento público" },
@@ -1092,8 +1096,8 @@ export const ptBR: Copy = {
             state: "ready",
             items: [
               { lead: "Cenas e grade.", textHtml: "Um mapa no board — uma imagem, um vídeo ou um desenho — com grade quadrada ou hexagonal, alinhada sobre o mapa; o Verso adivinha a grade quando dá." },
-              { lead: "Tokens.", textHtml: "Feitos das notas, com a figura da nota ou uma do criador de tokens, o tamanho em casas e a barra da ficha; quem não vê a nota recebe só o nome e a figura públicos do token." },
-              { lead: "Paredes, portas e névoa.", textHtml: "O mestre desenha paredes e portas e pinta a névoa; nenhuma parede chega ao jogador, e o mapa sob a névoa não sai do servidor." },
+              { lead: "Tokens.", textHtml: "Feitos das notas, com a figura da nota ou uma do criador de tokens, o tamanho em casas, estados e a barra da ficha; quem não vê a nota recebe só o nome e a figura públicos do token." },
+              { lead: "Paredes, portas e névoa.", textHtml: "O mestre desenha paredes e portas e pinta a névoa; os jogadores abrem as portas destrancadas; nenhuma parede chega ao jogador, e o mapa sob a névoa não sai do servidor." },
               { lead: "Visão dos tokens.", textHtml: "O jogador vê só o que os tokens dele veem, e o que já explorou fica esmaecido; a visão é calculada no servidor." },
               { lead: "Iluminação.", textHtml: "Dia, penumbra ou escuro, luzes e tochas que param nas paredes, e visão no escuro; o jogador nunca recebe uma luz, só o brilho onde ele vê." },
               { lead: "Um board só, com um trilho de modos.", textHtml: "Todos jogam no próprio board, em modos como numa mesa virtual: Tokens, Desenho, Medir, Paredes, Névoa, Notas, Teleporte, Iluminação e Som; no celular, uma barra embaixo." },
@@ -1104,6 +1108,16 @@ export const ptBR: Copy = {
               { lead: "Importar mapas.", textHtml: "Do Watabou, também para dentro do board aberto, e do Universal VTT, com a grade, as paredes, as portas e as luzes." },
               { lead: "Co-mestre e anotações dos jogadores.", textHtml: "O mestre marca um co-mestre na mesa; os jogadores desenham e escrevem dentro da cena." },
               { lead: "Jogar sozinho.", textHtml: "Numa pasta do computador, sem servidor, a visão dos tokens e a névoa funcionam também." },
+            ],
+          },
+          {
+            title: "Notas e calendário",
+            state: "ready",
+            items: [
+              { lead: "O calendário.", textHtml: "Por mês, por semana ou em agenda, com toda nota que tem uma data; eventos criados ali, que são notas e podem se repetir, e contas com datas." },
+              { lead: "O seu calendário do Google, do Outlook ou do iCloud.", textHtml: "Dentro do calendário do Verso, só para ler, pelo endereço secreto dele, que fica no chaveiro do aparelho e nunca na pasta. No app, não no navegador." },
+              { lead: "O leitor de PDF.", textHtml: "Abre onde você parou, com sumário, busca e marcas em quatro cores, guardadas numa nota ao lado do PDF." },
+              { lead: "Um grafo que se lê.", textHtml: "Abre inteiro e parado, sempre igual, com uma cor por pasta e nomes que não se cobrem." },
             ],
           },
           {
