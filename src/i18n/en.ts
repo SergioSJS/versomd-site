@@ -977,7 +977,7 @@ export const en: Copy = {
               "Lighting: daylight, dim or dark, picked in the scene’s menu; torches and lights in the colour you choose, which flicker and stop at the walls, darkvision per token, and the torch a player lights and puts out on their own token.",
               "A mode rail on the board’s edge — Tokens, Drawing, Measure, Walls, Fog, Notes, Teleport, Lighting and Sound — with keys; on a phone, a bar at the bottom, in the same order.",
               "A ruler in the scene’s units, area templates (round, square, cone and line), auras round tokens, targets with <code>T</code>, pings, Bring everyone here, pausing the scene, and teleports between scenes and to another board.",
-              "Sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 54 public-domain sounds come with Verso.",
+              "Sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 58 public-domain sounds come with Verso.",
               "Animated maps: a video as the map, and rain, snow or drifting mist over the scene.",
               "Watabou and Universal VTT maps (Dungeondraft, DungeonFog, Dungeon Alchemist) become a scene with the grid, the walls, the doors and the lights; a Watabou map can also go into the board that is open.",
               "The player window, for a TV or a second screen, shows the board as that player is served it; the game master can mark a co-game master, and players annotate inside the scene.",
@@ -1031,6 +1031,8 @@ export const en: Copy = {
         introHtml:
           "A few screens of the app, with the interface in English and the English tutorial notes that come with Verso. They show what is ready, including the RPG tools and the Table, which are already in the test version.",
         figures: [
+          { stem: "vtt-gm", kind: "shot", width: 1280, height: 800, alt: "A board open as a virtual tabletop on the game master’s screen: the map of a crypt with four rooms, the tokens of three characters, three skeletons and an abbot, doors marked on the walls, and orange, blue and green lights.", captionHtml: "The virtual tabletop: the game master sees the whole crypt, with its monsters, doors and lights." },
+          { stem: "vtt-player", kind: "shot", width: 390, height: 844, alt: "The same crypt on a player’s phone: only the hall her token stands in is shown; the rest of the map is dark.", captionHtml: "The same scene, at the same moment, on a player’s phone: only what her token sees." },
           { stem: "oracles", kind: "shot", width: 1280, height: 800, alt: "The Oracle and Improvisation dialog open over a note: the question “Did the guard patrol hear the noise of the break-in?”, 50/50 odds, and the answer with the d100 result.", captionHtml: "Oracles: yes or no with adjustable odds, idea sparks and your own tables." },
           { stem: "statblock", kind: "shot", width: 1280, height: 800, alt: "A d20 creature card, the Cave Gnawer, with armor class, hit points, ability scores with modifiers, traits and actions with dice you roll by clicking, followed by a character card.", captionHtml: "Statblocks: a <code>statblock</code> block becomes a card, in your system’s layout." },
           { stem: "dice3d", kind: "shot", width: 1280, height: 800, alt: "3D dice resting on the page after a roll of 4d6 dropping the lowest, with the result card beside the button.", captionHtml: "3D dice, if you turn them on: the result is already drawn, the dice only fall to it." },
@@ -1055,7 +1057,7 @@ export const en: Copy = {
         title: "Roadmap",
         introHtml:
           "The way to V1, the release for everyone: it is a plan, not a promise — what goes in and in what order may change, and there are no dates.",
-        updated: { text: "Updated 23 December 2026", dateTime: "2026-12-23" },
+        updated: { text: "Updated 26 December 2026", dateTime: "2026-12-26" },
         states: { ready: "Ready, in the test version", building: "Being built", planned: "Up to V1", later: "After V1" },
         count: { one: "{n} item", other: "{n} items" },
         stops: { here: "You are here", v1: "V1", v1Note: "the release for everyone" },
@@ -1102,7 +1104,7 @@ export const en: Copy = {
               { lead: "One board, with a mode rail.", textHtml: "Everyone plays on the board itself, in modes as at a virtual tabletop: Tokens, Drawing, Measure, Walls, Fog, Notes, Teleport, Lighting and Sound; on a phone, a bar at the bottom." },
               { lead: "Measure, mark and call.", textHtml: "A ruler, area templates, auras, targets, pings, Bring everyone here, pausing the scene and the player window for a TV." },
               { lead: "Teleports.", textHtml: "Points the game master links, between scenes and to another board." },
-              { lead: "Scene sound.", textHtml: "A sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 54 public-domain sounds come with Verso." },
+              { lead: "Scene sound.", textHtml: "A sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 58 public-domain sounds come with Verso." },
               { lead: "Animated maps.", textHtml: "A video as the map, and rain, snow or drifting mist." },
               { lead: "Importing maps.", textHtml: "From Watabou, also into the board that is open, and from Universal VTT, with the grid, the walls, the doors and the lights." },
               { lead: "A co-game master and the players’ annotations.", textHtml: "The game master marks a co-game master at the table; players draw and write inside the scene." },

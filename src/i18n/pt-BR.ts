@@ -978,7 +978,7 @@ export const ptBR: Copy = {
               "Iluminação: dia, penumbra ou escuro, escolhidos no menu da cena; tochas e luzes na cor que você escolher, que tremulam e param nas paredes, visão no escuro por token, e a tocha que o jogador acende e apaga no próprio token.",
               "Um trilho de modos na borda do board — Tokens, Desenho, Medir, Paredes, Névoa, Notas, Teleporte, Iluminação e Som —, com teclas; no celular, uma barra embaixo, na mesma ordem.",
               "Régua nas unidades da cena, gabaritos de área (círculo, quadrado, cone e linha), auras em volta dos tokens, alvos com <code>T</code>, ping, Trazer todos aqui, pausar a cena e teleportes entre cenas e para outro board.",
-              "Som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 54 sons em domínio público vêm com o Verso.",
+              "Som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 58 sons em domínio público vêm com o Verso.",
               "Mapas animados: um vídeo como mapa, e chuva, neve ou névoa que passa sobre a cena.",
               "Mapas do Watabou e do Universal VTT (Dungeondraft, DungeonFog, Dungeon Alchemist) viram uma cena com a grade, as paredes, as portas e as luzes; um mapa do Watabou também entra no board aberto.",
               "A janela do jogador, para uma TV ou uma segunda tela, mostra o board como aquele jogador o recebe; o mestre pode marcar um co-mestre, e os jogadores anotam dentro da cena.",
@@ -1032,6 +1032,8 @@ export const ptBR: Copy = {
         introHtml:
           "Algumas telas do app, com a interface em inglês e as notas do tutorial em inglês que acompanham o Verso. São do que já está pronto, inclusive as ferramentas de RPG e a Mesa, que já estão na versão de teste.",
         figures: [
+          { stem: "vtt-gm", kind: "shot", width: 1280, height: 800, alt: "Um board aberto como mesa virtual, na tela do mestre: o mapa de uma cripta com quatro salas, os tokens de três personagens, três esqueletos e um abade, portas marcadas nas paredes e luzes laranja, azul e verde.", captionHtml: "A mesa virtual: o mestre vê a cripta inteira, com os monstros, as portas e as luzes." },
+          { stem: "vtt-player", kind: "shot", width: 390, height: 844, alt: "A mesma cripta no celular de uma jogadora: só o salão em que o token dela está aparece; o resto do mapa fica escuro.", captionHtml: "A mesma cena, no mesmo instante, no celular de uma jogadora: só o que o token dela vê." },
           { stem: "oracles", kind: "shot", width: 1280, height: 800, alt: "O Oráculo e Improvisação aberto sobre uma nota: a pergunta “o guarda ouviu o barulho?”, chance de 50 por cento e a resposta “Sim, mas…” com o resultado do d100.", captionHtml: "Oráculos: sim ou não com chances ajustáveis, centelhas de ideias e tabelas suas." },
           { stem: "statblock", kind: "shot", width: 1280, height: 800, alt: "A ficha de uma criatura de d20, a Cave Gnawer, com classe de armadura, pontos de vida, atributos com modificadores, traços e ações com dados que se rolam com um clique, seguida de uma ficha de personagem.", captionHtml: "Fichas: um bloco <code>statblock</code> vira um cartão, no layout do seu sistema." },
           { stem: "dice3d", kind: "shot", width: 1280, height: 800, alt: "Dados em 3D parados sobre a página depois de uma rolagem de 4d6 descartando o menor, com o cartão do resultado ao lado do botão.", captionHtml: "Dados em 3D, se você ligar: o resultado já está sorteado, os dados só caem até ele." },
@@ -1056,7 +1058,7 @@ export const ptBR: Copy = {
         title: "Roteiro",
         introHtml:
           "O caminho até a V1, a versão do lançamento público: é um plano, não uma promessa — o que entra e em que ordem pode mudar, e não há datas.",
-        updated: { text: "Atualizado em 23 de dezembro de 2026", dateTime: "2026-12-23" },
+        updated: { text: "Atualizado em 26 de dezembro de 2026", dateTime: "2026-12-26" },
         states: { ready: "Pronto, na versão de teste", building: "Em construção", planned: "Até a V1", later: "Depois da V1" },
         count: { one: "{n} item", other: "{n} itens" },
         stops: { here: "Você está aqui", v1: "V1", v1Note: "o lançamento público" },
@@ -1103,7 +1105,7 @@ export const ptBR: Copy = {
               { lead: "Um board só, com um trilho de modos.", textHtml: "Todos jogam no próprio board, em modos como numa mesa virtual: Tokens, Desenho, Medir, Paredes, Névoa, Notas, Teleporte, Iluminação e Som; no celular, uma barra embaixo." },
               { lead: "Medir, marcar e chamar.", textHtml: "Régua, gabaritos de área, auras, alvos, ping, Trazer todos aqui, pausar a cena e a janela do jogador para uma TV." },
               { lead: "Teleportes.", textHtml: "Pontos ligados pelo mestre, entre cenas e para outro board." },
-              { lead: "Som da cena.", textHtml: "Um som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 54 sons em domínio público vêm com o Verso." },
+              { lead: "Som da cena.", textHtml: "Um som por cena e fontes de som no mapa, que o jogador ouve mais baixo de longe e atrás das paredes; 58 sons em domínio público vêm com o Verso." },
               { lead: "Mapas animados.", textHtml: "Um vídeo como mapa, e chuva, neve ou névoa que passa." },
               { lead: "Importar mapas.", textHtml: "Do Watabou, também para dentro do board aberto, e do Universal VTT, com a grade, as paredes, as portas e as luzes." },
               { lead: "Co-mestre e anotações dos jogadores.", textHtml: "O mestre marca um co-mestre na mesa; os jogadores desenham e escrevem dentro da cena." },
