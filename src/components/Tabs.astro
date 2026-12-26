@@ -1,0 +1,135 @@
+---
+// Pictures or recordings, one at a time under a row of tabs: what is inside
+// (the home page, words beside each picture) and the recordings (UniVerso's
+// page). Without JavaScript the panels stand one under the other and the row
+// of tabs stays hidden; the script below shows the tabs and one panel.
+import type { Figure as FigureData } from "../i18n";
+import Figure from "./Figure.astro";
+
+interface Props {
+  /** Unique in its page: the tabs' and panels' ids start with it. */
+  id: string;
+  /** The tab list's accessible name. */
+  label: string;
+  panels: { tab: string; title?: string; textHtml?: string; figure: FigureData }[];
+  figLabel: string;
+  /** The number of the first figure. */
+  from: number;
+  /** For recordings: the button that plays one under reduced motion. */
+  play?: string;
+}
+
+const { id, label, panels, figLabel, from, play } = Astro.props;
+---
+
+<div class="tabs" data-tabs>
+  <div class="tablist" role="tablist" aria-label={label} hidden>
+    {
+      panels.map((p, i) => (
+        <button
+          type="button"
+          role="tab"
+          id={`${id}-tab-${i + 1}`}
+          aria-controls={`${id}-panel-${i + 1}`}
+          aria-selected={i === 0 ? "true" : "false"}
+          tabindex={i === 0 ? 0 : -1}
+        >
+          {p.tab}
+        </button>
+      ))
+    }
+  </div>
+  {
+    panels.map((p, i) => (
+      <div class:list={["panel", { "panel--words": p.title }]} id={`${id}-panel-${i + 1}`} data-panel>
+        {p.title && (
+          <div class="panel-words">
+            <h3>{p.title}</h3>
+            <p set:html={p.textHtml} />
+          </div>
+        )}
+        <Figure figure={p.figure} label={figLabel} number={from + i} />
+        {play && (
+          <button type="button" class="play" aria-pressed="false" hidden>
+            {play}
+          </button>
+        )}
+      </div>
+    ))
+  }
+</div>
+<script>
+  // The recordings as tabs (WAI-ARIA tabs pattern, automatic activation):
+  // one panel at a time, roving tabindex, arrows / Home / End. With reduced
+  // motion the posters stay and a button plays the one in view.
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  for (const root of document.querySelectorAll<HTMLElement>("[data-tabs]")) {
+    const list = root.querySelector<HTMLElement>("[role=tablist]");
+    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>("[role=tab]"));
+    const panels = Array.from(root.querySelectorAll<HTMLElement>("[data-panel]"));
+    if (!list || tabs.length === 0 || tabs.length !== panels.length) continue;
+
+    panels.forEach((panel, i) => {
+      panel.setAttribute("role", "tabpanel");
+      panel.setAttribute("aria-labelledby", tabs[i].id);
+      panel.tabIndex = 0;
+    });
+
+    const select = (index: number, focus: boolean) => {
+      tabs.forEach((tab, i) => {
+        const on = i === index;
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.tabIndex = on ? 0 : -1;
+        panels[i].hidden = !on;
+      });
+      if (focus) tabs[index].focus();
+    };
+
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("click", () => select(i, false));
+      tab.addEventListener("keydown", (event) => {
+        const last = tabs.length - 1;
+        let to = -1;
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") to = i === last ? 0 : i + 1;
+        else if (event.key === "ArrowLeft" || event.key === "ArrowUp") to = i === 0 ? last : i - 1;
+        else if (event.key === "Home") to = 0;
+        else if (event.key === "End") to = last;
+        if (to < 0) return;
+        event.preventDefault();
+        select(to, true);
+      });
+    });
+
+    list.hidden = false;
+    root.classList.add("is-tabbed");
+    select(0, false);
+
+    // Reduced motion: a still until asked. "Play" turns the still source off,
+    // which makes the picture choose the recording; pressing again restores it.
+    const syncPlayButtons = () => {
+      for (const panel of panels) {
+        const button = panel.querySelector<HTMLButtonElement>(".play");
+        const still = panel.querySelector<HTMLSourceElement>("source[data-still]");
+        if (!button || !still) continue;
+        button.hidden = !reduce.matches;
+        if (!reduce.matches) {
+          still.media = "(prefers-reduced-motion: reduce)";
+          button.setAttribute("aria-pressed", "false");
+        }
+      }
+    };
+    for (const panel of panels) {
+      const button = panel.querySelector<HTMLButtonElement>(".play");
+      const still = panel.querySelector<HTMLSourceElement>("source[data-still]");
+      if (!button || !still) continue;
+      button.addEventListener("click", () => {
+        const playing = button.getAttribute("aria-pressed") === "true";
+        still.media = playing ? "(prefers-reduced-motion: reduce)" : "not all";
+        button.setAttribute("aria-pressed", playing ? "false" : "true");
+      });
+    }
+    syncPlayButtons();
+    reduce.addEventListener("change", syncPlayButtons);
+  }
+</script>

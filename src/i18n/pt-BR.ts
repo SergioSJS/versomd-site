@@ -9,9 +9,9 @@ export const ptBR: Copy = {
   htmlLang: "pt-BR",
   ogLocale: "pt_BR",
   meta: {
-    title: "Verso — notas em Markdown, servidor seu",
+    title: "Verso — o app de notas que já vem pronto",
     description:
-      "App de notas em Markdown que abre qualquer pasta, compatível com o Obsidian. Com o UniVerso, um servidor que você mesmo roda, a pasta sincroniza entre computadores, abre no navegador e no celular e é partilhada com quem você escolher.",
+      "App de notas gratuito e de código aberto. Quadros, calendário, tabelas, leitor de PDF e mesa de RPG já vêm dentro. As notas são arquivos Markdown seus, e ele abre o seu vault do Obsidian. Para macOS, Windows, Linux, Android, iPad e iPhone.",
   },
   skip: "Pular para o conteúdo",
   nav: {
@@ -28,54 +28,116 @@ export const ptBR: Copy = {
   switchTo: { label: "Read in English", name: "English", href: "/en/", hreflang: "en" },
   hero: {
     iconAlt: "Ícone do Verso: um livro aberto com uma fita",
-    eyebrow: "Notas em Markdown, local-first, servidor próprio",
-    title: "Suas notas são arquivos. O servidor é seu.",
+    eyebrow: "Gratuito e de código aberto",
+    title: ["O app de notas que", "já vem pronto."],
     ledeHtml:
-      "O Verso é um app de notas que abre qualquer pasta de arquivos Markdown — um vault do Obsidian também — e nunca reescreve um arquivo ao abri-lo. Com o <strong>UniVerso</strong>, o servidor do Verso que você mesmo instala, a mesma pasta fica em dia entre seus computadores, abre no navegador e no celular, e pode ser partilhada com outras pessoas.",
+      "Quadros, calendário, tabelas, leitor de PDF e até mesa de RPG já vêm dentro. Sem caçar plugin, sem plano pago. As notas são arquivos Markdown seus, e o Verso abre também o seu vault do Obsidian.",
     propsLabel: "Em resumo",
     props: [
+      { key: "custa", valueHtml: "nada; não há plano pago" },
+      { key: "código", valueHtml: "<a href=\"https://github.com/SergioSJS/verso\">aberto, MPL-2.0</a>" },
+      { key: "roda em", valueHtml: "macOS, Windows, Linux, Android, iPad e iPhone" },
+      { key: "notas", valueHtml: "arquivos <code>.md</code>, numa pasta sua" },
+      { key: "conta", valueHtml: "não precisa; servidor, só se você quiser" },
       { key: "estado", valueHtml: "em teste (beta); <a href=\"/baixar/\">baixe aqui</a>" },
-      { key: "roda em", valueHtml: "macOS, Windows, Linux, Android, iPad e iPhone; no navegador, por um UniVerso" },
-      { key: "servidor", valueHtml: "UniVerso, numa máquina sua — um mini PC, um NAS, a menor VPS — ou o próprio app do computador" },
-      { key: "licença", valueHtml: "<a href=\"https://github.com/SergioSJS/verso\">MPL-2.0, código aberto</a>" },
-      { key: "custa", valueHtml: "nada além da máquina onde ele roda" },
     ],
     cta: "Baixar",
     ctaWaitlist: "Receber aviso de versão nova",
     ctaSecondary: "Ler o que ainda não faz",
     figure: {
-      stem: "janela-no-navegador",
-      kind: "still",
-      width: 1280,
-      height: 820,
-      alt: "A janela do Verso aberta num navegador. À esquerda, a árvore de arquivos de uma pasta chamada Exemplo, com subpastas Diário, Personagens, Projetos e Templates. À direita, a nota “Bem-vindo ao Verso”, com propriedades (título, data, tags, status, autor) e dois callouts.",
-      captionHtml:
-        "A janela do Verso no navegador, servida por um UniVerso: a pasta de exemplo que acompanha o app, com propriedades e callouts como no Obsidian.",
+      stem: "home-note-pt",
+      kind: "shot",
+      width: 1200,
+      height: 750,
+      alt: "A janela do Verso com duas áreas lado a lado. À esquerda, as pastas de um caderno; no meio, a nota “Viagem a Lisboa”, com propriedades, um aviso, uma lista de tarefas e uma tabela de gastos; à direita, o quadro da mesma viagem, com uma ilustração, cartões e setas.",
+      captionHtml: "Uma nota e um quadro da mesma viagem, lado a lado.",
     },
   },
-  who: {
-    title: "Para quem é",
+  inside: {
+    title: "O que já vem dentro",
+    introHtml: "Instale, abra uma pasta e use. Nada do que está aqui é um plugin.",
+    tabsLabel: "O que já vem dentro, em imagens",
     items: [
       {
-        kicker: ".md",
-        title: "Os arquivos são a verdade",
-        text: "Para quem já guarda notas em Markdown — no Obsidian ou numa pasta qualquer — e quer as mesmas notas no computador, no navegador e no celular sem um serviço de terceiros no meio.",
+        tab: "Quadros",
+        title: "Um quadro para pensar",
+        textHtml: "Cartões, setas, imagens e desenho livre numa folha sem fim. As suas notas entram no quadro e se editam ali mesmo. É o formato <code>.canvas</code>, que o Obsidian também abre.",
+        figure: { stem: "home-board-pt", kind: "shot", width: 1200, height: 750, alt: "Um quadro com o plano de uma viagem: um grupo de lugares com uma ilustração e três cartões ligados por setas, um grupo de comidas e um grupo com os dias.", captionHtml: "O plano de uma viagem num quadro." },
       },
       {
-        kicker: "UniVerso",
-        title: "O servidor é seu",
-        text: "Para uma casa, um time pequeno ou uma mesa de RPG — com a Mesa de rolagens, conversa e música, dados, oráculos, fichas e uma mesa virtual no board, com tokens, névoa e luz — que quer partilhar pastas num servidor que alguém de confiança roda.",
+        tab: "Calendário",
+        title: "Tudo o que tem data",
+        textHtml: "Uma nota com data aparece no dia dela, sem configurar nada. Crie eventos, repita, arraste para outro dia. No app, os seus calendários do Google, do Outlook e do iCloud aparecem junto, só para ler.",
+        figure: { stem: "home-calendar-pt", kind: "shot", width: 1200, height: 750, alt: "O calendário do Verso no mês de dezembro, com eventos em vários dias, como “Clube do livro” e “Almoço de família”.", captionHtml: "O mês, com as notas nos seus dias." },
       },
       {
-        kicker: "MCP",
-        title: "Um agente lê as notas",
-        text: "Para quem quer que um agente de IA leia as notas: o Verso traz um servidor MCP que busca e lê a pasta, sem depender de um provedor de modelo.",
+        tab: "Tabelas",
+        title: "As notas como planilha",
+        textHtml: "Uma base junta as notas de uma pasta em tabela, cartões, lista, kanban, calendário ou mapa. Mude uma célula e a nota muda. É o formato <code>.base</code> do Obsidian.",
+        figure: { stem: "home-base-pt", kind: "shot", width: 1200, height: 750, alt: "Uma base chamada Leituras: uma linha por livro, com autor, situação, nota e páginas, e a soma das páginas embaixo.", captionHtml: "Uma lista de leituras: cada linha é uma nota." },
+      },
+      {
+        tab: "PDF",
+        title: "Ler e marcar um PDF",
+        textHtml: "O leitor abre onde você parou, busca e marca trechos em quatro cores. As marcas ficam numa nota ao lado; o PDF nunca é alterado.",
+        figure: { stem: "home-pdf-pt", kind: "shot", width: 1200, height: 750, alt: "O leitor de PDF aberto num guia de viagem ilustrado, com um trecho marcado em amarelo e, à esquerda, a lista das marcas.", captionHtml: "Os trechos marcados, em lista, ao lado do texto." },
+      },
+      {
+        tab: "Grafo",
+        title: "Ver como as notas se ligam",
+        textHtml: "Escreva <code>[[nome da nota]]</code> e o link está feito, dos dois lados. O grafo mostra o conjunto, com uma cor por pasta.",
+        figure: { stem: "home-graph-pt", kind: "shot", width: 1200, height: 750, alt: "O grafo de um caderno: pontos coloridos por pasta, ligados por linhas, com o nome de cada nota.", captionHtml: "O grafo do caderno inteiro." },
       },
     ],
+    alsoTitle: "E também",
+    also: [
+      { lead: "Blocos e menu /", text: "Arraste parágrafos, edite tabelas como tabelas, escreva sem decorar Markdown." },
+      { lead: "Nota do dia e modelos", text: "A nota de hoje num atalho, e modelos para o que você repete." },
+      { lead: "Sincronizar", text: "Entre os seus aparelhos, por WebDAV, por S3 ou por um servidor seu." },
+      { lead: "Histórico de versões", text: "O que mudou em cada nota, e a versão antiga de volta." },
+      { lead: "Agentes de IA", text: "O Claude busca e lê as suas notas; só lê, e só se você ligar." },
+      { lead: "Do seu jeito", text: "Temas, fontes e atalhos seus, em português ou em inglês." },
+    ],
+    all: "Ver todos os recursos",
+  },
+  rpg: {
+    title: "E uma mesa de RPG inteira",
+    textHtml: [
+      "O quadro vira a mesa: mapa com grade, tokens feitos das fichas, paredes, portas, névoa e luz. Cada jogador entra pelo navegador, no computador ou no celular, e recebe só o que o token dele vê.",
+      "Junto vêm rolagens que todos acompanham, música, oráculos e segredos que só o mestre lê. As notas da campanha já estão na mesma pasta.",
+    ],
+    link: "Tudo o que a mesa faz",
+    wiki: { href: "/wiki/rodando-uma-mesa/", text: "Como rodar a primeira sessão" },
+    figures: [
+      { stem: "vtt-gm-pt", kind: "shot", width: 1280, height: 800, alt: "Um quadro aberto como mesa virtual, na tela do mestre: o mapa de uma cripta com quatro salas, os tokens de três personagens, três esqueletos e um abade, portas marcadas nas paredes e luzes laranja, azul e verde.", captionHtml: "O mestre vê a cripta inteira." },
+      { stem: "vtt-player-pt", kind: "shot", width: 390, height: 844, alt: "A mesma cripta no celular de uma jogadora: só o salão em que o token dela está aparece; o resto do mapa fica escuro.", captionHtml: "A jogadora, no celular, só o que o token dela vê." },
+    ],
+  },
+  obsidian: {
+    title: "Vem do Obsidian?",
+    items: [
+      { lead: "O mesmo vault", textHtml: "Links, embeds, callouts, tags, propriedades, <code>.canvas</code> e <code>.base</code> abrem como você já escreveu." },
+      { lead: "Nada é convertido", textHtml: "Abrir uma nota nunca reescreve o arquivo. A pasta <code>.obsidian</code> fica em paz." },
+      { lead: "Dá para usar os dois", textHtml: "O mesmo vault abre no Obsidian e no Verso. Se não gostar, é só fechar." },
+    ],
+    noteHtml: "Os plugins do Obsidian não rodam no Verso.",
+    compare: "Comparar lado a lado",
+    wiki: { href: "/wiki/compatibilidade-com-o-obsidian/", text: "O que é compatível, em detalhe" },
+  },
+  ways: {
+    title: "Como você vai usar?",
+    intro: "Comece pelo primeiro; dá para mudar depois. Uma pasta continua uma pasta.",
+    items: [
+      { map: "local", title: "Só no meu computador", text: "Instale, abra uma pasta, escreva. Sem conta, sem internet, sem servidor." },
+      { map: "home", title: "No computador e no celular", text: "O computador serve as pastas na rede da casa e o celular guarda uma cópia. Ou sincronize pela nuvem que você já tem." },
+      { map: "universo", title: "Com outras pessoas", text: "Um UniVerso, o servidor do Verso, numa máquina sua: partilhe pastas, escreva junto ao vivo, abra em qualquer navegador." },
+    ],
+    link: "Passo a passo",
+    all: "Os outros jeitos, e o que funciona sem internet",
   },
   scenarios: {
-    title: "Como você vai usar o Verso?",
-    intro: "Escolha o jeito mais perto do seu: cada um diz o que instalar, em que ordem, e o que funciona sem internet. Dá para começar pelo primeiro e mudar depois; uma pasta continua uma pasta.",
+    title: "Com ou sem servidor: seis jeitos",
+    intro: "Em quatro deles você não instala servidor nenhum. Cada um diz o que instalar, em que ordem, e o que funciona sem internet.",
     legend: { files: "onde moram os arquivos", sync: "sincroniza", reach: "abre pelo navegador, sem cópia" },
     stepsLabel: "Em que ordem",
     offlineLabel: "Sem internet",
@@ -146,29 +208,6 @@ export const ptBR: Copy = {
     obsidianLink: "Usar os dois",
     wiki: "/wiki/como-voce-vai-usar-o-verso/",
     all: "Os sete cenários, passo a passo",
-  },
-  more: {
-    title: "Continue lendo",
-    items: [
-      {
-        page: "features",
-        title: "Recursos",
-        text: "O que o Verso faz — escrever, ligar notas, boards, bases, as ferramentas de RPG e a mesa virtual — com telas do app, e o roteiro até a V1.",
-        link: "Ver os recursos e o roteiro",
-      },
-      {
-        page: "server",
-        title: "UniVerso",
-        text: "O servidor que você mesmo roda: sincronizar, partilhar, editar junto, e os números medidos numa máquina de 1 GB, do tamanho da menor VPS.",
-        link: "Conhecer o UniVerso",
-      },
-      {
-        page: "compare",
-        title: "Comparativo",
-        text: "O Verso ao lado de treze ferramentas de notas e de RPG, com o que cada uma faz e o que não faz.",
-        link: "Abrir o comparativo",
-      },
-    ],
   },
   how: {
     files: {
@@ -253,7 +292,7 @@ export const ptBR: Copy = {
         {
           term: "Instalar e manter",
           textHtml:
-            "O instalador <code>universo.sh</code> pergunta antes de cada passo: instala, dá ao servidor um endereço <code>https</code> com o Caddy, cria o primeiro admin, faz backup — criptografado, se você quiser — e atualiza.",
+            "Por imagem Docker, por pacote <code>.deb</code> ou <code>.rpm</code>, ou por um arquivo compactado. O instalador <code>universo.sh</code> escolhe por você e pergunta antes de cada passo: instala, dá ao servidor um endereço <code>https</code> com o Caddy, cria o primeiro admin, faz backup — criptografado, se você quiser — e atualiza.",
         },
         {
           term: "Confirmar que é você",
@@ -344,7 +383,7 @@ export const ptBR: Copy = {
   motion: {
     title: "Funcionando",
     intro:
-      "Gravado no laboratório de testes do Verso — por isso as pastas cheias de notas numeradas e de cópias de conflito.",
+      "Gravações do laboratório de testes do Verso, onde os conflitos são provocados de propósito: por isso as pastas cheias de cópias e de notas numeradas.",
     tabsLabel: "Gravações",
     tabs: ["Ao vivo no navegador", "Conflitos", "Guardar os dois", "Console"],
     play: "Reproduzir a gravação",
@@ -432,7 +471,7 @@ export const ptBR: Copy = {
     title: "Comparativo",
     introHtml: [
       "A tabela põe o Verso ao lado das ferramentas que quem guarda notas e quem mestra RPG costuma usar, com o que cada uma faz e o que não faz.",
-      "<strong>Onde o Verso está à frente:</strong> as notas são arquivos Markdown seus, que o Obsidian também abre; o servidor é seu; várias pessoas editam a mesma nota, o mesmo board e a mesma base ao vivo; e não há plano pago. O Obsidian guarda arquivos, mas não edita ao vivo sem plugin de terceiros; o Notion e o LegendKeeper editam ao vivo, mas guardam as notas no serviço deles.",
+      "<strong>Onde o Verso está à frente:</strong> as notas são arquivos Markdown seus, que o Obsidian também abre; o código é aberto e não há plano pago; o servidor, se você quiser um, é seu; e várias pessoas editam a mesma nota, o mesmo board e a mesma base ao vivo. O Obsidian guarda arquivos, mas não edita ao vivo sem plugin de terceiros; o Notion e o LegendKeeper editam ao vivo, mas guardam as notas no serviço deles.",
       "<strong>Onde está atrás:</strong> o Verso ainda está em teste (beta), com <a href=\"/baixar/\">download aqui</a>. Não tem camadas nos mapas, linhas do tempo, árvores genealógicas nem pacotes de regras prontos; não tem plugins; no celular, os apps ficam fora das lojas (o APK no Android, a AltStore no iPad e no iPhone). Para um mundo pronto para usar hoje, World Anvil, Kanka e LegendKeeper vão mais longe; para uma mesa virtual com sistemas de regras e módulos, o Foundry VTT: o Verso tem cenas, tokens, paredes, névoa, visão e luz no board, mas não aplica regras de jogo. E o Chronicler, que como o Verso guarda Markdown no disco, já tem infoboxes, modelos de página e mapas com pinos e camadas (no Pro, em alfa) — mas é de uma pessoa só, sem servidor nem celular.",
     ],
     pains: {
@@ -837,6 +876,18 @@ export const ptBR: Copy = {
     title: "Perguntas",
     items: [
       {
+        q: "Preciso configurar alguma coisa antes de começar?",
+        aHtml: [
+          "Não. Abra uma pasta e escreva: quadros, calendário, bases, leitor de PDF e o resto já estão ligados. Quem gosta de mexer encontra temas, atalhos e ajustes, mas nada disso é preciso.",
+        ],
+      },
+      {
+        q: "Preciso de um servidor?",
+        aHtml: [
+          "Não. No computador, o Verso funciona inteiro sem conta, sem internet e sem servidor. O <a href=\"/universo/\">UniVerso</a> é para quem quer partilhar pastas com outras pessoas ou abrir as notas em qualquer navegador; para sincronizar os seus aparelhos basta uma nuvem que você já tenha, por WebDAV ou S3.",
+        ],
+      },
+      {
         q: "Qual é a licença?",
         aHtml: [
           "MPL-2.0, para o núcleo e para o app. Você pode usar, estudar, mudar e redistribuir. Quem distribui uma versão mudada de um arquivo do Verso publica aquele arquivo; rodar o Verso como serviço não obriga a publicar nada.",
@@ -845,7 +896,7 @@ export const ptBR: Copy = {
       {
         q: "É compatível com o Obsidian?",
         aHtml: [
-          "O Verso estende o dialeto do Obsidian e nunca o contradiz: links <code>[[…]]</code>, embeds, callouts, tags, propriedades no frontmatter, boards <code>.canvas</code> (JSON Canvas) e bases <code>.base</code> abrem como no Obsidian, e nenhuma extensão do Verso muda o sentido de algo que já existe. A configuração do Verso fica fora da pasta, então o mesmo vault abre nos dois.",
+          "O Verso estende o dialeto do Obsidian e nunca o contradiz: links <code>[[…]]</code>, embeds, callouts, tags, propriedades no frontmatter, boards <code>.canvas</code> (JSON Canvas) e bases <code>.base</code> abrem como no Obsidian, e nenhuma extensão do Verso muda o sentido de algo que já existe. O Verso não grava na pasta <code>.obsidian</code>, então o mesmo vault abre nos dois.",
           "O Verso não é um clone do Obsidian e não roda os plugins dele.",
         ],
       },
@@ -860,7 +911,7 @@ export const ptBR: Copy = {
       {
         q: "Quanto custa?",
         aHtml: [
-          "Nada. Não há serviço pago nem plano pago; o único dinheiro previsto são doações, e doação não compra recurso. O servidor é a sua máquina: um computador em casa, um NAS ou uma VPS cuja conta você já paga.",
+          "Nada. Não há plano pago nem parte trancada; o único dinheiro previsto são doações, e doação não compra recurso. Se você quiser um servidor, ele é uma máquina sua: um computador em casa, um NAS ou uma VPS cuja conta você já paga.",
         ],
       },
       {
@@ -881,12 +932,12 @@ export const ptBR: Copy = {
       meta: {
         title: "Recursos e roteiro — Verso",
         description:
-          "O que o Verso faz — escrever em Markdown, ligar notas, boards, bases, ferramentas de RPG, uma mesa virtual no board, sincronizar com um servidor seu — e o que vem até a V1.",
+          "Tudo o que já vem no Verso, sem plugin e sem plano pago: escrever, boards, bases, calendário, leitor de PDF, mesa virtual de RPG, sincronização. E o que vem até a V1.",
       },
       eyebrow: "Recursos",
       title: "O que o Verso faz, e o que vem depois.",
       ledeHtml:
-        "Primeiro o que já está nas versões de teste; logo abaixo, <a href=\"#roteiro\">o roteiro</a> até a V1, a versão do lançamento público.",
+        "Tudo o que está na primeira lista já vem no app, sem plugin e sem plano pago. Depois dela vem <a href=\"#roteiro\">o roteiro</a> até a V1, a versão do lançamento público.",
       today: {
         title: "O que já faz",
         introHtml:
@@ -970,6 +1021,7 @@ export const ptBR: Copy = {
           },
           {
             title: "A mesa virtual no board",
+            id: "mesa-virtual",
             itemsHtml: [
               "Cenas: um mapa — uma imagem, um vídeo ou um quadro desenhado no board — com grade quadrada ou hexagonal, que o Verso adivinha pelo arquivo, pelo nome ou pela própria imagem, e que você ajusta sobre o mapa.",
               "Tokens feitos das notas, com a figura da nota ou uma feita no criador de tokens, de um quarto de casa a oito casas; o jogador move só os dele, com o mouse, o dedo, as setas ou <code>W A S D</code>, e desfaz com <code>⌘Z</code>.",
@@ -1030,10 +1082,15 @@ export const ptBR: Copy = {
       gallery: {
         title: "Em imagens",
         introHtml:
-          "Algumas telas do app, com a interface em inglês e as notas do tutorial em inglês que acompanham o Verso. São do que já está pronto, inclusive as ferramentas de RPG e a Mesa, que já estão na versão de teste.",
+          "Algumas telas do app, do que já está pronto. Dos oráculos em diante, a interface está em inglês, com as notas do tutorial em inglês que acompanham o Verso.",
         figures: [
-          { stem: "vtt-gm", kind: "shot", width: 1280, height: 800, alt: "Um board aberto como mesa virtual, na tela do mestre: o mapa de uma cripta com quatro salas, os tokens de três personagens, três esqueletos e um abade, portas marcadas nas paredes e luzes laranja, azul e verde.", captionHtml: "A mesa virtual: o mestre vê a cripta inteira, com os monstros, as portas e as luzes." },
-          { stem: "vtt-player", kind: "shot", width: 390, height: 844, alt: "A mesma cripta no celular de uma jogadora: só o salão em que o token dela está aparece; o resto do mapa fica escuro.", captionHtml: "A mesma cena, no mesmo instante, no celular de uma jogadora: só o que o token dela vê." },
+          { stem: "home-board-pt", kind: "shot", width: 1200, height: 750, alt: "Um quadro com o plano de uma viagem: um grupo de lugares com uma ilustração e três cartões ligados por setas, um grupo de comidas e um grupo com os dias.", captionHtml: "O plano de uma viagem num quadro." },
+          { stem: "home-calendar-pt", kind: "shot", width: 1200, height: 750, alt: "O calendário do Verso no mês de dezembro, com eventos em vários dias, como “Clube do livro” e “Almoço de família”.", captionHtml: "O mês, com as notas nos seus dias." },
+          { stem: "home-base-pt", kind: "shot", width: 1200, height: 750, alt: "Uma base chamada Leituras: uma linha por livro, com autor, situação, nota e páginas, e a soma das páginas embaixo.", captionHtml: "Uma lista de leituras: cada linha é uma nota." },
+          { stem: "home-pdf-pt", kind: "shot", width: 1200, height: 750, alt: "O leitor de PDF aberto num guia de viagem ilustrado, com um trecho marcado em amarelo e, à esquerda, a lista das marcas.", captionHtml: "Os trechos marcados, em lista, ao lado do texto." },
+          { stem: "home-graph-pt", kind: "shot", width: 1200, height: 750, alt: "O grafo de um caderno: pontos coloridos por pasta, ligados por linhas, com o nome de cada nota.", captionHtml: "O grafo do caderno inteiro." },
+          { stem: "vtt-gm-pt", kind: "shot", width: 1280, height: 800, alt: "Um board aberto como mesa virtual, na tela do mestre: o mapa de uma cripta com quatro salas, os tokens de três personagens, três esqueletos e um abade, portas marcadas nas paredes e luzes laranja, azul e verde.", captionHtml: "A mesa virtual: o mestre vê a cripta inteira, com os monstros, as portas e as luzes." },
+          { stem: "vtt-player-pt", kind: "shot", width: 390, height: 844, alt: "A mesma cripta no celular de uma jogadora: só o salão em que o token dela está aparece; o resto do mapa fica escuro.", captionHtml: "A mesma cena, no mesmo instante, no celular de uma jogadora: só o que o token dela vê." },
           { stem: "oracles", kind: "shot", width: 1280, height: 800, alt: "O Oráculo e Improvisação aberto sobre uma nota: a pergunta “o guarda ouviu o barulho?”, chance de 50 por cento e a resposta “Sim, mas…” com o resultado do d100.", captionHtml: "Oráculos: sim ou não com chances ajustáveis, centelhas de ideias e tabelas suas." },
           { stem: "statblock", kind: "shot", width: 1280, height: 800, alt: "A ficha de uma criatura de d20, a Cave Gnawer, com classe de armadura, pontos de vida, atributos com modificadores, traços e ações com dados que se rolam com um clique, seguida de uma ficha de personagem.", captionHtml: "Fichas: um bloco <code>statblock</code> vira um cartão, no layout do seu sistema." },
           { stem: "dice3d", kind: "shot", width: 1280, height: 800, alt: "Dados em 3D parados sobre a página depois de uma rolagem de 4d6 descartando o menor, com o cartão do resultado ao lado do botão.", captionHtml: "Dados em 3D, se você ligar: o resultado já está sorteado, os dados só caem até ele." },
@@ -1162,7 +1219,7 @@ export const ptBR: Copy = {
       eyebrow: "UniVerso, o servidor do Verso",
       title: "O servidor é seu.",
       ledeHtml:
-        "O UniVerso é o Verso como servidor: um só programa, instalado por imagem Docker (amd64 e arm64), por pacote <code>.deb</code> ou <code>.rpm</code> com systemd, ou por um arquivo compactado. Nele ficam as contas e as pastas — pastas comuns de Markdown no disco do servidor. Ninguém se cadastra sozinho: quem administra convida, e também um mestre a quem ele deixou criar pastas, para as mesas dele. Cada pasta tem um dono, quem edita e quem só lê — e uma pasta pode virar a mesa de uma campanha de RPG, com uma mesa virtual nos boards, em que o servidor decide o que cada jogador vê.",
+        "Para escrever no seu computador, você não precisa de servidor. O UniVerso é para quando as notas saem dele: abrir em qualquer navegador, partilhar pastas com outras pessoas, escrever junto ao vivo ou manter uma mesa de RPG sempre no ar. É um só programa, numa máquina sua, e guarda pastas comuns de Markdown no disco dela. Ninguém se cadastra sozinho: você convida, e cada pasta tem um dono, quem edita e quem só lê.",
       stepsTitle: "Em três passos",
       featuresTitle: "O que ele faz",
       gallery: {
@@ -1354,7 +1411,7 @@ export const ptBR: Copy = {
     body: "O endereço não parecia um e-mail, houve tentativas demais desta rede na última hora, ou o serviço falhou. Tente de novo:",
     back: "Voltar ao início",
   },
-  og: { imageAlt: "Verso: suas notas são arquivos. O servidor é seu." },
+  og: { imageAlt: "Verso: o app de notas que já vem pronto. Gratuito e de código aberto." },
   theme: { label: "Tema", auto: "Automático", light: "Claro", dark: "Escuro" },
   sectionLink: { label: "Copiar o link desta seção", copied: "Link copiado" },
   footer: {
@@ -1366,6 +1423,11 @@ export const ptBR: Copy = {
   figLabel: "Fig.",
   routes: { home: "/", features: "/recursos/", server: "/universo/", compare: "/comparativo/", wiki: "/wiki/", download: "/baixar/", thanks: "/obrigado/", failed: "/lista/nao-deu/" },
   ids: {
+    inside: "o-que-vem-dentro",
+    rpg: "mesa-de-rpg",
+    obsidian: "obsidian",
+    setups: "jeitos-de-usar",
+    vtt: "mesa-virtual",
     scenarios: "como-usar",
     content: "conteudo",
     notYet: "ainda-nao",

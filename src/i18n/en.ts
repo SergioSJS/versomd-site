@@ -8,9 +8,9 @@ export const en: Copy = {
   htmlLang: "en",
   ogLocale: "en_US",
   meta: {
-    title: "Verso — Markdown notes, your own server",
+    title: "Verso — the notes app that comes ready",
     description:
-      "A Markdown note app that opens any folder, compatible with Obsidian. With UniVerso, a server you run yourself, the folder syncs between computers, opens in a browser and on a phone, and is shared with whoever you choose.",
+      "A free, open-source notes app. Boards, a calendar, tables, a PDF reader and an RPG table are already inside. Your notes are Markdown files of your own, and it opens your Obsidian vault. For macOS, Windows, Linux, Android, iPad and iPhone.",
   },
   skip: "Skip to the content",
   nav: {
@@ -26,55 +26,117 @@ export const en: Copy = {
   toTop: "Back to top",
   switchTo: { label: "Ler em português", name: "Português", href: "/", hreflang: "pt-BR" },
   hero: {
-    iconAlt: "Verso's icon: an open book with a ribbon",
-    eyebrow: "Markdown notes, local-first, your own server",
-    title: "Your notes are files. The server is yours.",
+    iconAlt: "Verso’s icon: an open book with a ribbon",
+    eyebrow: "Free and open source",
+    title: ["The notes app that", "comes ready."],
     ledeHtml:
-      "Verso is a note app that opens any folder of Markdown files — an Obsidian vault too — and never rewrites a file by opening it. With <strong>UniVerso</strong>, Verso’s server that you install yourself, the same folder stays in step across your computers, opens in a browser and on a phone, and can be shared with other people.",
+      "Boards, a calendar, tables, a PDF reader and even an RPG table are already inside. No plugin hunting, no paid plan. Your notes are Markdown files of your own, and Verso opens your Obsidian vault too.",
     propsLabel: "In short",
     props: [
-      { key: "status", valueHtml: "in testing (beta); <a href=\"/en/download/\">download here</a>" },
-      { key: "runs on", valueHtml: "macOS, Windows, Linux, Android, iPad and iPhone; in a browser, through a UniVerso" },
-      { key: "server", valueHtml: "UniVerso, on a machine of yours — a mini PC, a NAS, the smallest VPS — or the desktop app itself" },
-      { key: "licence", valueHtml: "<a href=\"https://github.com/SergioSJS/verso\">MPL-2.0, open source</a>" },
-      { key: "costs", valueHtml: "nothing beyond the machine it runs on" },
+      { key: "costs", valueHtml: "nothing; there is no paid plan" },
+      { key: "code", valueHtml: "<a href=\"https://github.com/SergioSJS/verso\">open, MPL-2.0</a>" },
+      { key: "runs on", valueHtml: "macOS, Windows, Linux, Android, iPad and iPhone" },
+      { key: "notes", valueHtml: "<code>.md</code> files, in a folder of yours" },
+      { key: "account", valueHtml: "none needed; a server only if you want one" },
+      { key: "state", valueHtml: "in testing (beta); <a href=\"/en/download/\">download it here</a>" },
     ],
     cta: "Download",
     ctaWaitlist: "Get told of a new version",
     ctaSecondary: "Read what it does not do yet",
     figure: {
-      stem: "janela-no-navegador",
-      kind: "still",
-      width: 1280,
-      height: 820,
-      alt: "The Verso window open in a browser, in Portuguese. On the left, the file tree of a folder named Exemplo, with subfolders for a journal, characters, projects and templates. On the right, the note “Bem-vindo ao Verso” (Welcome to Verso), with properties (title, date, tags, status, author) and two callouts.",
-      captionHtml:
-        "The Verso window in a browser, served by a UniVerso: the example folder that comes with the app, with properties and callouts as in Obsidian.",
+      stem: "home-note-en",
+      kind: "shot",
+      width: 1200,
+      height: 750,
+      alt: "The Verso window with two panes side by side. On the left, the folders of a notebook; in the middle, the note “Trip to Lisbon”, with properties, a callout, a task list and a table of costs; on the right, the board of the same trip, with an illustration, cards and arrows.",
+      captionHtml: "A note and a board of the same trip, side by side.",
     },
   },
-  who: {
-    title: "Who it is for",
+  inside: {
+    title: "What is already inside",
+    introHtml: "Install it, open a folder and use it. Nothing here is a plugin.",
+    tabsLabel: "What is already inside, in pictures",
     items: [
       {
-        kicker: ".md",
-        title: "The files are the truth",
-        text: "For people who already keep notes in Markdown — in Obsidian or in any folder — and want the same notes on the computer, in the browser and on the phone without a third-party service in between.",
+        tab: "Boards",
+        title: "A board to think on",
+        textHtml: "Cards, arrows, pictures and free drawing on an endless sheet. Your notes go on the board and are edited right there. It is the <code>.canvas</code> format, which Obsidian opens too.",
+        figure: { stem: "home-board-en", kind: "shot", width: 1200, height: 750, alt: "A board with the plan of a trip: a group of places with an illustration and three cards joined by arrows, a group of food and a group with the days.", captionHtml: "The plan of a trip on a board." },
       },
       {
-        kicker: "UniVerso",
-        title: "The server is yours",
-        text: "For a household, a small team or a tabletop RPG group — with the Table’s rolls, chat and music, dice, oracles, sheets and a virtual tabletop on the board, with tokens, fog and light — that wants to share folders on a server someone they trust runs.",
+        tab: "Calendar",
+        title: "Everything with a date",
+        textHtml: "A note with a date shows on its day, with nothing to set up. Make events, repeat them, drag them to another day. In the app, your Google, Outlook and iCloud calendars show beside them, read-only.",
+        figure: { stem: "home-calendar-en", kind: "shot", width: 1200, height: 750, alt: "Verso’s calendar in December, with events on several days, such as “Book club” and “Family lunch”.", captionHtml: "The month, with the notes on their days." },
       },
       {
-        kicker: "MCP",
-        title: "An agent reads the notes",
-        text: "For people who want an AI agent to read the notes: Verso has an MCP server that searches and reads the folder, tied to no model provider.",
+        tab: "Tables",
+        title: "Your notes as a spreadsheet",
+        textHtml: "A base gathers the notes of a folder as a table, cards, a list, a kanban, a calendar or a map. Change a cell and the note changes. It is Obsidian’s <code>.base</code> format.",
+        figure: { stem: "home-base-en", kind: "shot", width: 1200, height: 750, alt: "A base called Reading: one row per book, with author, status, rating and pages, and the sum of the pages below.", captionHtml: "A reading list: each row is a note." },
+      },
+      {
+        tab: "PDF",
+        title: "Read and mark a PDF",
+        textHtml: "The reader opens where you left off, searches, and marks passages in four colours. The marks are kept in a note beside it; the PDF is never changed.",
+        figure: { stem: "home-pdf-en", kind: "shot", width: 1200, height: 750, alt: "The PDF reader open on an illustrated travel guide, with a passage marked in yellow and, on the left, the list of marks.", captionHtml: "The marked passages, as a list, beside the text." },
+      },
+      {
+        tab: "Graph",
+        title: "See how notes connect",
+        textHtml: "Type <code>[[name of the note]]</code> and the link is made, on both sides. The graph shows the whole, with a colour per folder.",
+        figure: { stem: "home-graph-en", kind: "shot", width: 1200, height: 750, alt: "The graph of a notebook: dots coloured by folder, joined by lines, with the name of each note.", captionHtml: "The graph of the whole notebook." },
       },
     ],
+    alsoTitle: "And also",
+    also: [
+      { lead: "Blocks and the / menu", text: "Drag paragraphs, edit tables as tables, write without learning Markdown by heart." },
+      { lead: "Daily note and templates", text: "Today’s note on a shortcut, and templates for what you repeat." },
+      { lead: "Sync", text: "Between your devices, over WebDAV, over S3 or through a server of your own." },
+      { lead: "Version history", text: "What changed in each note, and the old version back." },
+      { lead: "AI agents", text: "Claude searches and reads your notes; it only reads, and only if you turn it on." },
+      { lead: "Your way", text: "Your own themes, fonts and shortcuts, in English or in Portuguese." },
+    ],
+    all: "See every feature",
+  },
+  rpg: {
+    title: "And a whole RPG table",
+    textHtml: [
+      "The board becomes the table: a map with a grid, tokens made from the sheets, walls, doors, fog and light. Each player joins from a browser, on a computer or a phone, and gets only what their token sees.",
+      "With it come rolls everyone follows, music, oracles and secrets only the game master reads. The campaign’s notes are already in the same folder.",
+    ],
+    link: "Everything the table does",
+    wiki: { href: "/en/wiki/running-a-table/", text: "How to run your first session" },
+    figures: [
+      { stem: "vtt-gm", kind: "shot", width: 1280, height: 800, alt: "A board open as a virtual tabletop on the game master’s screen: the map of a crypt with four rooms, the tokens of three characters, three skeletons and an abbot, doors marked on the walls, and orange, blue and green lights.", captionHtml: "The game master sees the whole crypt." },
+      { stem: "vtt-player", kind: "shot", width: 390, height: 844, alt: "The same crypt on a player’s phone: only the hall her token stands in is shown; the rest of the map is dark.", captionHtml: "The player, on her phone, only what her token sees." },
+    ],
+  },
+  obsidian: {
+    title: "Coming from Obsidian?",
+    items: [
+      { lead: "The same vault", textHtml: "Links, embeds, callouts, tags, properties, <code>.canvas</code> and <code>.base</code> open as you already wrote them." },
+      { lead: "Nothing is converted", textHtml: "Opening a note never rewrites the file. The <code>.obsidian</code> folder is left alone." },
+      { lead: "You can use both", textHtml: "The same vault opens in Obsidian and in Verso. If you do not like it, just close it." },
+    ],
+    noteHtml: "Obsidian’s plugins do not run in Verso.",
+    compare: "Compare side by side",
+    wiki: { href: "/en/wiki/compatibility-with-obsidian/", text: "What is compatible, in detail" },
+  },
+  ways: {
+    title: "How will you use it?",
+    intro: "Start with the first; you can change later. A folder is still a folder.",
+    items: [
+      { map: "local", title: "Only on my computer", text: "Install it, open a folder, write. No account, no internet, no server." },
+      { map: "home", title: "On my computer and my phone", text: "The computer serves the folders on the home network and the phone keeps a copy. Or sync through the cloud you already have." },
+      { map: "universo", title: "With other people", text: "A UniVerso, Verso’s server, on a machine of yours: share folders, write together live, open them in any browser." },
+    ],
+    link: "Step by step",
+    all: "The other ways, and what works offline",
   },
   scenarios: {
-    title: "How will you use Verso?",
-    intro: "Pick the way closest to yours: each says what to install, in what order, and what works offline. You can start with the first and change later; a folder stays a folder.",
+    title: "With or without a server: six ways",
+    intro: "In four of them you install no server at all. Each says what to install, in what order, and what works offline.",
     legend: { files: "where the files live", sync: "syncs", reach: "opens in the browser, no copy" },
     stepsLabel: "In this order",
     offlineLabel: "Offline",
@@ -145,29 +207,6 @@ export const en: Copy = {
     obsidianLink: "Using both",
     wiki: "/en/wiki/how-will-you-use-verso/",
     all: "All seven scenarios, step by step",
-  },
-  more: {
-    title: "Read on",
-    items: [
-      {
-        page: "features",
-        title: "Features",
-        text: "What Verso does — writing, linking notes, boards, bases, the RPG tools and the virtual tabletop — with screens of the app, and the roadmap to V1.",
-        link: "See the features and the roadmap",
-      },
-      {
-        page: "server",
-        title: "UniVerso",
-        text: "The server you run yourself: sync, sharing, editing together, and the numbers measured on a 1 GB machine the size of the smallest VPS.",
-        link: "Meet UniVerso",
-      },
-      {
-        page: "compare",
-        title: "How it compares",
-        text: "Verso beside thirteen note and RPG tools, with what each one does and does not do.",
-        link: "Open the comparison",
-      },
-    ],
   },
   how: {
     files: {
@@ -252,7 +291,7 @@ export const en: Copy = {
         {
           term: "Install and keep it",
           textHtml:
-            "The <code>universo.sh</code> installer asks before each step: it installs, gives the server an <code>https</code> address with Caddy, makes the first admin, backs up — encrypted, if you want — and updates.",
+            "From a Docker image, a <code>.deb</code> or <code>.rpm</code> package, or an archive. The <code>universo.sh</code> installer picks for you and asks before each step: it installs, gives the server an <code>https</code> address with Caddy, makes the first admin, backs up — encrypted, if you want — and updates.",
         },
         {
           term: "Confirming it is you",
@@ -343,7 +382,7 @@ export const en: Copy = {
   motion: {
     title: "At work",
     intro:
-      "Recorded in Verso’s test lab, in Portuguese — hence the folders full of numbered notes and conflict copies.",
+      "Recordings from Verso’s test lab, in Portuguese, where conflicts are caused on purpose: hence the folders full of copies and numbered notes.",
     tabsLabel: "Recordings",
     tabs: ["Live in the browser", "Conflicts", "Keep both", "Console"],
     play: "Play the recording",
@@ -431,7 +470,7 @@ export const en: Copy = {
     title: "How it compares",
     introHtml: [
       "The table puts Verso beside the tools people who keep notes and people who run tabletop games tend to use, with what each one does and does not do.",
-      "<strong>Where Verso is ahead:</strong> the notes are Markdown files you own, which Obsidian opens too; the server is yours; several people edit the same note, the same board and the same base live; and there is no paid plan. Obsidian keeps files but does not edit live without a third-party plugin; Notion and LegendKeeper edit live but keep the notes in their own service.",
+      "<strong>Where Verso is ahead:</strong> the notes are Markdown files you own, which Obsidian opens too; the code is open and there is no paid plan; the server, if you want one, is yours; and several people edit the same note, the same board and the same base live. Obsidian keeps files but does not edit live without a third-party plugin; Notion and LegendKeeper edit live but keep the notes in their own service.",
       "<strong>Where it is behind:</strong> Verso is still in testing (beta), with a <a href=\"/en/download/\">download here</a>. It has no layers on its maps, no timelines, no family trees and no ready-made rules packs; it has no plugins; on a phone, its apps are outside the stores (an APK on Android, AltStore on iPad and iPhone). For a world ready to use today, World Anvil, Kanka and LegendKeeper go further; for a virtual tabletop with rules systems and modules, Foundry VTT: Verso has scenes, tokens, walls, fog, sight and light on the board, but applies no game rules. And Chronicler, which like Verso keeps Markdown on disk, already has infoboxes, page templates and maps with pins and layers (in Pro, in alpha) — but it is for one person, with no server and no phone.",
     ],
     pains: {
@@ -836,6 +875,18 @@ export const en: Copy = {
     title: "Questions",
     items: [
       {
+        q: "Do I need to set anything up before I start?",
+        aHtml: [
+          "No. Open a folder and write: boards, the calendar, bases, the PDF reader and the rest are already on. If you like to adjust things there are themes, shortcuts and settings, but none of it is needed.",
+        ],
+      },
+      {
+        q: "Do I need a server?",
+        aHtml: [
+          "No. On a computer, all of Verso works with no account, no internet and no server. <a href=\"/en/universo/\">UniVerso</a> is for sharing folders with other people or opening your notes in any browser; to sync your own devices, a cloud you already have is enough, over WebDAV or S3.",
+        ],
+      },
+      {
         q: "What is the licence?",
         aHtml: [
           "MPL-2.0, for the core and the app. You may use, study, change and redistribute it. Whoever distributes a changed version of one of Verso’s files publishes that file; running Verso as a service requires publishing nothing.",
@@ -844,7 +895,7 @@ export const en: Copy = {
       {
         q: "Is it compatible with Obsidian?",
         aHtml: [
-          "Verso extends Obsidian’s dialect and never contradicts it: <code>[[…]]</code> links, embeds, callouts, tags, frontmatter properties, <code>.canvas</code> boards (JSON Canvas) and <code>.base</code> bases open as in Obsidian, and no extension of Verso changes the meaning of something that already exists. Verso’s configuration lives outside the folder, so the same vault opens in both.",
+          "Verso extends Obsidian’s dialect and never contradicts it: <code>[[…]]</code> links, embeds, callouts, tags, frontmatter properties, <code>.canvas</code> boards (JSON Canvas) and <code>.base</code> bases open as in Obsidian, and no extension of Verso changes the meaning of something that already exists. Verso never writes in the <code>.obsidian</code> folder, so the same vault opens in both.",
           "Verso is not an Obsidian clone and does not run its plugins.",
         ],
       },
@@ -859,7 +910,7 @@ export const en: Copy = {
       {
         q: "What does it cost?",
         aHtml: [
-          "Nothing. There is no paid service and no paid plan; the only money foreseen is donations, and a donation does not buy a feature. The server is your machine: a computer at home, a NAS or a VPS whose bill you already pay.",
+          "Nothing. There is no paid plan and no locked part; the only money foreseen is donations, and a donation does not buy a feature. If you want a server, it is a machine of yours: a computer at home, a NAS or a VPS whose bill you already pay.",
         ],
       },
       {
@@ -880,12 +931,12 @@ export const en: Copy = {
       meta: {
         title: "Features and roadmap — Verso",
         description:
-          "What Verso does — writing in Markdown, linking notes, boards, bases, RPG tools, a virtual tabletop on the board, syncing with a server of your own — and what comes next, up to V1.",
+          "Everything already in Verso, with no plugin and no paid plan: writing, boards, bases, a calendar, a PDF reader, a virtual tabletop, sync. And what comes next, up to V1.",
       },
       eyebrow: "Features",
       title: "What Verso does, and what comes next.",
       ledeHtml:
-        "First what the test releases already have; right below, <a href=\"#roadmap\">the roadmap</a> to V1, the release for everyone.",
+        "Everything on the first list is already in the app, with no plugin and no paid plan. After it comes <a href=\"#roadmap\">the roadmap</a> to V1, the release for everyone.",
       today: {
         title: "What it does today",
         introHtml:
@@ -969,6 +1020,7 @@ export const en: Copy = {
           },
           {
             title: "The virtual tabletop on the board",
+            id: "virtual-table",
             itemsHtml: [
               "Scenes: a map — a picture, a video or a frame drawn on the board — with a square or hex grid, which Verso guesses from the file, its name or the picture itself, and which you adjust over the map.",
               "Tokens made from notes, with the note’s picture or one made in the token maker, from a quarter of a square to eight squares; a player moves only their own, with the mouse, a finger, the arrows or <code>W A S D</code>, and undoes with <code>⌘Z</code>.",
@@ -1029,8 +1081,13 @@ export const en: Copy = {
       gallery: {
         title: "In pictures",
         introHtml:
-          "A few screens of the app, with the interface in English and the English tutorial notes that come with Verso. They show what is ready, including the RPG tools and the Table, which are already in the test version.",
+          "A few screens of the app, all of them of what is ready. From the oracles on, the notes are those of the English tutorial that comes with Verso.",
         figures: [
+          { stem: "home-board-en", kind: "shot", width: 1200, height: 750, alt: "A board with the plan of a trip: a group of places with an illustration and three cards joined by arrows, a group of food and a group with the days.", captionHtml: "The plan of a trip on a board." },
+          { stem: "home-calendar-en", kind: "shot", width: 1200, height: 750, alt: "Verso’s calendar in December, with events on several days, such as “Book club” and “Family lunch”.", captionHtml: "The month, with the notes on their days." },
+          { stem: "home-base-en", kind: "shot", width: 1200, height: 750, alt: "A base called Reading: one row per book, with author, status, rating and pages, and the sum of the pages below.", captionHtml: "A reading list: each row is a note." },
+          { stem: "home-pdf-en", kind: "shot", width: 1200, height: 750, alt: "The PDF reader open on an illustrated travel guide, with a passage marked in yellow and, on the left, the list of marks.", captionHtml: "The marked passages, as a list, beside the text." },
+          { stem: "home-graph-en", kind: "shot", width: 1200, height: 750, alt: "The graph of a notebook: dots coloured by folder, joined by lines, with the name of each note.", captionHtml: "The graph of the whole notebook." },
           { stem: "vtt-gm", kind: "shot", width: 1280, height: 800, alt: "A board open as a virtual tabletop on the game master’s screen: the map of a crypt with four rooms, the tokens of three characters, three skeletons and an abbot, doors marked on the walls, and orange, blue and green lights.", captionHtml: "The virtual tabletop: the game master sees the whole crypt, with its monsters, doors and lights." },
           { stem: "vtt-player", kind: "shot", width: 390, height: 844, alt: "The same crypt on a player’s phone: only the hall her token stands in is shown; the rest of the map is dark.", captionHtml: "The same scene, at the same moment, on a player’s phone: only what her token sees." },
           { stem: "oracles", kind: "shot", width: 1280, height: 800, alt: "The Oracle and Improvisation dialog open over a note: the question “Did the guard patrol hear the noise of the break-in?”, 50/50 odds, and the answer with the d100 result.", captionHtml: "Oracles: yes or no with adjustable odds, idea sparks and your own tables." },
@@ -1161,7 +1218,7 @@ export const en: Copy = {
       eyebrow: "UniVerso, Verso’s server",
       title: "The server is yours.",
       ledeHtml:
-        "UniVerso is Verso as a server: one program, installed as a Docker image (amd64 and arm64), as a <code>.deb</code> or <code>.rpm</code> package with systemd, or from an archive. It holds the accounts and the folders — ordinary folders of Markdown on the server’s disk. Nobody signs themselves up: the admin invites, and so does a game master the admin lets make folders, for their own tables. Each folder has an owner, editors and readers — and a folder can become a role-playing campaign’s table, with a virtual tabletop on its boards where the server decides what each player sees.",
+        "To write on your computer you need no server. UniVerso is for when the notes leave it: opening them in any browser, sharing folders with other people, writing together live, or keeping an RPG table always up. It is one program, on a machine of yours, and it keeps ordinary folders of Markdown on that machine’s disk. Nobody signs themselves up: you invite, and each folder has an owner, editors and readers.",
       stepsTitle: "In three steps",
       featuresTitle: "What it does",
       gallery: {
@@ -1353,7 +1410,7 @@ export const en: Copy = {
     body: "The address did not look like an e-mail, there were too many tries from this network in the last hour, or the service failed. Try again:",
     back: "Back to the start",
   },
-  og: { imageAlt: "Verso: your notes are files. The server is yours." },
+  og: { imageAlt: "Verso: the notes app that comes ready. Free and open source." },
   theme: { label: "Theme", auto: "Automatic", light: "Light", dark: "Dark" },
   sectionLink: { label: "Copy this section's link", copied: "Link copied" },
   footer: {
@@ -1365,6 +1422,11 @@ export const en: Copy = {
   figLabel: "Fig.",
   routes: { home: "/en/", features: "/en/features/", server: "/en/universo/", compare: "/en/compare/", wiki: "/en/wiki/", download: "/en/download/", thanks: "/en/thanks/", failed: "/en/waitlist/failed/" },
   ids: {
+    inside: "whats-inside",
+    rpg: "rpg-table",
+    obsidian: "obsidian",
+    setups: "ways-to-use-it",
+    vtt: "virtual-table",
     scenarios: "how-to-use",
     content: "content",
     notYet: "not-yet",

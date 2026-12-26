@@ -53,7 +53,8 @@ export interface Copy {
     /** Alt text of the app icon shown above the title. */
     iconAlt: string;
     eyebrow: string;
-    title: string;
+    /** Two parts of one sentence; the second is set apart, on a line of its own. */
+    title: [string, string];
     ledeHtml: string;
     propsLabel: string;
     props: { key: string; valueHtml: string }[];
@@ -62,10 +63,25 @@ export interface Copy {
     ctaSecondary: string;
     figure: Figure;
   };
-  /** The three value cards after the hero: a small mark, a title, and the
-   *  "who it is for" sentence that goes with it. */
-  who: { title: string; items: { kicker: string; title: string; text: string }[] };
-  /** "How will you use Verso?": the ways to set it up, each with a small
+  /** What is already inside: a picture and a few words for each of the big
+   *  parts, as tabs, then the rest in a line each. */
+  inside: {
+    title: string;
+    introHtml: string;
+    tabsLabel: string;
+    items: { tab: string; title: string; textHtml: string; figure: Figure }[];
+    alsoTitle: string;
+    also: { lead: string; text: string }[];
+    /** The link to the features page. */
+    all: string;
+  };
+  /** The RPG table: the game master's screen, then a player's phone. */
+  rpg: { title: string; textHtml: string[]; link: string; wiki: { href: string; text: string }; figures: [Figure, Figure] };
+  /** For someone who uses Obsidian. */
+  obsidian: { title: string; items: { lead: string; textHtml: string }[]; noteHtml: string; compare: string; wiki: { href: string; text: string } };
+  /** Three of the `scenarios`, in a line each, on the home page. */
+  ways: { title: string; intro: string; items: { map: ScenarioMap; title: string; text: string }[]; link: string; all: string };
+  /** On UniVerso's page, with or without a server: the ways to set it up, each with a small
    *  drawing of where the files live, the install order and a link to its
    *  section of the wiki lesson (wiki: the lesson's path; anchor: the
    *  section's heading id there, checked at build time). */
@@ -95,8 +111,6 @@ export interface Copy {
     wiki: string;
     all: string;
   };
-  /** "Read on": the other pages, one card each, on the home page. */
-  more: { title: string; items: { page: "features" | "server" | "compare"; title: string; text: string; link: string }[] };
   /** What used to be "how it works": the files on the features page, the
    *  server on UniVerso's page. */
   how: {
@@ -174,7 +188,7 @@ export interface Copy {
   /** The pages besides the home page: their head, and what only they say. */
   pages: {
     features: PageHead & {
-      today: { title: string; introHtml: string; groups: { title: string; itemsHtml: string[] }[] };
+      today: { title: string; introHtml: string; groups: { title: string; id?: string; itemsHtml: string[] }[] };
       /** Screenshots of the app (English interface in both languages). */
       gallery: { title: string; introHtml: string; figures: Figure[] };
       roadmap: Roadmap;
@@ -219,7 +233,14 @@ export interface Copy {
   /** Section anchors, in the page's language. */
   ids: {
     content: string;
+    inside: string;
+    rpg: string;
+    obsidian: string;
+    /** The three ways, on the home page; `setups` is all of them, on UniVerso's. */
     scenarios: string;
+    setups: string;
+    /** The virtual table's group on the features page. */
+    vtt: string;
     notYet: string;
     compare: string;
     faq: string;
