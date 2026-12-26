@@ -146,7 +146,7 @@ ROWS = [
   ('Y', 'mais de 50 oráculos, tabelas próprias, dados', '50+ oracles, custom tables, dice'),
  ]),
  (('Mapas interativos', 'Interactive maps'), [
-  ('P', 'uma imagem num board, com pinos que abrem notas e pinos secretos; mapa geográfico nas bases; sem camadas', 'an image on a board, with pins that open notes and secret pins; a geographic map in bases; no layers'),
+  ('P', 'uma imagem, um vídeo ou um desenho num board, com pinos que abrem notas e pinos secretos; cenas com grade, tokens, paredes, névoa e luz; mapa geográfico nas bases; sem camadas', 'an image, a video or a drawing on a board, with pins that open notes and secret pins; scenes with a grid, tokens, walls, fog and light; a geographic map in bases; no layers'),
   ('P', 'mapa geográfico nas bases; de mundo, por plugin', 'geographic map in bases; fantasy maps by plugin'),
   ('N', 'não', 'no'),
   ('P', 'mapa geográfico nas bases de dados', 'geographic map in databases'),
@@ -296,7 +296,7 @@ PT = dict(
  intro=[
   "A tabela põe o Verso ao lado das ferramentas que quem guarda notas e quem mestra RPG costuma usar, com o que cada uma faz e o que não faz.",
   "<strong>Onde o Verso está à frente:</strong> as notas são arquivos Markdown seus, que o Obsidian também abre; o servidor é seu; várias pessoas editam a mesma nota, o mesmo board e a mesma base ao vivo; e não há plano pago. O Obsidian guarda arquivos, mas não edita ao vivo sem plugin de terceiros; o Notion e o LegendKeeper editam ao vivo, mas guardam as notas no serviço deles.",
-  "<strong>Onde está atrás:</strong> o Verso ainda está em teste (beta), com <a href=\"/baixar/\">download aqui</a>. Não tem camadas nos mapas, linhas do tempo, árvores genealógicas nem pacotes de regras prontos; não tem plugins; no celular, os apps ficam fora das lojas (o APK no Android, a AltStore no iPad e no iPhone). Para um mundo pronto para usar hoje, World Anvil, Kanka e LegendKeeper vão mais longe; para jogar numa mesa virtual, o Foundry VTT. E o Chronicler, que como o Verso guarda Markdown no disco, já tem infoboxes, modelos de página e mapas com pinos e camadas (no Pro, em alfa) — mas é de uma pessoa só, sem servidor nem celular.",
+  "<strong>Onde está atrás:</strong> o Verso ainda está em teste (beta), com <a href=\"/baixar/\">download aqui</a>. Não tem camadas nos mapas, linhas do tempo, árvores genealógicas nem pacotes de regras prontos; não tem plugins; no celular, os apps ficam fora das lojas (o APK no Android, a AltStore no iPad e no iPhone). Para um mundo pronto para usar hoje, World Anvil, Kanka e LegendKeeper vão mais longe; para uma mesa virtual com sistemas de regras e módulos, o Foundry VTT: o Verso tem cenas, tokens, paredes, névoa, visão e luz no board, mas não aplica regras de jogo. E o Chronicler, que como o Verso guarda Markdown no disco, já tem infoboxes, modelos de página e mapas com pinos e camadas (no Pro, em alfa) — mas é de uma pessoa só, sem servidor nem celular.",
  ],
  painsTitle="Três problemas comuns, e o que o Verso faz com eles",
  pains=[
@@ -317,7 +317,7 @@ EN = dict(
  intro=[
   "The table puts Verso beside the tools people who keep notes and people who run tabletop games tend to use, with what each one does and does not do.",
   "<strong>Where Verso is ahead:</strong> the notes are Markdown files you own, which Obsidian opens too; the server is yours; several people edit the same note, the same board and the same base live; and there is no paid plan. Obsidian keeps files but does not edit live without a third-party plugin; Notion and LegendKeeper edit live but keep the notes in their own service.",
-  "<strong>Where it is behind:</strong> Verso is still in testing (beta), with a <a href=\"/en/download/\">download here</a>. It has no layers on its maps, no timelines, no family trees and no ready-made rules packs; it has no plugins; on a phone, its apps are outside the stores (an APK on Android, AltStore on iPad and iPhone). For a world ready to use today, World Anvil, Kanka and LegendKeeper go further; to play at a virtual table, Foundry VTT. And Chronicler, which like Verso keeps Markdown on disk, already has infoboxes, page templates and maps with pins and layers (in Pro, in alpha) — but it is for one person, with no server and no phone.",
+  "<strong>Where it is behind:</strong> Verso is still in testing (beta), with a <a href=\"/en/download/\">download here</a>. It has no layers on its maps, no timelines, no family trees and no ready-made rules packs; it has no plugins; on a phone, its apps are outside the stores (an APK on Android, AltStore on iPad and iPhone). For a world ready to use today, World Anvil, Kanka and LegendKeeper go further; for a virtual tabletop with rules systems and modules, Foundry VTT: Verso has scenes, tokens, walls, fog, sight and light on the board, but applies no game rules. And Chronicler, which like Verso keeps Markdown on disk, already has infoboxes, page templates and maps with pins and layers (in Pro, in alpha) — but it is for one person, with no server and no phone.",
  ],
  painsTitle="Three common problems, and what Verso does about them",
  pains=[

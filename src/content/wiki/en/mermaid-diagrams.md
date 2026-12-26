@@ -14,6 +14,10 @@ Verso has native, safe support for **[Mermaid](https://mermaid.js.org/)** diagra
 >
 > In **Edit** mode, the diagram is rendered automatically when your cursor is not on it. To edit the source code, just click the diagram or the `</>` button in the top right corner!
 
+> **Tip**
+>
+> **Letters too small?** Click **Enlarge** (the magnifier at the diagram's corner) or, in **Reading**, the diagram itself: it opens over the whole window. Drag or scroll to move it; pinch, or `Ctrl`/`⌘` with the wheel, to make it larger or smaller. On the keyboard: **+**, **−**, **0** to fit it to the window, the arrows to move and **Esc** to close.
+
 ---
 
 ## 1. Flowchart

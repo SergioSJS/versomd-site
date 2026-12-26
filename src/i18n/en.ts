@@ -63,7 +63,7 @@ export const en: Copy = {
       {
         kicker: "UniVerso",
         title: "The server is yours",
-        text: "For a household, a small team or a tabletop RPG group — with the Table’s rolls, chat and music, dice, oracles and sheets — that wants to share folders on a server someone they trust runs.",
+        text: "For a household, a small team or a tabletop RPG group — with the Table’s rolls, chat and music, dice, oracles, sheets and a virtual tabletop on the board, with tokens, fog and light — that wants to share folders on a server someone they trust runs.",
       },
       {
         kicker: "MCP",
@@ -152,7 +152,7 @@ export const en: Copy = {
       {
         page: "features",
         title: "Features",
-        text: "What Verso does — writing, linking notes, boards, bases and the RPG tools — with screens of the app, and the roadmap to V1.",
+        text: "What Verso does — writing, linking notes, boards, bases, the RPG tools and the virtual tabletop — with screens of the app, and the roadmap to V1.",
         link: "See the features and the roadmap",
       },
       {
@@ -182,7 +182,7 @@ export const en: Copy = {
         {
           term: "Sync",
           textHtml:
-            "A folder on this computer stays in step with a folder on UniVerso. A change crosses when you save. A file changed on both sides becomes a copy beside it, never a loss; the first sync deletes nothing.",
+            "A folder on this computer stays in step with a folder on UniVerso. A change crosses when you save. A note changed on both sides while offline is merged by block: the paragraph both changed stays in the note, in a box with both versions, and a board merges card by card and stroke by stroke. A picture or another file changed on both sides becomes a copy beside it, never a loss; the first sync deletes nothing.",
         },
         {
           term: "Share and give access",
@@ -197,7 +197,12 @@ export const en: Copy = {
         {
           term: "The Table",
           textHtml:
-            "A folder becomes a campaign, with a chat and roll log that everyone at the table sees. The server does the rolling, with the roller’s name; there are secret rolls (only the game master sees the result), images in the chat, and music the whole table hears.",
+            "A folder becomes a campaign, which opens on the table’s dashboard: the last session, what was released, the sheets. A chat and roll log that everyone at the table sees; the server does the rolling, with the roller’s name. There are secret rolls (only the game master sees the result), images in the chat, music the whole table hears, and a co-game master if the game master wants one.",
+        },
+        {
+          term: "The virtual tabletop",
+          textHtml:
+            "On a board with scenes, the server decides what each player receives: what their tokens see, what they have explored and what the fog does not cover. Walls, lights and the map under the fog never reach their device, not one pixel; every token move is judged by the walls and doors, and the game master can pause the scene.",
         },
         {
           term: "Invite players",
@@ -222,7 +227,7 @@ export const en: Copy = {
         {
           term: "Trash",
           textHtml:
-            "What is deleted stays 30 days by default, with who deleted it and when, and returns to its place with “Restore”.",
+            "What is deleted stays 30 days by default, with who deleted it and when, and returns to its place with “Restore”. A whole folder deleted from the server, by its owner or the admin, goes to the folder trash and comes back as it was: members, tables, shares and read links.",
         },
         {
           term: "Notifications",
@@ -248,6 +253,11 @@ export const en: Copy = {
           term: "Install and keep it",
           textHtml:
             "The <code>universo.sh</code> installer asks before each step: it installs, gives the server an <code>https</code> address with Caddy, makes the first admin, backs up — encrypted, if you want — and updates.",
+        },
+        {
+          term: "Confirming it is you",
+          textHtml:
+            "For a sensitive action — an invitation, a share, a read link — a Mac or Windows computer linked to the server confirms with Touch ID or Windows Hello instead of asking for the account’s password, which stays as the way back. On Linux and on phones, the password.",
         },
         {
           term: "Console",
@@ -354,7 +364,7 @@ export const en: Copy = {
         height: 760,
         alt: "The Sync panel titled “128 coisas esperam por você” (128 things wait for you). Each item is a note that changed in two places, with the buttons Compare, Open both, Keep this one and Discard copy; comparing shows the lines found on one side only, marked with minus and plus.",
         captionHtml:
-          "What changed on both sides becomes a copy, and Verso shows the difference for you to choose.",
+          "When it cannot be merged, what changed on both sides becomes a copy, and Verso shows the difference for you to choose.",
       },
       {
         stem: "verso-guardar-os-dois",
@@ -391,6 +401,11 @@ export const en: Copy = {
           "Neither Obsidian’s nor its own. Third-party plugins come after V1; Obsidian’s do not run in Verso.",
       },
       {
+        lead: "The virtual tabletop applies no game rules.",
+        textHtml:
+          "Scenes, tokens, walls, fog, sight and light are on the board, but an area template only marks the place — it counts no cells and no one inside —, and initiative is a list in the game master’s order, with “already acted”, no rounds or turns.",
+      },
+      {
         lead: "Without an account you only read.",
         textHtml:
           "A read link opens a folder or a note for anyone, with no account, but only to read. To edit together, a person needs an account on the UniVerso, or on the computer that serves the table.",
@@ -417,7 +432,7 @@ export const en: Copy = {
     introHtml: [
       "The table puts Verso beside the tools people who keep notes and people who run tabletop games tend to use, with what each one does and does not do.",
       "<strong>Where Verso is ahead:</strong> the notes are Markdown files you own, which Obsidian opens too; the server is yours; several people edit the same note, the same board and the same base live; and there is no paid plan. Obsidian keeps files but does not edit live without a third-party plugin; Notion and LegendKeeper edit live but keep the notes in their own service.",
-      "<strong>Where it is behind:</strong> Verso is still in testing (beta), with a <a href=\"/en/download/\">download here</a>. It has no layers on its maps, no timelines, no family trees and no ready-made rules packs; it has no plugins; on a phone, its apps are outside the stores (an APK on Android, AltStore on iPad and iPhone). For a world ready to use today, World Anvil, Kanka and LegendKeeper go further; to play at a virtual table, Foundry VTT. And Chronicler, which like Verso keeps Markdown on disk, already has infoboxes, page templates and maps with pins and layers (in Pro, in alpha) — but it is for one person, with no server and no phone.",
+      "<strong>Where it is behind:</strong> Verso is still in testing (beta), with a <a href=\"/en/download/\">download here</a>. It has no layers on its maps, no timelines, no family trees and no ready-made rules packs; it has no plugins; on a phone, its apps are outside the stores (an APK on Android, AltStore on iPad and iPhone). For a world ready to use today, World Anvil, Kanka and LegendKeeper go further; for a virtual tabletop with rules systems and modules, Foundry VTT: Verso has scenes, tokens, walls, fog, sight and light on the board, but applies no game rules. And Chronicler, which like Verso keeps Markdown on disk, already has infoboxes, page templates and maps with pins and layers (in Pro, in alpha) — but it is for one person, with no server and no phone.",
     ],
     pains: {
       title: "Three common problems, and what Verso does about them",
@@ -646,7 +661,7 @@ export const en: Copy = {
         group: "rpg",
         label: "Interactive maps",
         cells: [
-          { mark: "partial", text: "an image on a board, with pins that open notes and secret pins; a geographic map in bases; no layers" },
+          { mark: "partial", text: "an image, a video or a drawing on a board, with pins that open notes and secret pins; scenes with a grid, tokens, walls, fog and light; a geographic map in bases; no layers" },
           { mark: "partial", text: "geographic map in bases; fantasy maps by plugin" },
           { mark: "no", text: "no" },
           { mark: "partial", text: "geographic map in databases" },
@@ -856,7 +871,7 @@ export const en: Copy = {
       },
       {
         q: "Can I download it now?",
-        aHtml: ["Yes. The test version is on the <a href=\"/en/download/\">downloads page</a>, with installers for macOS (Apple chip), Windows, Linux x64, Android and iPad and iPhone (through AltStore Classic), and UniVerso’s packages. The code is open source, under the MPL-2.0, at <a href=\"https://github.com/SergioSJS/verso\">github.com/SergioSJS/verso</a>. It is a test version, not V1, and there is no date for V1. To get an e-mail when a new version comes out, leave yours on the list."],
+        aHtml: ["Yes. The test version is on the <a href=\"/en/download/\">downloads page</a>, with installers for macOS (Apple chip or Intel), Windows, Linux (x64 and ARM64), Android and iPad and iPhone (through AltStore Classic), and UniVerso’s packages. The code is open source, under the MPL-2.0, at <a href=\"https://github.com/SergioSJS/verso\">github.com/SergioSJS/verso</a>. It is a test version, not V1, and there is no date for V1. To get an e-mail when a new version comes out, leave yours on the list."],
       },
     ],
   },
@@ -865,7 +880,7 @@ export const en: Copy = {
       meta: {
         title: "Features and roadmap — Verso",
         description:
-          "What Verso does — writing in Markdown, linking notes, boards, bases, RPG tools, syncing with a server of your own — and what comes next, up to V1.",
+          "What Verso does — writing in Markdown, linking notes, boards, bases, RPG tools, a virtual tabletop on the board, syncing with a server of your own — and what comes next, up to V1.",
       },
       eyebrow: "Features",
       title: "What Verso does, and what comes next.",
@@ -874,7 +889,7 @@ export const en: Copy = {
       today: {
         title: "What it does today",
         introHtml:
-          "All of this is in the test releases: on a Mac with an Apple chip, on Windows 11, on Linux (x64), on Android, on iPad and iPhone (through AltStore Classic; through AltStore PAL later, and in Brazil only for now), and in a browser through a UniVerso. What is ready but has not yet shipped in a test release is in the <a href=\"#roadmap\">roadmap</a>.",
+          "All of this is in the test releases: on a Mac (Apple chip or Intel), on Windows 11, on Linux (x64 and ARM64), on Android, on iPad and iPhone (through AltStore Classic; through AltStore PAL later, and in Brazil only for now), and in a browser through a UniVerso. What is ready but has not yet shipped in a test release is in the <a href=\"#roadmap\">roadmap</a>.",
         groups: [
           {
             title: "Writing",
@@ -896,7 +911,7 @@ export const en: Copy = {
               "Backlinks, outgoing links and the links that lead to no note yet.",
               "Where a note is named without a link, one click makes the link — one by one, or all at once, seeing first what changes.",
               "Renaming a note updates every link to it.",
-              "A graph of the notes to explore.",
+              "A graph of the notes and the boards that opens whole and still, with names that never cover one another and a colour per folder.",
             ],
           },
           {
@@ -920,14 +935,17 @@ export const en: Copy = {
             itemsHtml: [
               "A file tree with multiple selection, stickers, colours and covers.",
               "Folder pages, manual order and focuses, shared with make.md.",
-              "The daily note, with a calendar, and the notes of the week, the month, the quarter and the year; templates offered when a note is made.",
+              "A calendar by month, by week with the hours or as an agenda, with everything that has a date in your notes; an event is a note, can repeat, and changes day when you drag it.",
+              "Your Google, Outlook or iCloud calendars inside Verso’s own, only to read, in the app on a computer and on a phone; and sums with dates, such as “today + 45 days”.",
+              "The daily note and the notes of the week, the month, the quarter and the year; templates offered when a note is made.",
               "Version history: who changed a note and when, the difference between versions, and an older version brought back.",
             ],
           },
           {
             title: "Reading and keeping",
             itemsHtml: [
-              "A PDF reader with two-page spreads, pictures, audio and HTML files.",
+              "A PDF reader that opens where you stopped, with contents, search, bookmarks and passages marked in four colours, kept in a note beside it; the PDF itself is never changed.",
+              "Pictures, audio and HTML files; a diagram or a picture of a note opens large, in the whole window.",
               "Web pages kept as notes.",
               "A <code>.md</code> file opens by itself, with no folder, as in a notepad; a JSON, YAML, TOML, XML or CSV file opens as a diagram.",
             ],
@@ -946,16 +964,35 @@ export const en: Copy = {
               "The game master’s secrets: a <code>&gt; [!secret]</code> block inside a note, or in a board’s text card, that someone who can only read the shared folder never receives.",
               "<code>dice: 1d20</code> rolls with a click, and a table in the note draws a row; the result is never written into the note.",
               "Music and sound at the table: the game master plays sound files for everyone to hear, and shares the sound of pages open in Verso.",
-              "Watabou maps: what you export from there — a dungeon, a region, a house — becomes a folder with the note and a board with the drawing.",
+              "The table’s dashboard: the last session, what was released and the sheets; the game master opens and ends the session, shows a note to the whole table and sees the table as a player sees it.",
+            ],
+          },
+          {
+            title: "The virtual tabletop on the board",
+            itemsHtml: [
+              "Scenes: a map — a picture, a video or a frame drawn on the board — with a square or hex grid, which Verso guesses from the file, its name or the picture itself, and which you adjust over the map.",
+              "Tokens made from notes, with the note’s picture or one made in the token maker, from a quarter of a square to eight squares; a player moves only their own, with the mouse, a finger, the arrows or <code>W A S D</code>, and undoes with <code>⌘Z</code>.",
+              "Hit points typed on the token (<code>-9</code>, <code>+3</code>, <code>-9/2</code>), states such as prone or poisoned drawn on it, several tokens at once, and an initiative list in the game master’s order.",
+              "Walls, half walls and doors, which players open with a click when they are not locked; fog painted by the game master, and token vision: a player sees only what their tokens see, and what they explored before stays dimmed.",
+              "Lighting: daylight, dim or dark, picked in the scene’s menu; torches and lights in the colour you choose, which flicker and stop at the walls, darkvision per token, and the torch a player lights and puts out on their own token.",
+              "A mode rail on the board’s edge — Tokens, Drawing, Measure, Walls, Fog, Notes, Teleport, Lighting and Sound — with keys; on a phone, a bar at the bottom, in the same order.",
+              "A ruler in the scene’s units, area templates (round, square, cone and line), auras round tokens, targets with <code>T</code>, pings, Bring everyone here, pausing the scene, and teleports between scenes and to another board.",
+              "Sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 58 public-domain sounds come with Verso.",
+              "Animated maps: a video as the map, and rain, snow or drifting mist over the scene.",
+              "Watabou and Universal VTT maps (Dungeondraft, DungeonFog, Dungeon Alchemist) become a scene with the grid, the walls, the doors and the lights; a Watabou map can also go into the board that is open.",
+              "The player window, for a TV or a second screen, shows the board as that player is served it; the game master can mark a co-game master, and players annotate inside the scene.",
+              "No server needed either: in a folder on the computer, token vision and fog work for solo play.",
             ],
           },
           {
             title: "With a UniVerso",
             itemsHtml: [
               "The folder in step across your computers; the first sync deletes nothing.",
+              "A note edited offline on two devices is merged by block, not copied; a board, card by card and stroke by stroke.",
               "Folders shared with other accounts, to read or to write.",
               "Notes, boards and bases edited together, live, with each person’s cursor and name.",
-              "A 30-day trash, and a console for the admin.",
+              "A 30-day trash, for a whole folder deleted from the server too, and a console for the admin.",
+              "On a Mac or Windows computer linked to the server, a sensitive action is confirmed with Touch ID or Windows Hello.",
               "The same window in a browser and on a phone; on a phone, the folders you choose are kept there and you write without a connection.",
               "The desktop app also serves folders, from the folder’s own page: on your home network, with the phone connecting by a QR code, or over the internet, by a Cloudflare link, with no domain and no open port; you approve each device on the computer.",
               "A UniVerso can also have its own link on the internet, through Cloudflare, with no domain and no open port.",
@@ -994,6 +1031,8 @@ export const en: Copy = {
         introHtml:
           "A few screens of the app, with the interface in English and the English tutorial notes that come with Verso. They show what is ready, including the RPG tools and the Table, which are already in the test version.",
         figures: [
+          { stem: "vtt-gm", kind: "shot", width: 1280, height: 800, alt: "A board open as a virtual tabletop on the game master’s screen: the map of a crypt with four rooms, the tokens of three characters, three skeletons and an abbot, doors marked on the walls, and orange, blue and green lights.", captionHtml: "The virtual tabletop: the game master sees the whole crypt, with its monsters, doors and lights." },
+          { stem: "vtt-player", kind: "shot", width: 390, height: 844, alt: "The same crypt on a player’s phone: only the hall her token stands in is shown; the rest of the map is dark.", captionHtml: "The same scene, at the same moment, on a player’s phone: only what her token sees." },
           { stem: "oracles", kind: "shot", width: 1280, height: 800, alt: "The Oracle and Improvisation dialog open over a note: the question “Did the guard patrol hear the noise of the break-in?”, 50/50 odds, and the answer with the d100 result.", captionHtml: "Oracles: yes or no with adjustable odds, idea sparks and your own tables." },
           { stem: "statblock", kind: "shot", width: 1280, height: 800, alt: "A d20 creature card, the Cave Gnawer, with armor class, hit points, ability scores with modifiers, traits and actions with dice you roll by clicking, followed by a character card.", captionHtml: "Statblocks: a <code>statblock</code> block becomes a card, in your system’s layout." },
           { stem: "dice3d", kind: "shot", width: 1280, height: 800, alt: "3D dice resting on the page after a roll of 4d6 dropping the lowest, with the result card beside the button.", captionHtml: "3D dice, if you turn them on: the result is already drawn, the dice only fall to it." },
@@ -1018,7 +1057,7 @@ export const en: Copy = {
         title: "Roadmap",
         introHtml:
           "The way to V1, the release for everyone: it is a plan, not a promise — what goes in and in what order may change, and there are no dates.",
-        updated: { text: "Updated 14 November 2026", dateTime: "2026-11-14" },
+        updated: { text: "Updated 26 December 2026", dateTime: "2026-12-26" },
         states: { ready: "Ready, in the test version", building: "Being built", planned: "Up to V1", later: "After V1" },
         count: { one: "{n} item", other: "{n} items" },
         stops: { here: "You are here", v1: "V1", v1Note: "the release for everyone" },
@@ -1045,20 +1084,56 @@ export const en: Copy = {
               { lead: "A folder is a campaign.", textHtml: "The folder’s owner turns it into a table, invites players with a single-use link and releases each note to the whole table or to some players; each note says who sees it. A folder can have more than one table, each with its own chat." },
               { lead: "One access model.", textHtml: "Any note, board, file or folder has the Access window: who does not see it, who sees it and who edits it. A player who edits a board edits it live, with only what they may see, and can put pictures into it; four rights, all off at first, say the rest: images, files, creating notes and creating boards." },
               { lead: "Read links, no account.", textHtml: "From the UniVerso, a folder or a note at an address anyone opens in a browser to read, with an expiry and a passphrase if you want, and that you revoke. A reader does not receive the game master’s secrets." },
+              { lead: "The table’s dashboard.", textHtml: "The table’s folder opens on a dashboard with the last session, what was released and the sheets. The game master opens and ends sessions, with a recap of the rolls, shows a note to the whole table, sees the table as a player sees it and reveals a map pin to some players only; whoever gains notes gets a notice." },
+              { lead: "Merging by block what was edited offline.", textHtml: "A note edited offline on two devices is merged by block, not copied; what both changed in the same paragraph stays in a conflict box inside the note, which Obsidian shows as a callout. A board merges card by card and stroke by stroke." },
+              { lead: "Confirming it is you on a linked device.", textHtml: "On a Mac or Windows, Touch ID or Windows Hello and a key of the device, in place of the account’s password; on Linux and on phones, the password." },
+              { lead: "Deleting a folder from the server.", textHtml: "The owner, or the admin, deletes a whole folder; it stays in the folder trash and comes back as it was, with its members, tables and links." },
+              { lead: "Boards in shared folders.", textHtml: "Someone who receives a shared folder opens its boards with every card in place, and edits them together, live." },
               { lead: "Sync with a cloud you already have.", textHtml: "In the desktop and Android apps, a folder can stay in step with a WebDAV server (Nextcloud and the like) or an S3 bucket (Amazon, MinIO, Cloudflare R2), with no server of your own. The app checks the service before it uses it." },
+            ],
+          },
+          {
+            title: "The virtual tabletop on the board",
+            state: "ready",
+            items: [
+              { lead: "Scenes and grids.", textHtml: "A map on the board — a picture, a video or a drawing — with a square or hex grid, aligned over the map; Verso guesses the grid where it can." },
+              { lead: "Tokens.", textHtml: "Made from notes, with the note’s picture or one from the token maker, their size in cells, states and the sheet’s bar; someone who does not see the note receives only the token’s public name and picture." },
+              { lead: "Walls, doors and fog.", textHtml: "The game master draws walls and doors and paints the fog; players open the doors that are not locked; no wall reaches a player, and the map under the fog never leaves the server." },
+              { lead: "Token vision.", textHtml: "A player sees only what their tokens see, and what they explored stays dimmed; sight is worked out on the server." },
+              { lead: "Lighting.", textHtml: "Daylight, dim or dark, lights and torches that stop at the walls, and darkvision; a player is never sent a light, only the glow where they see." },
+              { lead: "One board, with a mode rail.", textHtml: "Everyone plays on the board itself, in modes as at a virtual tabletop: Tokens, Drawing, Measure, Walls, Fog, Notes, Teleport, Lighting and Sound; on a phone, a bar at the bottom." },
+              { lead: "Measure, mark and call.", textHtml: "A ruler, area templates, auras, targets, pings, Bring everyone here, pausing the scene and the player window for a TV." },
+              { lead: "Teleports.", textHtml: "Points the game master links, between scenes and to another board." },
+              { lead: "Scene sound.", textHtml: "A sound per scene and sound sources on the map, which a player hears fainter from afar and behind walls; 58 public-domain sounds come with Verso." },
+              { lead: "Animated maps.", textHtml: "A video as the map, and rain, snow or drifting mist." },
+              { lead: "Importing maps.", textHtml: "From Watabou, also into the board that is open, and from Universal VTT, with the grid, the walls, the doors and the lights." },
+              { lead: "A co-game master and the players’ annotations.", textHtml: "The game master marks a co-game master at the table; players draw and write inside the scene." },
+              { lead: "Solo play.", textHtml: "In a folder on the computer, with no server, token vision and fog work too." },
+            ],
+          },
+          {
+            title: "Notes and the calendar",
+            state: "ready",
+            items: [
+              { lead: "The calendar.", textHtml: "Month, week or agenda, with every note that has a date; events made there, which are notes and can repeat, and sums with dates." },
+              { lead: "Your Google, Outlook or iCloud calendar.", textHtml: "Inside Verso’s calendar, only to read, by its secret address, which stays in the device’s keychain and never in the folder. In the app, not in the browser." },
+              { lead: "The PDF reader.", textHtml: "It opens where you stopped, with contents, search and marks in four colours, kept in a note beside the PDF." },
+              { lead: "A graph you can read.", textHtml: "It opens whole and still, the same each time, with a colour per folder and names that do not cover one another." },
+            ],
+          },
+          {
+            title: "More computers",
+            state: "ready",
+            items: [
+              { lead: "Intel Macs and Linux ARM64.", textHtml: "Apps for those computers too: a Raspberry Pi 4 or 5 on Linux, for one." },
             ],
           },
           {
             state: "planned",
             items: [
-              { lead: "More of the Table.", textHtml: "The game master’s dashboard, showing a note to the table, sessions, “new” notices, seeing as a player sees, a players’ area on boards and map pins." },
               { lead: "Dropbox, OneDrive and Google Drive.", textHtml: "Sync with those services, besides the WebDAV and S3 that already exist." },
               { lead: "Files Dropbox and Google Drive keep only in the cloud.", textHtml: "On a Mac, a file those services keep only in the cloud is never read as deleted, as with iCloud already." },
-              { lead: "Boards in shared folders.", textHtml: "Someone who receives a shared folder opens its boards with every card in place, and edits them together, live." },
-              { lead: "Confirming it is you on a linked device.", textHtml: "The system’s own check and a key for each device." },
               { lead: "A signed Windows app.", textHtml: "No SmartScreen warning when installing. The Mac app is not notarized by Apple: it opens through System Settings’ “Open Anyway”, once." },
-              { lead: "Merging by block what two people edited offline.", textHtml: "Two people who edited the same note offline have their edits merged, not copied." },
-              { lead: "Intel Macs and Linux ARM64.", textHtml: "Apps for those computers too." },
               { lead: "Made for screen readers.", textHtml: "The whole app usable with a screen reader." },
             ],
           },
@@ -1070,6 +1145,8 @@ export const en: Copy = {
               { lead: "Optional end-to-end encryption." },
               { lead: "The MCP server over the network." },
               { lead: "An agent that writes into notes, with the difference in view." },
+              { lead: "Verso’s own map generators.", textHtml: "Dungeons with walls, doors and fog, hex maps, and maps of points and paths (pointcrawls)." },
+              { lead: "Automatic sounds on board actions.", textHtml: "A door opening or a teleport plays one of Verso’s sounds, heard only by those who see that place." },
             ],
           },
         ],
@@ -1084,7 +1161,7 @@ export const en: Copy = {
       eyebrow: "UniVerso, Verso’s server",
       title: "The server is yours.",
       ledeHtml:
-        "UniVerso is Verso as a server: one program, installed as a Docker image (amd64 and arm64), as a <code>.deb</code> or <code>.rpm</code> package with systemd, or from an archive. It holds the accounts and the folders — ordinary folders of Markdown on the server’s disk. Nobody signs themselves up: the admin invites, and so does a game master the admin lets make folders, for their own tables. Each folder has an owner, editors and readers — and a folder can become a role-playing campaign’s table.",
+        "UniVerso is Verso as a server: one program, installed as a Docker image (amd64 and arm64), as a <code>.deb</code> or <code>.rpm</code> package with systemd, or from an archive. It holds the accounts and the folders — ordinary folders of Markdown on the server’s disk. Nobody signs themselves up: the admin invites, and so does a game master the admin lets make folders, for their own tables. Each folder has an owner, editors and readers — and a folder can become a role-playing campaign’s table, with a virtual tabletop on its boards where the server decides what each player sees.",
       stepsTitle: "In three steps",
       featuresTitle: "What it does",
       gallery: {
@@ -1105,7 +1182,7 @@ export const en: Copy = {
       safety: {
         title: "Nothing gets lost",
         paragraphsHtml: [
-          "We measured on 30 October 2026: edits made at the same time by several apps and browsers, in the same note and the same board, arrived identical everywhere and on disk, with nothing lost or repeated. When two people change the same file on different sides, the result is a copy beside it — never a loss.",
+          "We measured on 30 October 2026: edits made at the same time by several apps and browsers, in the same note and the same board, arrived identical everywhere and on disk, with nothing lost or repeated. When two people change the same note offline, it is merged by block, and the part both changed stays in the note with both versions; a file that cannot be merged becomes a copy beside it — never a loss.",
           "While people type, the server writes the note to disk at least every 5 seconds. If the machine goes down, at most those seconds are lost.",
         ],
       },
@@ -1118,7 +1195,7 @@ export const en: Copy = {
       },
       eyebrow: "Notes, worlds and RPG",
       roadmapHtml:
-        "What is missing here — layers on maps, timelines, plugins — is, where planned, on the <a href=\"/en/features/#roadmap\">roadmap to V1</a>. The table counts what Verso already has ready, including the RPG tools and the Table, which are already in the test version.",
+        "What is missing here — layers on maps, timelines, plugins — is, where planned, on the <a href=\"/en/features/#roadmap\">roadmap to V1</a>. The table counts what Verso already has ready, including the RPG tools, the Table and the virtual tabletop on the board, which are already in the test version.",
     },
     download: {
       meta: {
@@ -1136,6 +1213,12 @@ export const en: Copy = {
         detected: "Your system looks like {os}.",
         button: "Download for {os}",
         linuxAlso: "Or, as a system package:",
+        target: { macArm: "macOS, Apple chip", macIntel: "macOS, Intel Mac", linuxX64: "Linux x64", linuxArm: "Linux ARM64" },
+        otherArch: "For the other processor:",
+        archHintHtml: {
+          macos: "We cannot tell from here which Mac you have. In the Apple menu › <strong>About This Mac</strong>: if it says “Chip”, it is an Apple chip; if it says “Processor”, it is Intel.",
+          linux: "We cannot tell from here which processor you have. In a terminal, <code>uname -m</code> says <code>x86_64</code> (x64) or <code>aarch64</code> (ARM64).",
+        },
         missing: "Version {version} has no file for {os}.",
         alsoOther: "{channel} {version}:",
         unknown: "We could not tell your system, or Verso has no app for it yet. Pick the file from the list below.",
@@ -1176,7 +1259,12 @@ export const en: Copy = {
         mac: {
           platform: "macOS, Apple chip (M1, M2, M3, M4…)",
           noteHtml:
-            "Open the <code>.zip</code> and drag the app into Applications. The first time: System Settings › Privacy &amp; Security › <strong>Open Anyway</strong> (the app is signed ad hoc). It does not run on a Mac with an Intel processor.",
+            "Open the <code>.zip</code> and drag the app into Applications. The first time: System Settings › Privacy &amp; Security › <strong>Open Anyway</strong> (the app is signed ad hoc).",
+        },
+        macIntel: {
+          platform: "macOS, Mac with an Intel processor",
+          noteHtml:
+            "Open the <code>.zip</code> and drag the app into Applications. The first time: System Settings › Privacy &amp; Security › <strong>Open Anyway</strong> (the app is signed ad hoc).",
         },
         windows: {
           platform: "Windows 10 or 11 (x64)",
@@ -1187,12 +1275,24 @@ export const en: Copy = {
           platform: "Linux x64, any distribution (AppImage)",
           noteHtml: "Allow it to run as a program (or <code>chmod +x {file}</code>) and double-click it.",
         },
+        appImageArm: {
+          platform: "Linux ARM64, any distribution (AppImage)",
+          noteHtml: "Allow it to run as a program (or <code>chmod +x {file}</code>) and double-click it.",
+        },
         deb: {
           platform: "Linux x64: Ubuntu 22.04+, Debian 12+, Linux Mint, Pop!_OS",
           noteHtml: "In a terminal, in the folder you downloaded it to: <code>sudo apt install ./{file}</code>",
         },
+        debArm: {
+          platform: "Linux ARM64: Ubuntu 22.04+, Debian 12+, Linux Mint, Pop!_OS",
+          noteHtml: "In a terminal, in the folder you downloaded it to: <code>sudo apt install ./{file}</code>",
+        },
         rpm: {
           platform: "Linux x64: Fedora 36+",
+          noteHtml: "In a terminal, in the folder you downloaded it to: <code>sudo dnf install ./{file}</code>",
+        },
+        rpmArm: {
+          platform: "Linux ARM64: Fedora 36+",
           noteHtml: "In a terminal, in the folder you downloaded it to: <code>sudo dnf install ./{file}</code>",
         },
         android: {
@@ -1206,8 +1306,10 @@ export const en: Copy = {
             "Through AltStore Classic, which signs the app with your own Apple ID: see <a href=\"/en/wiki/verso-on-phone-and-tablet/#the-app-for-ipad-and-iphone\">The app for iPad and iPhone</a>.",
         },
         cliMac: { platform: "Mac, Apple chip", noteHtml: "The <code>verso</code> command, compressed." },
+        cliMacIntel: { platform: "Mac, Intel processor", noteHtml: "The <code>verso</code> command, compressed." },
         cliWindows: { platform: "Windows (x64)", noteHtml: "The <code>verso</code> command, compressed." },
         cliLinux: { platform: "Linux (x64)", noteHtml: "The <code>verso</code> command, compressed." },
+        cliLinuxArm: { platform: "Linux (ARM64)", noteHtml: "The <code>verso</code> command, compressed." },
         serverDebX64: { platform: "Ubuntu, Debian · x64", noteHtml: "A <code>.deb</code> package, to install by hand." },
         serverDebArm: { platform: "Ubuntu, Debian · ARM64", noteHtml: "A <code>.deb</code> package, to install by hand." },
         serverRpmX64: { platform: "Fedora, RHEL, Oracle Linux · x64", noteHtml: "An <code>.rpm</code> package, to install by hand." },

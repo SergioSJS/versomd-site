@@ -30,12 +30,12 @@ Neste vault você encontrará demonstrações práticas de todas as principais c
   - [x] Conhecer o Verso
   - [ ] Explorar as notas de demonstração
   - [ ] Testar a visualização de Bases e Grafos
-  - [ ] Experimentar o leitor de PDF em duas páginas
+  - [ ] Marcar um trecho no leitor de PDF
 - **Navegação Rápida com Wikilinks**: Links internos, links para seções específicas e transclusão de notas.
 - **Painel de Propriedades Retrátil**: Metadados YAML organizados e recolhíveis no topo da nota.
 - **Bases de Dados (`.base`)**: Visualize e gerencie dados em tabelas, quadros Kanban e listas.
 - **Visualizador de Grafo Interativo**: Zoom suave na roda do mouse, pinça no trackpad e navegação fluida.
-- **Suporte a Mídia e Documentos**: PDFs com visualização lado a lado (Spread Mode), imagens com controle de escala e iframes seguros.
+- **Suporte a Mídia e Documentos**: PDFs que abrem onde você parou, com sumário, busca e marcas em cores, imagens com controle de escala e iframes seguros.
 
 > **Dica**
 >
@@ -67,7 +67,7 @@ Onde as notas moram e como achá-las: arquivos, busca, abas, figurinhas, notas d
 - [Busca e Navegação](/wiki/busca-e-navegacao/) — Buscar, abrir pelo nome, trocar texto em todas as notas, backlinks e favoritos.
 - [Abas, Painéis, Espaços de Trabalho e Janelas](/wiki/abas-paineis-espacos-de-trabalho-e-janelas/) — Abas fixas e de pré-visualização, painéis lado a lado, espaços de trabalho e janelas.
 - [Organizando: figurinhas, capas e páginas](/wiki/organizando-com-figurinhas-capas-e-paginas/) — Figurinhas, cores, capas com reposicionamento, páginas de pasta, ordenação manual, itens ocultos e edição de notas incorporadas.
-- [Notas Diárias, Calendário e Templates](/wiki/notas-diarias-calendario-e-templates/) — Registro cronológico diário, navegação mensal pelo calendário e automação de notas com templates.
+- [Notas Diárias, Calendário e Templates](/wiki/notas-diarias-calendario-e-templates/) — Registro cronológico diário, calendário com eventos e contas de datas, e automação de notas com templates.
 - [Notas Tipadas](/wiki/notas-tipadas/) — `type:` e um schema: o formulário de um tipo, o que não cabe marcado, nada escrito sem você, e `type:` na busca.
 
 ### III. Outras formas de ver
@@ -78,7 +78,7 @@ As mesmas notas vistas de outro jeito: bases, grafo, diagramas, documentos e pá
 - [Visualização de Grafo e Conexões](/wiki/visualizacao-de-grafo-e-conexoes/) — Como explorar a teia de relações entre suas anotações com zoom e pan intuitivos.
 - [Dados Estruturados como Diagrama](/wiki/dados-estruturados-como-diagrama/) — Um arquivo JSON, YAML, TOML, XML ou CSV, ou um bloco de código desses formatos, visto como caixas e linhas para mover, recolher e buscar; só leitura.
 - [Diagramas Mermaid](/wiki/diagramas-mermaid/) — Fluxogramas, sequências e outros diagramas escritos em texto e desenhados na nota.
-- [Documentos e Mídia](/wiki/documentos-e-midia/) — Visualização de PDFs com modo de 2 páginas, redimensionamento de imagens e incorporação de páginas web seguras via iframes.
+- [Documentos e Mídia](/wiki/documentos-e-midia/) — Leitura de PDFs com sumário, busca, marcas e anotações, redimensionamento de imagens e incorporação de páginas web seguras via iframes.
 - [Páginas Web e HTML](/wiki/paginas-web-e-html/) — Páginas da web guardadas como notas e arquivos HTML.
 
 ### IV. Board

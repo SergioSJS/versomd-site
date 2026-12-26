@@ -280,6 +280,14 @@ export interface DownloadPage extends PageHead {
     button: string;
     /** Linux: the packages after the AppImage. */
     linuxAlso: string;
+    /** The system as the box names it when the processor is known, or the
+     *  name on each button when it is not (the button's {os}). */
+    target: Record<"macArm" | "macIntel" | "linuxX64" | "linuxArm", string>;
+    /** The other processor's files, under the recommended one. */
+    otherArch: string;
+    /** The processor could not be told: both are offered, and this says how
+     *  to tell (a Mac, a Linux machine). */
+    archHintHtml: Record<"macos" | "linux", string>;
     /** The release shown first has no file for this system: {version}, {os}. */
     missing: string;
     /** The other channel's file for this system: {channel} {version}. */
