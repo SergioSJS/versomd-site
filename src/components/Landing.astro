@@ -1,50 +1,45 @@
 ---
 import SectionMark from "./SectionMark.astro";
-// The home page: the essentials, short. The features and the roadmap, the
-// server and the comparison each have a page of their own (Base's header
-// links them); the cards under "who it is for" point at them too.
+// The home page: what Verso is, what is already inside it, the RPG table,
+// what it means to someone who uses Obsidian, and three ways to use it. The
+// features and the roadmap, the server and the comparison each have a page of
+// their own: each section ends in a link to the one that goes further.
 import type { Copy } from "../i18n";
-import { render } from "astro:content";
 import Figure from "./Figure.astro";
 import ScenarioMap from "./ScenarioMap.astro";
+import Tabs from "./Tabs.astro";
 import WaitlistForm from "./WaitlistForm.astro";
-import { wikiPages, pagePath } from "../lib/wiki";
+import { scenarioLink } from "../lib/scenarios";
 import "../styles/scenarios.css";
+import "../styles/home.css";
 
 interface Props {
   copy: Copy;
 }
 
 const { copy } = Astro.props;
-const { hero, who, scenarios, more, motion, notYet, faq, waitlist, ids, routes } = copy;
+const { hero, inside, rpg, obsidian, ways, scenarios, notYet, faq, waitlist, ids, routes } = copy;
 
-// "How will you use Verso?" links each way to its section of one wiki
-// lesson: the lesson and every section must exist in the imported wiki, or
-// the build fails (a re-import that renamed one would break the links).
-const wikiLang = copy.lang === "pt-BR" ? "pt" : "en";
-const lesson = (await wikiPages(wikiLang)).find((p) => pagePath(wikiLang, p.data.slug) === scenarios.wiki);
-if (!lesson) throw new Error(`home (${copy.lang}): no wiki page at ${scenarios.wiki}`);
-const sections = new Set((await render(lesson)).headings.map((h) => h.slug));
-for (const a of [...scenarios.items.map((i) => i.anchor), scenarios.obsidianAnchor]) {
-  if (!sections.has(a)) throw new Error(`home (${copy.lang}): no section #${a} in ${scenarios.wiki}`);
-}
-const toSection = (anchor: string) => `${scenarios.wiki}#${encodeURIComponent(anchor)}`;
+// Three of the ways, with the drawings and the wiki sections of UniVerso's page.
+const toSection = await scenarioLink(copy);
+const threeWays = ways.items.map((way) => {
+  const full = scenarios.items.find((s) => s.map === way.map);
+  if (!full) throw new Error(`home (${copy.lang}): no way of using it called ${way.map}`);
+  return { ...way, figure: full.figure, href: toSection(full.anchor) };
+});
 
-// The title is two sentences; the second is set apart, as the app sets a
-// note's title apart from its body.
-const [first, ...rest] = hero.title.split(/(?<=\.)\s+/);
-const second = rest.join(" ");
-
-let n = 0;
-const next = () => ++n;
-const heroNumber = next();
-const motionNumbers = motion.figures.map(() => next());
+// Figures in the page's order: the hero, one for each tab, the RPG table's two.
+const insideFrom = 2;
+const rpgFrom = insideFrom + inside.items.length;
 
 // Sections that moved to a page of their own: an old link to one of them
 // (#como-funciona, #comparativo?f=…) is sent on by the script below.
-const moved: Record<string, string> = copy.lang === "pt-BR"
-  ? { "como-funciona": routes.server, vps: `${routes.server}#vps`, [ids.compare]: routes.compare }
-  : { "how-it-works": routes.server, vps: `${routes.server}#vps`, [ids.compare]: routes.compare };
+const moved: Record<string, string> = {
+  [copy.lang === "pt-BR" ? "como-funciona" : "how-it-works"]: routes.server,
+  vps: `${routes.server}#vps`,
+  motion: `${routes.server}#motion`,
+  [ids.compare]: routes.compare,
+};
 ---
 
 <article class="landing" data-moved={JSON.stringify(moved)} data-compare-id={ids.compare}>
@@ -58,8 +53,8 @@ const moved: Record<string, string> = copy.lang === "pt-BR"
         </div>
         <h1>
           <span class="md" aria-hidden="true">#</span>
-          <span class="h1-a">{first}</span>
-          {second && <span class="h1-b">{second}</span>}
+          <span class="h1-a">{hero.title[0]}</span>
+          <span class="h1-b">{hero.title[1]}</span>
         </h1>
         <p class="lede" set:html={hero.ledeHtml} />
         <p class="actions">
@@ -68,7 +63,7 @@ const moved: Record<string, string> = copy.lang === "pt-BR"
           <a class="quiet" href={`#${ids.notYet}`}>{hero.ctaSecondary}</a>
         </p>
       </div>
-      <Figure figure={hero.figure} label={copy.figLabel} number={heroNumber} eager class="hero-plate" />
+      <Figure figure={hero.figure} label={copy.figLabel} number={1} eager class="hero-plate" />
     </div>
   </header>
 
@@ -89,122 +84,86 @@ const moved: Record<string, string> = copy.lang === "pt-BR"
     </div>
   </section>
 
-  <section class="block values" aria-labelledby="who">
+  <!-- What is already inside: the title's promise, shown. -->
+  <section class="block inside" aria-labelledby={ids.inside}>
     <div class="wrap">
-      <h2 id="who"><SectionMark to="who" />{who.title}</h2>
+      <h2 id={ids.inside}><SectionMark to={ids.inside} />{inside.title}</h2>
+      <p class="aside home-intro" set:html={inside.introHtml} />
+      <Tabs id="inside" label={inside.tabsLabel} panels={inside.items} figLabel={copy.figLabel} from={insideFrom} />
+      <h3 class="also-title">{inside.alsoTitle}</h3>
+      <ul class="also">
+        {
+          inside.also.map((item) => (
+            <li>
+              <strong>{item.lead}</strong>
+              <span>{item.text}</span>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="home-more"><a class="home-link" href={routes.features}>{inside.all}</a></p>
+    </div>
+  </section>
+
+  <!-- The RPG table: the game master's screen and, over its corner, a player's phone. -->
+  <section class="rpg-band" aria-labelledby={ids.rpg}>
+    <div class="wrap rpg-grid">
+      <div class="rpg-words">
+        <h2 id={ids.rpg}><SectionMark to={ids.rpg} />{rpg.title}</h2>
+        {rpg.textHtml.map((p) => <p set:html={p} />)}
+        <p class="home-more">
+          <a class="home-link" href={`${routes.features}#${ids.vtt}`}>{rpg.link}</a>
+          <a class="home-link" href={rpg.wiki.href}>{rpg.wiki.text}</a>
+        </p>
+      </div>
+      <div class="rpg-plates">
+        {rpg.figures.map((f, i) => <Figure figure={f} label={copy.figLabel} number={rpgFrom + i} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="block obsidian" aria-labelledby={ids.obsidian}>
+    <div class="wrap">
+      <h2 id={ids.obsidian}><SectionMark to={ids.obsidian} />{obsidian.title}</h2>
       <ul class="cards">
         {
-          who.items.map((item) => (
+          obsidian.items.map((item) => (
             <li class="card">
-              <p class="card-kicker" aria-hidden="true">{item.kicker}</p>
-              <h3>{item.title}</h3>
-              <p>{item.text}</p>
+              <h3>{item.lead}</h3>
+              <p set:html={item.textHtml} />
             </li>
           ))
         }
       </ul>
+      <p class="obsidian-note" set:html={obsidian.noteHtml} />
+      <p class="home-more">
+        <a class="home-link" href={routes.compare}>{obsidian.compare}</a>
+        <a class="home-link" href={obsidian.wiki.href}>{obsidian.wiki.text}</a>
+      </p>
     </div>
   </section>
 
-  <!-- How will you use Verso: the ways to set it up, each with a drawing of
-       where the files live, the install order and its section of the wiki. -->
-  <section class="block scenarios" aria-labelledby={ids.scenarios}>
+  <!-- Three ways to use it, each with its drawing; the rest, with the install
+       order, is on UniVerso's page. -->
+  <section class="block ways" aria-labelledby={ids.scenarios}>
     <div class="wrap">
-      <div class="sc-head">
-        <h2 id={ids.scenarios}><SectionMark to={ids.scenarios} />{scenarios.title}</h2>
-        <div class="sc-aside">
-          <p class="aside sc-intro">{scenarios.intro}</p>
-          <p class="sc-legend" aria-hidden="true">
-            <span class="sc-key"><svg viewBox="0 0 12 12" width="12" height="12"><circle class="sm-seal" cx="6" cy="6" r="4.5" /></svg>{scenarios.legend.files}</span>
-            <span class="sc-key"><svg viewBox="0 0 28 12" width="28" height="12"><path class="sm-sync-line" d="M1 6H27" /></svg>{scenarios.legend.sync}</span>
-            <span class="sc-key"><svg viewBox="0 0 28 12" width="28" height="12"><path class="sm-reach-line" d="M1 6H27M21 3L27 6L21 9" /></svg>{scenarios.legend.reach}</span>
-          </p>
-        </div>
-      </div>
+      <h2 id={ids.scenarios}><SectionMark to={ids.scenarios} />{ways.title}</h2>
+      <p class="aside home-intro">{ways.intro}</p>
       <ul class="sc-list">
         {
-          scenarios.items.map((item, i) => (
+          threeWays.map((way, i) => (
             <li class="sc">
               <div class="sc-plate">
-                <ScenarioMap map={item.map} id={`sc-${i + 1}`} title={item.figure.title} desc={item.figure.desc} labels={item.figure.labels} />
+                <ScenarioMap map={way.map} id={`way-${i + 1}`} title={way.figure.title} desc={way.figure.desc} labels={way.figure.labels} />
               </div>
-              <h3>{item.title}</h3>
-              <p class="sc-who">{item.who}</p>
-              <p class="sc-label" id={`sc-${i + 1}-steps`}>{scenarios.stepsLabel}</p>
-              <ol class="sc-steps" aria-labelledby={`sc-${i + 1}-steps`}>
-                {item.stepsHtml.map((step) => <li set:html={step} />)}
-              </ol>
-              <p class="sc-offline"><strong>{scenarios.offlineLabel}:</strong> {item.offline}</p>
-              <a class="sc-link" href={toSection(item.anchor)}>{item.link}</a>
+              <h3>{way.title}</h3>
+              <p class="way-text">{way.text}</p>
+              <a class="sc-link" href={way.href}>{ways.link}<span class="sr">: {way.title}</span></a>
             </li>
           ))
         }
       </ul>
-      <p class="sc-obsidian">
-        <span set:html={scenarios.obsidianHtml} />
-        <a href={toSection(scenarios.obsidianAnchor)}>{scenarios.obsidianLink}</a>
-      </p>
-      <p class="sc-all"><a class="sc-all-link" href={scenarios.wiki}>{scenarios.all}</a></p>
-    </div>
-  </section>
-
-  <!-- The other pages, one card each: the whole card is the link's target,
-       the link itself is the last line (its words say where it goes). -->
-  <section class="block more" aria-labelledby="more">
-    <div class="wrap">
-      <h2 id="more"><SectionMark to="more" />{more.title}</h2>
-      <ul class="more-cards">
-        {
-          more.items.map((item) => (
-            <li class="more-card">
-              <h3>{item.title}</h3>
-              <p>{item.text}</p>
-              <a class="more-link" href={routes[item.page]}>
-                {item.link}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-  </section>
-
-  <section class="block motion" aria-labelledby="motion">
-    <div class="wrap">
-      <h2 id="motion"><SectionMark to="motion" />{motion.title}</h2>
-      <p class="aside motion-intro">{motion.intro}</p>
-      <!--
-        Without JavaScript the four recordings stand one under the other and the
-        tab list stays hidden. The script below shows the tabs and one panel.
-      -->
-      <div class="tabs" data-tabs>
-        <div class="tablist" role="tablist" aria-label={motion.tabsLabel} hidden>
-          {
-            motion.tabs.map((label, i) => (
-              <button
-                type="button"
-                role="tab"
-                id={`tab-${i + 1}`}
-                aria-controls={`panel-${i + 1}`}
-                aria-selected={i === 0 ? "true" : "false"}
-                tabindex={i === 0 ? 0 : -1}
-              >
-                {label}
-              </button>
-            ))
-          }
-        </div>
-        {
-          motion.figures.map((f, i) => (
-            <div class="panel" id={`panel-${i + 1}`} data-panel>
-              <Figure figure={f} label={copy.figLabel} number={motionNumbers[i]} />
-              <button type="button" class="play" aria-pressed="false" hidden>
-                {motion.play}
-              </button>
-            </div>
-          ))
-        }
-      </div>
+      <p class="home-more"><a class="home-link" href={`${routes.server}#${ids.setups}`}>{ways.all}</a></p>
     </div>
   </section>
 
@@ -266,80 +225,5 @@ const moved: Record<string, string> = copy.lang === "pt-BR"
     const key = decodeURIComponent(hash.split("?")[0]);
     const to = moved[key];
     if (to) location.replace(key === article.dataset.compareId ? `${to}#${hash}` : to);
-  }
-</script>
-<script>
-  // The recordings as tabs (WAI-ARIA tabs pattern, automatic activation):
-  // one panel at a time, roving tabindex, arrows / Home / End. With reduced
-  // motion the posters stay and a button plays the one in view.
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-  for (const root of document.querySelectorAll<HTMLElement>("[data-tabs]")) {
-    const list = root.querySelector<HTMLElement>("[role=tablist]");
-    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>("[role=tab]"));
-    const panels = Array.from(root.querySelectorAll<HTMLElement>("[data-panel]"));
-    if (!list || tabs.length === 0 || tabs.length !== panels.length) continue;
-
-    panels.forEach((panel, i) => {
-      panel.setAttribute("role", "tabpanel");
-      panel.setAttribute("aria-labelledby", tabs[i].id);
-      panel.tabIndex = 0;
-    });
-
-    const select = (index: number, focus: boolean) => {
-      tabs.forEach((tab, i) => {
-        const on = i === index;
-        tab.setAttribute("aria-selected", on ? "true" : "false");
-        tab.tabIndex = on ? 0 : -1;
-        panels[i].hidden = !on;
-      });
-      if (focus) tabs[index].focus();
-    };
-
-    tabs.forEach((tab, i) => {
-      tab.addEventListener("click", () => select(i, false));
-      tab.addEventListener("keydown", (event) => {
-        const last = tabs.length - 1;
-        let to = -1;
-        if (event.key === "ArrowRight" || event.key === "ArrowDown") to = i === last ? 0 : i + 1;
-        else if (event.key === "ArrowLeft" || event.key === "ArrowUp") to = i === 0 ? last : i - 1;
-        else if (event.key === "Home") to = 0;
-        else if (event.key === "End") to = last;
-        if (to < 0) return;
-        event.preventDefault();
-        select(to, true);
-      });
-    });
-
-    list.hidden = false;
-    root.classList.add("is-tabbed");
-    select(0, false);
-
-    // Reduced motion: a still until asked. "Play" turns the still source off,
-    // which makes the picture choose the recording; pressing again restores it.
-    const syncPlayButtons = () => {
-      for (const panel of panels) {
-        const button = panel.querySelector<HTMLButtonElement>(".play");
-        const still = panel.querySelector<HTMLSourceElement>("source[data-still]");
-        if (!button || !still) continue;
-        button.hidden = !reduce.matches;
-        if (!reduce.matches) {
-          still.media = "(prefers-reduced-motion: reduce)";
-          button.setAttribute("aria-pressed", "false");
-        }
-      }
-    };
-    for (const panel of panels) {
-      const button = panel.querySelector<HTMLButtonElement>(".play");
-      const still = panel.querySelector<HTMLSourceElement>("source[data-still]");
-      if (!button || !still) continue;
-      button.addEventListener("click", () => {
-        const playing = button.getAttribute("aria-pressed") === "true";
-        still.media = playing ? "(prefers-reduced-motion: reduce)" : "not all";
-        button.setAttribute("aria-pressed", playing ? "false" : "true");
-      });
-    }
-    syncPlayButtons();
-    reduce.addEventListener("change", syncPlayButtons);
   }
 </script>

@@ -1,0 +1,80 @@
+/* The home page's own sections (Landing.astro): what is already inside, the
+ * RPG table, Obsidian and the three ways. Everything they share with the
+ * other pages (plates, cards, tabs, headings) is in site.css. */
+
+.home-intro { max-width: var(--measure); margin-top: -0.6rem; text-wrap: pretty; }
+.home-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.75rem;
+  margin: 1.4rem 0 0;
+}
+.home-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font: 600 0.98rem/1.2 var(--ui);
+}
+
+/* A tab with words: beside the picture on a wide screen, over it on a phone. */
+.panel--words { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem 2.75rem; }
+.panel--words[hidden] { display: none; }
+.panel-words h3 { margin-bottom: 0.5rem; }
+.panel-words p { margin: 0; max-width: var(--measure); color: var(--ink-2); }
+.panel-words p code { font-size: 0.86em; }
+@media (min-width: 1000px) {
+  .panel--words { grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr); align-items: center; }
+}
+.panel--words .plate--wide { width: 100%; }
+.panel--words .plate figcaption { margin-inline: 0; text-align: left; }
+
+/* The rest of what is inside: a line each. */
+.also-title { margin: 2.75rem 0 0.9rem; }
+.also {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0 2.5rem;
+}
+.also li {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.85rem 0 1rem;
+  border-top: 1px solid var(--hair);
+}
+.also strong { font: 600 1rem/1.35 var(--ui); color: var(--ink); }
+.also span { font-size: 0.94em; line-height: 1.5; color: var(--ink-2); }
+
+/* The RPG table: a band of its own, the phone over the screen's corner. */
+.rpg-band {
+  margin-top: clamp(3.5rem, 2.5rem + 4vw, 6rem);
+  padding-block: clamp(2.75rem, 2.25rem + 2.5vw, 4.5rem);
+  background: var(--paper-2);
+  border-block: 1px solid var(--hair);
+}
+.rpg-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem 3rem; }
+@media (min-width: 1000px) {
+  .rpg-grid { grid-template-columns: minmax(0, 0.5fr) minmax(0, 1fr); align-items: center; }
+}
+.rpg-words h2 { margin-bottom: 1.1rem; }
+.rpg-words p { margin: 0 0 1rem; max-width: var(--measure); }
+.rpg-plates { display: grid; grid-template-columns: minmax(0, 3.1fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.rpg-plates .plate img { background: var(--paper); }
+.rpg-plates figcaption { font-size: 0.86rem; }
+@media (max-width: 40rem) {
+  .rpg-plates { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .rpg-plates .plate--tall { width: min(15rem, 70%); margin-inline: auto; }
+}
+
+.obsidian .card h3 { margin-bottom: 0.4rem; }
+.obsidian .card code { font-size: 0.86em; }
+.obsidian .obsidian-note { margin: 1.6rem 0 0; color: var(--ink-2); font-size: 0.97em; }
+.obsidian .obsidian-note + .home-more { margin-top: 0.4rem; }
+
+.ways .sc-list { margin-top: 1.6rem; }
+.ways .way-text { flex: 1; margin: 0 0 0.4rem; color: var(--ink-2); font-size: 0.97em; line-height: 1.55; }
+.ways .home-more { margin-top: 1rem; }

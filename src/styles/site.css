@@ -317,7 +317,8 @@ a.md:focus-visible { opacity: 1; outline: 2px solid var(--seal); outline-offset:
   margin: 0;
   font-family: var(--display);
   font-weight: 560;
-  font-size: clamp(2.4rem, 1.3rem + 4.6vw, 4.4rem);
+  font-size: clamp(1.95rem, 1.05rem + 4.6vw, 4.2rem);
+  text-wrap: balance;
   line-height: 1.02;
   letter-spacing: -0.025em;
   color: var(--ink);
@@ -325,14 +326,14 @@ a.md:focus-visible { opacity: 1; outline: 2px solid var(--seal); outline-offset:
   overflow-wrap: break-word;
 }
 @media (min-width: 1000px) {
-  .hero h1 { font-size: clamp(2.6rem, 0.6rem + 3.5vw, 4.3rem); }
+  .hero h1 { font-size: clamp(2.4rem, 0.8rem + 2.7vw, 3.9rem); }
 }
 .hero h1 .md { font-size: 0.5em; vertical-align: 0.35em; }
 @media (min-width: 1320px) {
   .hero h1 .md { top: 0.35em; vertical-align: baseline; }
 }
-.h1-b { display: block; }
 .h1-b {
+  display: block;
   font-style: italic;
   font-weight: 460;
   color: var(--seal);
