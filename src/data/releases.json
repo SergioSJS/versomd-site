@@ -1,242 +1,242 @@
 {
-  "checkedAt": "2026-12-26T12:05:49.920Z",
+  "checkedAt": "2026-12-27T00:37:19.664Z",
   "stable": null,
   "test": {
-    "tag": "v0.9.0-beta.5",
-    "version": "0.9.0-beta.5",
+    "tag": "v0.9.0-beta.6",
+    "version": "0.9.0-beta.6",
     "prerelease": true,
-    "publishedAt": "2026-12-26T12:05:43Z",
-    "url": "https://github.com/SergioSJS/verso/releases/tag/v0.9.0-beta.5",
+    "publishedAt": "2026-12-27T00:35:51Z",
+    "url": "https://github.com/SergioSJS/verso/releases/tag/v0.9.0-beta.6",
     "assets": [
       {
-        "name": "universo-0.9.0-beta.5-aarch64.rpm",
-        "size": 50096121,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-aarch64.rpm"
+        "name": "universo-0.9.0-beta.6-aarch64.rpm",
+        "size": 50106957,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-aarch64.rpm"
       },
       {
-        "name": "universo-0.9.0-beta.5-aarch64.rpm.sig",
+        "name": "universo-0.9.0-beta.6-aarch64.rpm.sig",
         "size": 424,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-aarch64.rpm.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-aarch64.rpm.sig"
       },
       {
-        "name": "universo-0.9.0-beta.5-aarch64.tar.gz",
-        "size": 49741147,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-aarch64.tar.gz"
+        "name": "universo-0.9.0-beta.6-aarch64.tar.gz",
+        "size": 49753523,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-aarch64.tar.gz"
       },
       {
-        "name": "universo-0.9.0-beta.5-aarch64.tar.gz.sig",
+        "name": "universo-0.9.0-beta.6-aarch64.tar.gz.sig",
         "size": 428,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-aarch64.tar.gz.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-aarch64.tar.gz.sig"
       },
       {
-        "name": "universo-0.9.0-beta.5-amd64.deb",
-        "size": 50548148,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-amd64.deb"
+        "name": "universo-0.9.0-beta.6-amd64.deb",
+        "size": 50548498,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-amd64.deb"
       },
       {
-        "name": "universo-0.9.0-beta.5-amd64.deb.sig",
+        "name": "universo-0.9.0-beta.6-amd64.deb.sig",
         "size": 424,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-amd64.deb.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-amd64.deb.sig"
       },
       {
-        "name": "universo-0.9.0-beta.5-arm64.deb",
-        "size": 50211916,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-arm64.deb"
+        "name": "universo-0.9.0-beta.6-arm64.deb",
+        "size": 50233522,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-arm64.deb"
       },
       {
-        "name": "universo-0.9.0-beta.5-arm64.deb.sig",
+        "name": "universo-0.9.0-beta.6-arm64.deb.sig",
         "size": 424,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-arm64.deb.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-arm64.deb.sig"
       },
       {
-        "name": "universo-0.9.0-beta.5-x86_64.rpm",
-        "size": 50491848,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-x86_64.rpm"
+        "name": "universo-0.9.0-beta.6-x86_64.rpm",
+        "size": 50491052,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-x86_64.rpm"
       },
       {
-        "name": "universo-0.9.0-beta.5-x86_64.rpm.sig",
+        "name": "universo-0.9.0-beta.6-x86_64.rpm.sig",
         "size": 424,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-x86_64.rpm.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-x86_64.rpm.sig"
       },
       {
-        "name": "universo-0.9.0-beta.5-x86_64.tar.gz",
-        "size": 50341342,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-x86_64.tar.gz"
+        "name": "universo-0.9.0-beta.6-x86_64.tar.gz",
+        "size": 50343805,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-x86_64.tar.gz"
       },
       {
-        "name": "universo-0.9.0-beta.5-x86_64.tar.gz.sig",
+        "name": "universo-0.9.0-beta.6-x86_64.tar.gz.sig",
         "size": 428,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/universo-0.9.0-beta.5-x86_64.tar.gz.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/universo-0.9.0-beta.6-x86_64.tar.gz.sig"
       },
       {
-        "name": "verso-0.9.0-beta.5-SHA256SUMS",
+        "name": "verso-0.9.0-beta.6-SHA256SUMS",
         "size": 2318,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-0.9.0-beta.5-SHA256SUMS"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-0.9.0-beta.6-SHA256SUMS"
       },
       {
-        "name": "verso-0.9.0-beta.5-SHA256SUMS.sig",
+        "name": "verso-0.9.0-beta.6-SHA256SUMS.sig",
         "size": 420,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-0.9.0-beta.5-SHA256SUMS.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-0.9.0-beta.6-SHA256SUMS.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-android-arm64.apk",
-        "size": 83574956,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-android-arm64.apk"
+        "name": "Verso-Beta-0.9.0-beta.6-android-arm64.apk",
+        "size": 83585200,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-android-arm64.apk"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-android-arm64.apk.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-android-arm64.apk.sig",
         "size": 436,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-android-arm64.apk.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-android-arm64.apk.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-ios.ipa",
-        "size": 106110394,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-ios.ipa"
+        "name": "Verso-Beta-0.9.0-beta.6-ios.ipa",
+        "size": 106118666,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-ios.ipa"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-ios.ipa.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-ios.ipa.sig",
         "size": 424,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-ios.ipa.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-ios.ipa.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-aarch64.AppImage",
+        "name": "Verso-Beta-0.9.0-beta.6-linux-aarch64.AppImage",
         "size": 202955272,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-aarch64.AppImage"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-aarch64.AppImage"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-aarch64.AppImage.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-linux-aarch64.AppImage.sig",
         "size": 444,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-aarch64.AppImage.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-aarch64.AppImage.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-aarch64.rpm",
-        "size": 128408526,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-aarch64.rpm"
+        "name": "Verso-Beta-0.9.0-beta.6-linux-aarch64.rpm",
+        "size": 128365557,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-aarch64.rpm"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-aarch64.rpm.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-linux-aarch64.rpm.sig",
         "size": 436,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-aarch64.rpm.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-aarch64.rpm.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-amd64.deb",
-        "size": 132447588,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-amd64.deb"
+        "name": "Verso-Beta-0.9.0-beta.6-linux-amd64.deb",
+        "size": 132444082,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-amd64.deb"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-amd64.deb.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-linux-amd64.deb.sig",
         "size": 432,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-amd64.deb.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-amd64.deb.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-arm64.deb",
-        "size": 133591142,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-arm64.deb"
+        "name": "Verso-Beta-0.9.0-beta.6-linux-arm64.deb",
+        "size": 133613354,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-arm64.deb"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-arm64.deb.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-linux-arm64.deb.sig",
         "size": 432,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-arm64.deb.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-arm64.deb.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-x86_64.AppImage",
-        "size": 204016120,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-x86_64.AppImage"
+        "name": "Verso-Beta-0.9.0-beta.6-linux-x86_64.AppImage",
+        "size": 204012024,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-x86_64.AppImage"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-x86_64.AppImage.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-linux-x86_64.AppImage.sig",
         "size": 440,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-x86_64.AppImage.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-x86_64.AppImage.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-x86_64.rpm",
-        "size": 127873685,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-x86_64.rpm"
+        "name": "Verso-Beta-0.9.0-beta.6-linux-x86_64.rpm",
+        "size": 127861907,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-x86_64.rpm"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-linux-x86_64.rpm.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-linux-x86_64.rpm.sig",
         "size": 436,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-linux-x86_64.rpm.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-linux-x86_64.rpm.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-macos-arm64.zip",
-        "size": 124232379,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-macos-arm64.zip"
+        "name": "Verso-Beta-0.9.0-beta.6-macos-arm64.zip",
+        "size": 124231024,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-macos-arm64.zip"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-macos-arm64.zip.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-macos-arm64.zip.sig",
         "size": 432,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-macos-arm64.zip.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-macos-arm64.zip.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-macos-x64.zip",
-        "size": 127122293,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-macos-x64.zip"
+        "name": "Verso-Beta-0.9.0-beta.6-macos-x64.zip",
+        "size": 127140130,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-macos-x64.zip"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-macos-x64.zip.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-macos-x64.zip.sig",
         "size": 432,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-macos-x64.zip.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-macos-x64.zip.sig"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-windows-x64-setup.exe",
-        "size": 111188786,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-windows-x64-setup.exe"
+        "name": "Verso-Beta-0.9.0-beta.6-windows-x64-setup.exe",
+        "size": 110888590,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-windows-x64-setup.exe"
       },
       {
-        "name": "Verso-Beta-0.9.0-beta.5-windows-x64-setup.exe.sig",
+        "name": "Verso-Beta-0.9.0-beta.6-windows-x64-setup.exe.sig",
         "size": 440,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/Verso-Beta-0.9.0-beta.5-windows-x64-setup.exe.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/Verso-Beta-0.9.0-beta.6-windows-x64-setup.exe.sig"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-linux-aarch64.tar.gz",
-        "size": 16888460,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-linux-aarch64.tar.gz"
+        "name": "verso-cli-0.9.0-beta.6-linux-aarch64.tar.gz",
+        "size": 16903231,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-linux-aarch64.tar.gz"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-linux-aarch64.tar.gz.sig",
+        "name": "verso-cli-0.9.0-beta.6-linux-aarch64.tar.gz.sig",
         "size": 440,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-linux-aarch64.tar.gz.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-linux-aarch64.tar.gz.sig"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-linux-x86_64.tar.gz",
-        "size": 16417767,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-linux-x86_64.tar.gz"
+        "name": "verso-cli-0.9.0-beta.6-linux-x86_64.tar.gz",
+        "size": 16427616,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-linux-x86_64.tar.gz"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-linux-x86_64.tar.gz.sig",
+        "name": "verso-cli-0.9.0-beta.6-linux-x86_64.tar.gz.sig",
         "size": 436,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-linux-x86_64.tar.gz.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-linux-x86_64.tar.gz.sig"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-macos-arm64.tar.gz",
-        "size": 15187697,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-macos-arm64.tar.gz"
+        "name": "verso-cli-0.9.0-beta.6-macos-arm64.tar.gz",
+        "size": 15181091,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-macos-arm64.tar.gz"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-macos-arm64.tar.gz.sig",
+        "name": "verso-cli-0.9.0-beta.6-macos-arm64.tar.gz.sig",
         "size": 436,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-macos-arm64.tar.gz.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-macos-arm64.tar.gz.sig"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-macos-x64.tar.gz",
-        "size": 15564176,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-macos-x64.tar.gz"
+        "name": "verso-cli-0.9.0-beta.6-macos-x64.tar.gz",
+        "size": 15565740,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-macos-x64.tar.gz"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-macos-x64.tar.gz.sig",
+        "name": "verso-cli-0.9.0-beta.6-macos-x64.tar.gz.sig",
         "size": 432,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-macos-x64.tar.gz.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-macos-x64.tar.gz.sig"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-windows-x64.zip",
-        "size": 15750382,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-windows-x64.zip"
+        "name": "verso-cli-0.9.0-beta.6-windows-x64.zip",
+        "size": 15747328,
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-windows-x64.zip"
       },
       {
-        "name": "verso-cli-0.9.0-beta.5-windows-x64.zip.sig",
+        "name": "verso-cli-0.9.0-beta.6-windows-x64.zip.sig",
         "size": 432,
-        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.5/verso-cli-0.9.0-beta.5-windows-x64.zip.sig"
+        "url": "https://github.com/SergioSJS/verso/releases/download/v0.9.0-beta.6/verso-cli-0.9.0-beta.6-windows-x64.zip.sig"
       }
     ]
   }
