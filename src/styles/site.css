@@ -1218,6 +1218,17 @@ details > summary { cursor: pointer; }
   --cap-w: 9.5rem;
   --verso-w: 9.5rem;
 }
+/* The table leaves the text's column and takes the screen's width. The
+   script gives the number of columns shown, so a few of them do not stretch
+   into lines too long to read; without it the whole table is there, and
+   takes it all. */
+@media (min-width: 1000px) {
+  .compare-frame {
+    --frame-w: min(100vw - 48px, max(72rem, var(--shown-cols, 99) * 17rem));
+    width: var(--frame-w);
+    margin-left: calc(50% - var(--frame-w) / 2);
+  }
+}
 @media (max-width: 479px) {
   .compare-frame { --cap-w: 6.5rem; --verso-w: 7.5rem; }
 }
