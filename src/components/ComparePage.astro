@@ -367,6 +367,7 @@ const columns = compare.tools.length + 1;
     const hint = document.getElementById("compare-hint");
     const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
     function fit(shownTools: number) {
+      frame.style.setProperty("--shown-cols", String(shownTools + 1));
       const room = wrap.clientWidth;
       const narrow = room < 520;
       const fits = narrow ? shownTools <= 3 : 8.5 * rem() + shownTools * 9.5 * rem() <= room;
