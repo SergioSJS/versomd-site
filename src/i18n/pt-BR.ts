@@ -690,7 +690,7 @@ export const ptBR: Copy = {
         group: "rpg",
         label: "Modelos de RPG prontos",
         cells: [
-          { mark: "partial", text: "modelos de campanha e de mundo, fichas em mais de trinta layouts; sem pacotes de regras prontos" },
+          { mark: "yes", text: "modelos de campanha e de mundo, fichas em mais de trinta layouts; sem pacotes de regras" },
           { mark: "no", text: "não nativos" },
           { mark: "no", text: "não" },
           { mark: "partial", text: "modelos da comunidade" },
@@ -711,7 +711,7 @@ export const ptBR: Copy = {
         group: "rpg",
         label: "Mapas interativos",
         cells: [
-          { mark: "partial", text: "uma imagem, um vídeo ou um desenho num board, com pinos que abrem notas e pinos secretos; mapa geográfico nas bases; sem camadas" },
+          { mark: "yes", text: "imagem, vídeo ou desenho, com pinos que abrem notas e pinos secretos; mapa geográfico nas bases; ainda sem camadas" },
           { mark: "partial", text: "geográfico pelo plugin oficial; de mundo, por plugin da comunidade" },
           { mark: "partial", text: "só por plugin da comunidade" },
           { mark: "partial", text: "mapa geográfico nas bases de dados" },
@@ -900,7 +900,7 @@ export const ptBR: Copy = {
         group: "platforms",
         label: "Celular",
         cells: [
-          { mark: "partial", text: "apps de Android (APK) e de iPad e iPhone (AltStore), fora das lojas, com as notas no aparelho; e no navegador, por um UniVerso" },
+          { mark: "yes", text: "apps de Android, iPad e iPhone, com as notas no aparelho; ainda fora das lojas; e no navegador, por um UniVerso" },
           { mark: "yes", text: "apps iOS e Android, offline" },
           { mark: "yes", text: "apps; os da versão nova em teste" },
           { mark: "yes", text: "apps, com offline" },

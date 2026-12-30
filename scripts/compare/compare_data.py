@@ -138,7 +138,7 @@ ROWS = [
   ('I', 'não se aplica: o oráculo faz o papel do mestre', 'does not apply: the oracle plays the GM'),
  ]),
  (('Modelos de RPG prontos', 'Ready-made RPG templates'), [
-  ('P', 'modelos de campanha e de mundo, fichas em mais de trinta layouts; sem pacotes de regras prontos', 'campaign and world templates, sheets in over thirty layouts; no ready-made rules packs'),
+  ('Y', 'modelos de campanha e de mundo, fichas em mais de trinta layouts; sem pacotes de regras', 'campaign and world templates, sheets in over thirty layouts; no rules packs'),
   ('N', 'não nativos', 'not built in'),
   ('N', 'não', 'no'),
   ('P', 'modelos da comunidade', 'community templates'),
@@ -155,7 +155,7 @@ ROWS = [
   ('Y', 'mais de 50 oráculos, tabelas próprias, dados', '50+ oracles, custom tables, dice'),
  ]),
  (('Mapas interativos', 'Interactive maps'), [
-  ('P', 'uma imagem, um vídeo ou um desenho num board, com pinos que abrem notas e pinos secretos; mapa geográfico nas bases; sem camadas', 'an image, a video or a drawing on a board, with pins that open notes and secret pins; a geographic map in bases; no layers'),
+  ('Y', 'imagem, vídeo ou desenho, com pinos que abrem notas e pinos secretos; mapa geográfico nas bases; ainda sem camadas', 'an image, a video or a drawing, with pins that open notes and secret pins; a geographic map in bases; no layers yet'),
   ('P', 'geográfico pelo plugin oficial; de mundo, por plugin da comunidade', 'geographic by the official plugin; fantasy maps by a community plugin'),
   ('P', 'só por plugin da comunidade', 'through a community plugin only'),
   ('P', 'mapa geográfico nas bases de dados', 'geographic map in databases'),
@@ -240,7 +240,7 @@ ROWS = [
   ('N', 'não; extras pagos, e pontes para Foundry VTT e Tabletop Simulator', 'no; paid extras, and bridges to Foundry VTT and Tabletop Simulator'),
  ]),
  (('Celular', 'Phone'), [
-  ('P', 'apps de Android (APK) e de iPad e iPhone (AltStore), fora das lojas, com as notas no aparelho; e no navegador, por um UniVerso', 'Android (APK) and iPad and iPhone (AltStore) apps, outside the stores, with the notes on the device; and in the browser, through a UniVerso'),
+  ('Y', 'apps de Android, iPad e iPhone, com as notas no aparelho; ainda fora das lojas; e no navegador, por um UniVerso', 'Android, iPad and iPhone apps, with the notes on the device; not in the stores yet; and in the browser, through a UniVerso'),
   ('Y', 'apps iOS e Android, offline', 'iOS and Android apps, offline'),
   ('Y', 'apps; os da versão nova em teste', 'apps; the new version’s in testing'),
   ('Y', 'apps, com offline', 'apps, with offline'),

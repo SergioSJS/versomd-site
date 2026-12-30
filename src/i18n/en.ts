@@ -689,7 +689,7 @@ export const en: Copy = {
         group: "rpg",
         label: "Ready-made RPG templates",
         cells: [
-          { mark: "partial", text: "campaign and world templates, sheets in over thirty layouts; no ready-made rules packs" },
+          { mark: "yes", text: "campaign and world templates, sheets in over thirty layouts; no rules packs" },
           { mark: "no", text: "not built in" },
           { mark: "no", text: "no" },
           { mark: "partial", text: "community templates" },
@@ -710,7 +710,7 @@ export const en: Copy = {
         group: "rpg",
         label: "Interactive maps",
         cells: [
-          { mark: "partial", text: "an image, a video or a drawing on a board, with pins that open notes and secret pins; a geographic map in bases; no layers" },
+          { mark: "yes", text: "an image, a video or a drawing, with pins that open notes and secret pins; a geographic map in bases; no layers yet" },
           { mark: "partial", text: "geographic by the official plugin; fantasy maps by a community plugin" },
           { mark: "partial", text: "through a community plugin only" },
           { mark: "partial", text: "geographic map in databases" },
@@ -899,7 +899,7 @@ export const en: Copy = {
         group: "platforms",
         label: "Phone",
         cells: [
-          { mark: "partial", text: "Android (APK) and iPad and iPhone (AltStore) apps, outside the stores, with the notes on the device; and in the browser, through a UniVerso" },
+          { mark: "yes", text: "Android, iPad and iPhone apps, with the notes on the device; not in the stores yet; and in the browser, through a UniVerso" },
           { mark: "yes", text: "iOS and Android apps, offline" },
           { mark: "yes", text: "apps; the new version’s in testing" },
           { mark: "yes", text: "apps, with offline" },
